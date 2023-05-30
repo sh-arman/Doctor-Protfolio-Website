@@ -1,0 +1,98 @@
+<header class="header-style-1 position-relative">
+    <div class="top_nav_soc">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 col-xl-8 d-none d-md-inline-block">
+                    <div class="left-content-top">
+                        <ul>
+                            <li>
+                                <a href="#"><i class='fa-solid fa-phone'></i> +880 1766111137 , +880 1712560552</a>
+                                <!-- <a href="#"><i class='fa-solid fa-phone'></i> +880 1712560552</a> -->
+                            </li>
+                            <li>
+                                <a href="#"><i class='fa-solid fa-envelope'></i> dr.mahalimkhan@gmail.com</a>
+                            </li>
+                            <li class="d-none d-xl-inline-block">
+                                <a href="#"><i class="fa-solid fa-location-dot"></i> Farazy Hospital, Banasree, Dhaka</a>
+                            </li>
+                        </ul>
+                    </div><!--/.left-content-top-->
+                </div>
+                <div class="col-md-6 col-xl-4">
+                    <div class="right-content-top text-center text-md-end">
+                        <ul>
+                            <li>
+                                <a title="Facebook ID" href="https://www.facebook.com/drhalimkhan?mibextid=ZbWKwL"><i class='fa-brands fa-facebook-f' ></i></a>
+                            </li>
+                            <li>
+                                <a title="Facebook Page" href="https://www.facebook.com/profile.php?id=100063774326038&mibextid=ZbWKwL"><i class='fa-brands fa-facebook-f' ></i></a>
+                            </li>
+                            <li>
+                                <a href="#"><i class='fa-brands fa-linkedin-in' ></i></a>
+                            </li>
+                            <li>
+                                <a href="#"><i class='fa-brands fa-twitter' ></i></a>
+                            </li>
+                            <li>
+                                <a href="#"><i class='fa-brands fa-youtube' ></i></a>
+                            </li>
+                            <!-- <li>
+                                <div id="options"
+                                     data-input-name="country2"
+                                     data-selected-country="US">
+                                </div>
+                            </li> -->
+                        </ul>
+                    </div><!--/.right-content-top-->
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="navbar-area">
+        <div class="main-responsive-nav">
+            <div class="container">
+                <div class="main-responsive-menu">
+                    <div class="logo">
+                        <a href="{{ route('home') }}">
+                            {{-- <img src="{{ asset('img/logo2.png') }}"  alt="image"> --}}
+                            <img style="border-radius: 100%; width: 4rem; height: 4rem;" src="{{ asset('img/doc/pic1.jpeg') }}" alt="">
+                        </a>
+                    </div><!--/.logo-->
+                </div>
+            </div>
+        </div>
+        <div class="main-navbar">
+            <div class="container">
+                <nav class="navbar navbar-expand-md navbar-light">
+                    <a class="navbar-brand" href="{{ route('home') }}">
+                        <img src="{{ asset('img/doc/pic1.jpeg') }}" alt="image">
+                    </a>
+                    <div class="collapse navbar-collapse mean-menu" id="navbarSupportedContent">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a href="{{ route('home') }}" class="nav-link active"> Home
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="{{ route('about') }}" class="nav-link">About</a>
+                            </li>
+                            {{-- <li class="nav-item">
+                                <a href="#" class="nav-link ">Department</a>
+                            </li> --}}
+
+
+                            <li class="nav-item">
+                                <a href="contact.html" class="nav-link">Blog</a>
+                            </li>
+                        </ul><!--/.navbar-nav -->
+                        <div class="others-options d-flex align-items-center">
+                            <div class="option-item d-none d-xl-inline-block">
+                                <a href="doctor-appointment.html" class="btn">Appointment</a>
+                            </div>
+                        </div><!--/.others-options-->
+                    </div>
+                </nav><!--/.navbar-->
+            </div>
+        </div>
+    </div>
+</header>
