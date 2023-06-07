@@ -6,10 +6,10 @@
                     <div class="row g-4 gy-5">
                         <div class="col-sm-6 col-lg-3">
                             <div class="ftr-widget about">
-                                <img style="border-radius: 100%; width: 10rem; height: 10rem;" src="img/doc/pic1.jpeg" alt="">
+                                <img style="border-radius: 100%; width: 10rem; height: 10rem;" src="{{ asset('img/doc/pic1.jpeg') }}" alt="">
                                 <ul class="socials">
-                                    <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
-                                    <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                                    <li><a href="https://www.facebook.com/drhalimkhan?mibextid=ZbWKwL"><i class="fa-brands fa-facebook-f"></i></a></li>
+                                    <li><a href="https://www.facebook.com/profile.php?id=100063774326038&mibextid=ZbWKwL"><i class="fa-brands fa-facebook-f"></i></a></li>
                                     <li><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li>
                                     <li><a href="#"><i class="fa-brands fa-youtube"></i></a></li>
                                 </ul>
@@ -21,9 +21,9 @@
                                 <h2>Dr. M A Halim Khan </h2>
                                     MBBS, BCS (Health)  <br>
                                     MD - Endocrinology & Metabolism  <br>
-                                    Trained on advanced endocrinology (Singapore) <br>
-                                    Trained on advanced Diabetology (Boston, USA) <br>
-                                    Assistant Professor of endocrinology Shaheed Suhrawardy medical College & Hospital Diabetes, Thyroid & Hormone Specialist
+                                    Trained on Advanced Endocrinology (Singapore) <br>
+                                    Trained on Advanced Diabetology (Boston, USA) <br>
+                                    Assistant Professor of Endocrinology Shaheed Suhrawardy Medical College & Hospital Diabetes, Thyroid & Hormone Specialist
                                     </p>
                                 <!-- <ul class="socials">
                                     <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
@@ -39,22 +39,22 @@
                             <div class="ftr-widget">
                                 <h2>Our Service </h2>
                                 <ul class="navs">
-                                    <li><a href="#"> Diabetes</a></li>
-                                    <li><a href="#"> Hypothyroidism & Pregnancy</a></li>
-                                    <li><a href="#"> Diabetes & Pregnancy</a></li>
-                                    <li><a href="#"> Polycystic ovary syndrome</a></li>
-                                    <li><a href="#"> Hirsutism</a></li>
-                                    <li><a href="#"> Postmenopausal Syndrome</a></li>
-                                    <li><a href="#"> Hormone & Bodyache</a></li>
-                                    <li><a href="#"> Burning Sensation of Limbs</a></li>
-                                    <li><a href="#"> Polyuria</a></li>
-                                    <li><a href="#"> Obesity</a></li>
-                                    <li><a href="#"> Thyroid Cancers</a></li>
-                                    <li><a href="#"> Cholesterol disorders</a></li>
-                                    <li><a href="#"> Fatty liver</a></li>
-                                    <li><a href="#"> Metabolic disorders</a></li>
-                                    <li><a href="#"> Short Stature</a></li>
-                                    <li><a href="#"> Tall Stature</a></li>
+                                    <li><a href="{{ route('diabetes') }}"> Diabetes</a></li>
+                                    <li><a href="{{ route('hypothyroidism&Pregnancy') }}"> Hypothyroidism & Pregnancy</a></li>
+                                    <li><a href="{{ route('diabetes&Pregnancy') }}"> Diabetes & Pregnancy</a></li>
+                                    <li><a href="{{ route('polycysticOvarySyndrome') }}"> Polycystic ovary syndrome</a></li>
+                                    <li><a href="{{ route('hirsutism') }}"> Hirsutism</a></li>
+                                    <li><a href="{{ route('postmenopausalSyndrome') }}"> Postmenopausal Syndrome</a></li>
+                                    <li><a href="{{ route('hormoneBodyache') }}"> Hormone & Bodyache</a></li>
+                                    <li><a href="{{ route('burningSensationOfLimbs') }}"> Burning Sensation of Limbs</a></li>
+                                    {{-- <li><a href="{{ route(' ') }}"> Polyuria</a></li> --}}
+                                    {{-- <li><a href="{{ route(' ') }}"> Obesity</a></li> --}}
+                                    {{-- <li><a href="{{ route(' ') }}"> Thyroid Cancers</a></li> --}}
+                                    {{-- <li><a href="{{ route(' ') }}"> Cholesterol disorders</a></li> --}}
+                                    {{-- <li><a href="{{ route(' ') }}"> Fatty liver</a></li> --}}
+                                    {{-- <li><a href="{{ route(' ') }}"> Metabolic disorders</a></li> --}}
+                                    {{-- <li><a href="{{ route(' ') }}"> Short Stature</a></li> --}}
+                                    {{-- <li><a href="{{ route(' ') }}"> Tall Stature</a></li> --}}
                                 </ul>
                             </div><!--/.ftr-widget-->
                         </div>

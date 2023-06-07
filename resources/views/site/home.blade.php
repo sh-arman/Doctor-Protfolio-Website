@@ -15,16 +15,16 @@
                     <p>
                         MBBS, BCS (Health)  <br>
                         MD - Endocrinology & Metabolism  <br>
-                        Trained on advanced endocrinology (Singapore)  <br>
-                        Trained on advanced Diabetology (Boston, USA) <br>
-                        Assistant Professor of endocrinology Shaheed Suhrawardy medical College & Hospital Diabetes, Thyroid & Hormone Specialist
+                        Trained on Advanced Endocrinology (Singapore)  <br>
+                        Trained on Advanced Diabetology (Boston, USA) <br>
+                        Assistant Professor of Endocrinology Shaheed Suhrawardy Medical College & Hospital Diabetes, Thyroid & Hormone Specialist
                     </p>
                     <a href="{{ route('about') }}" class="btn v2">Read More</a>
                 </div><!--/.hero-content-inner-v2-->
             </div>
             <div class="col-md-6">
                 <div class="right-img-banner-v2">
-                    <img data-aos="flip-down" src="{{ asset("img/doc/pic5.jpeg") }}" alt="">
+                    <img data-aos="flip-down" src="{{ asset("img/doc/pic25.jpeg") }}" alt="">
                 </div><!--/.right-img-banner-v2-->
             </div>
         </div>
@@ -43,9 +43,9 @@
                 <div class="about-right-content-v2">
                     <div class="sec-title">
                         <h3 class="d-flex align-items-center"><span class="tb d-flex"><span data-aos="fade-left"></span><span data-aos="fade-right"></span></span> About Dr. M A Halim Khan </h3>
-                        <h2>Assistant Professor of endocrinology Shaheed Suhrawardy medical College & Hospital Diabetes, Thyroid & Hormone Specialist</h2>
+                        <h2>Assistant Professor of Endocrinology Shaheed Suhrawardy Medical College & Hospital Diabetes, Thyroid & Hormone Specialist</h2>
                         <p>
-                            Dr. M A Halim Khan is an esteemed and highly experienced endocrinologist with a vast wealth of knowledge in the field of endocrinology. With extensive expertise in the management and treatment of various endocrine disorders, including diabetes, thyroid disorders, and hormone-related conditions, Dr. Khan stands out as a leading authority in his field.
+                            Dr. M A Halim Khan is an esteemed and highly experienced Endocrinologist with a vast wealth of knowledge in the field of Endocrinology. With extensive expertise in the management and treatment of various endocrine disorders, including diabetes, thyroid disorders, and hormone-related conditions, Dr. Khan stands out as a leading authority in his field.
                         </p>
                         <!-- <ul class="bullet-list-icon row row-cols-1 row-cols-sm-2 g-0">
                             <li class="col">
@@ -63,7 +63,7 @@
                                 <p>Employees will always be my top priory</p>
                             </li>
                         </ul> -->
-                        <a href="about.html" class="btn">Read More</a>
+                        <a href="{{ route('about') }}" class="btn">Read More</a>
                     </div>
                 </div><!--/.about-left-content-->
             </div>
@@ -289,7 +289,7 @@
 <!--our services end-->
 
 
-<!--portfolio sec start-->
+{{-- <!--portfolio sec start-->
 <section class="portfolio-sec px-120">
     <div class="container">
         <div class="row">
@@ -398,7 +398,7 @@
         </div>
     </div><!--/.container-->
 </section>
-<!--portfolio sec end-->
+<!--portfolio sec end--> --}}
 
 <!--appointment form sec start-->
 <div class="appointment-sec-v2 px-120 overflow-hidden">

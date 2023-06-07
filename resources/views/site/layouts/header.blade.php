@@ -13,7 +13,7 @@
                                 <a href="#"><i class='fa-solid fa-envelope'></i> dr.mahalimkhan@gmail.com</a>
                             </li>
                             <li class="d-none d-xl-inline-block">
-                                <a href="#"><i class="fa-solid fa-location-dot"></i> Farazy Hospital, Banasree, Dhaka</a>
+                                <a href="https://goo.gl/maps/LPPgVF7wLBu5aJ297" target="_blank"><i class="fa-solid fa-location-dot"></i> Farazy Hospital, Banasree, Dhaka</a>
                             </li>
                         </ul>
                     </div><!--/.left-content-top-->
@@ -27,14 +27,14 @@
                             <li>
                                 <a title="Facebook Page" href="https://www.facebook.com/profile.php?id=100063774326038&mibextid=ZbWKwL"><i class='fa-brands fa-facebook-f' ></i></a>
                             </li>
-                            <li>
+                            {{-- <li>
                                 <a href="#"><i class='fa-brands fa-linkedin-in' ></i></a>
                             </li>
                             <li>
                                 <a href="#"><i class='fa-brands fa-twitter' ></i></a>
-                            </li>
+                            </li> --}}
                             <li>
-                                <a href="#"><i class='fa-brands fa-youtube' ></i></a>
+                                <a title="Youtube" href="https://youtube.com/@dr.m.ahalimkhan2992"><i class='fa-brands fa-youtube' ></i></a>
                             </li>
                             <!-- <li>
                                 <div id="options"
@@ -67,6 +67,7 @@
                     <a class="navbar-brand" href="{{ route('home') }}">
                         <img src="{{ asset('img/doc/pic1.jpeg') }}" alt="image">
                     </a>
+                    <p class="nav-link active">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dr. M A Halim Khan</p>
                     <div class="collapse navbar-collapse mean-menu" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto">
                             <li class="nav-item">
