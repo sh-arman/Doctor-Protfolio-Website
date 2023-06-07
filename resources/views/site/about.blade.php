@@ -16,8 +16,8 @@
                         <div class="sec-title">
                             <h3 class="d-flex align-items-center"><span class="tb d-flex"><span data-aos="fade-left"></span><span data-aos="fade-right"></span></span> About</h3>
                             <p>
-                                <h2> Dr. M A Halim Khan</h2>
-                                An esteemed and highly experienced endocrinologist with a vast wealth of knowledge in the field of endocrinology. With extensive expertise in the management and treatment of various endocrine disorders, including diabetes, thyroid disorders, and hormone-related conditions, Dr. Khan stands out as a leading authority in his field. His particular focus lies in the diagnosis and management of thyroid diseases, encompassing thyroid nodules, goiters, and thyroid cancer. Additionally, he possesses comprehensive proficiency in the treatment of diabetes, offering tailored care to patients that encompasses insulin therapy, lifestyle modifications, and nutritional counseling. Dr. Khan's patient-centered approach is renowned for its compassion and dedication. He takes the time to actively listen to his patients' concerns, ensuring a thorough understanding of their condition and presenting them with clear explanations of their treatment options. Collaborating closely with his patients, he develops personalized treatment plans that best align with their unique needs and supports them in attaining their health goals. As a result, Dr. Khan has earned a stellar reputation as one of the foremost endocrinologists in his field, recognized for his unwavering commitment to his patients' well-being.
+                                <h2> Dr. M A Halim Khan </h2>
+                                An esteemed and highly experienced endocrinologist with a vast wealth of knowledge in the field of Endocrinology. With extensive expertise in the management and treatment of various endocrine disorders, including diabetes, thyroid disorders, and hormone-related conditions, Dr. Khan stands out as a leading authority in his field. His particular focus lies in the diagnosis and management of thyroid diseases, encompassing thyroid nodules, goiters, and thyroid cancer. Additionally, he possesses comprehensive proficiency in the treatment of diabetes, offering tailored care to patients that encompasses insulin therapy, lifestyle modifications, and nutritional counseling. Dr. Khan's patient-centered approach is renowned for its compassion and dedication. He takes the time to actively listen to his patients' concerns, ensuring a thorough understanding of their condition and presenting them with clear explanations of their treatment options. Collaborating closely with his patients, he develops personalized treatment plans that best align with their unique needs and supports them in attaining their health goals. As a result, Dr. Khan has earned a stellar reputation as one of the foremost endocrinologists in his field, recognized for his unwavering commitment to his patients' well-being.
                             </p>
                             {{-- <h2>Assistant Professor of endocrinology Shaheed Suhrawardy medical College & Hospital Diabetes, Thyroid & Hormone Specialist</h2>
                             <p>MBBS, BCS (Health) <br>
@@ -79,7 +79,7 @@
                                     </svg>
                                 </div>
                                 <p>
-                                    1. MBBS - From Mymensingh medical College (2003)  <br>
+                                    1. MBBS - From Mymensingh Medical College (2003)  <br>
                                     2. BCS - Health <br>
                                     3. MD (Endocrinology & Metabolism) - From BSMMU (2016) <br>
                                 </p>
@@ -101,8 +101,8 @@
                                     </svg>
                                 </div>
                                 <p>
-                                    1.	Trained in advanced endocrinology from MAYO Clinic (Singapore). <br>
-                                    2.	Trained in advanced Diabetology from Boston University (USA)
+                                    1.	Trained in Advanced Endocrinology from MAYO Clinic (Singapore). <br>
+                                    2.	Trained in Advanced Diabetology from Boston University (USA)
                                 </p>
                             </div>
                         </div>
@@ -127,7 +127,7 @@
                                     1. Member of American Diabetes Association (ADA) <br>
                                     2. Member of American Association of Clinical Endocrinology (AACE) <br>
                                     3. Executive Committee member of Association of Clinical Endocrinologist & Diabetologist of Bangladesh (ACEDB) <br>
-                                    4. Information, communication & Public Relations Secretary of ACEDB <br>
+                                    4. Information, Communication & Public Relations Secretary of ACEDB <br>
                                     5. Member of Bangladesh Endocrine Society (BES)
                                 </p>
                             </div><!--/.testimonial-inner-wrap-->
@@ -148,8 +148,8 @@
                                     </svg>
                                 </div>
                                 <p>
-                                    1.	Speaker of govt. NCD programme of Bangladesh at tertiary care hospitals. <br>
-                                    2.	Used to speak at national & international seminars. <br>
+                                    1.	Speaker of govt. NCD programme of Bangladesh at Tertiary Care Hospitals. <br>
+                                    2.	Used to speak at National & International seminars. <br>
 
                                     Media link: Regular @ National Electronic & print medias as a guest to talk about health-related issues. <br>
 

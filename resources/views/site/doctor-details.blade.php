@@ -37,11 +37,11 @@
                         </div>
                         <div class="d-nm">
                             <h3>Dr. M A Halim Khan</h3>
-                            <h5>Assistant Professor of endocrinology Shaheed Suhrawardy medical College & Hospital Diabetes, Thyroid & Hormone Specialist</h5>
+                            <h5>Assistant Professor of Endocrinology Shaheed Suhrawardy Medical College & Hospital Diabetes, Thyroid & Hormone Specialist</h5>
                             <p>MBBS, BCS (Health)  <br>
                                 MD - Endocrinology & Metabolism  <br>
-                                Trained on advanced endocrinology (Singapore) <br>
-                                Trained on advanced Diabetology (Boston, USA) <br>
+                                Trained on Advanced Endocrinology (Singapore) <br>
+                                Trained on Advanced Diabetology (Boston, USA) <br>
                                 </p>
                         </div>
                         <div class="d-nm">
@@ -50,12 +50,13 @@
                                 E-mail: dr.mahalimkhan@gmail.com</p>
                         </div>
                         <div class="d-social">
-                            <h3>follow Me Social</h3>
+                            <h3>Follow Me Social</h3>
                             <ul class="social">
-                                <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
-                                <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
-                                <li><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li>
-                                <li><a href="#"><i class="fa-brands fa-youtube"></i></a></li>
+                                <li><a title="Facebook ID" href="https://www.facebook.com/drhalimkhan?mibextid=ZbWKwL"><i class="fa-brands fa-facebook-f"></i></a></li>
+                                <li><a title="Facebook Page" href="https://www.facebook.com/profile.php?id=100063774326038&mibextid=ZbWKwL"><i class="fa-brands fa-facebook-f"></i></a></li>
+                                {{-- <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li> --}}
+                                <li><a title="Youtube" href="https://youtube.com/@dr.m.ahalimkhan2992"><i class="fa-brands fa-youtube"></i></a></li>
                                 {{-- <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li> --}}
                             </ul>
                         </div>
@@ -77,7 +78,7 @@
                 <div class="col-md-7 col-lg-8">
                     <div class="right-content-dDetails">
                         <h2>About Dr. M A Halim Khan</h2>
-                        <p> An esteemed and highly experienced endocrinologist with a vast wealth of knowledge in the field of endocrinology. With extensive expertise in the management and treatment of various endocrine disorders, including diabetes, thyroid disorders, and hormone-related conditions, Dr. Khan stands out as a leading authority in his field. His particular focus lies in the diagnosis and management of thyroid diseases, encompassing thyroid nodules, goiters, and thyroid cancer. Additionally, he possesses comprehensive proficiency in the treatment of diabetes, offering tailored care to patients that encompasses insulin therapy, lifestyle modifications, and nutritional counseling. Dr. Khan's patient-centered approach is renowned for its compassion and dedication. </p>
+                        <p>An esteemed and highly experienced endocrinologist with a vast wealth of knowledge in the field of endocrinology. With extensive expertise in the management and treatment of various endocrine disorders, including diabetes, thyroid disorders, and hormone-related conditions, Dr. Khan stands out as a leading authority in his field. His particular focus lies in the diagnosis and management of thyroid diseases, encompassing thyroid nodules, goiters, and thyroid cancer. Additionally, he possesses comprehensive proficiency in the treatment of diabetes, offering tailored care to patients that encompasses insulin therapy, lifestyle modifications, and nutritional counseling. Dr. Khan's patient-centered approach is renowned for its compassion and dedication. </p>
                         <p>He takes the time to actively listen to his patients' concerns, ensuring a thorough understanding of their condition and presenting them with clear explanations of their treatment options. Collaborating closely with his patients, he develops personalized treatment plans that best align with their unique needs and supports them in attaining their health goals. As a result, Dr. Khan has earned a stellar reputation as one of the foremost endocrinologists in his field, recognized for his unwavering commitment to his patients' well-being.</p>
                         <hr>
                         <div class="row">
@@ -96,7 +97,7 @@
                                             <tr>
                                                 <td>2003</td>
                                                 <td>MBBS </td>
-                                                <td>Mymensingh medical College </td>
+                                                <td>Mymensingh Medical College </td>
                                             </tr>
                                             <tr>
                                                 <td>2016</td>
@@ -174,11 +175,11 @@
                                 <h2>Skills of Doctor</h2>
                                 <div class="single-progress">
                                     <label class="d-flex justify-content-between">
-                                        <span>Client Satisfaction</span>
-                                        <span>85%</span>
+                                        <span>Patient Satisfaction</span>
+                                        <span>99%</span>
                                     </label>
                                     <div class="progress">
-                                        <div class="progress-bar" data-aos="fade-right" data-aos-easing="linear" data-aos-duration="1000" data-aos-anchor-placement="top bottom" role="progressbar" aria-label="Basic example" style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                                        <div class="progress-bar" data-aos="fade-right" data-aos-easing="linear" data-aos-duration="1000" data-aos-anchor-placement="top bottom" role="progressbar" aria-label="Basic example" style="width: 99%" aria-valuenow="99" aria-valuemin="0" aria-valuemax="100"></div>
                                     </div>
                                 </div><!--/.single-progress-->
                                 <div class="single-progress">
@@ -192,7 +193,7 @@
                                 </div><!--/.single-progress-->
                                 <div class="single-progress">
                                     <label class="d-flex justify-content-between">
-                                        <span>Client Referral</span>
+                                        <span>Patient Referral</span>
                                         <span>70%</span>
                                     </label>
                                     <div class="progress st3">
