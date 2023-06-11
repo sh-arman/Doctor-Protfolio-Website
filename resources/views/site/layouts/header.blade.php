@@ -65,25 +65,35 @@
             <div class="container">
                 <nav class="navbar navbar-expand-md navbar-light">
                     <a class="navbar-brand" href="{{ route('home') }}">
-                        <img src="{{ asset('img/doc/pic1.jpeg') }}" alt="image">
+                        <img style="border-radius: 100%; width: 4rem; height: 4rem;" src="{{ asset('img/doc/pic1.jpeg') }}" alt="image">
                     </a>
-                    <p class="nav-link active">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dr. M A Halim Khan</p>
+                    <a class="nav-link active" href="{{ route('home') }}">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dr. M A Halim Khan</a>
                     <div class="collapse navbar-collapse mean-menu" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto">
+
+
+
+
                             <li class="nav-item">
                                 <a href="{{ route('home') }}" class="nav-link active"> Home
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a href="{{ route('about') }}" class="nav-link">About</a>
+                                <a href="{{ route('about') }}" class="nav-link"> About <i class="fa-solid fa-chevron-down"></i>
+                                </a>
+                                <ul class="dropdown-menu">
+                                <li class="nav-item">
+                                    <a href="{{ route('about-bn') }}" class="nav-link">জীবন বৃত্তান্ত</a>
+                                </li>
+                                </ul>
                             </li>
-                            {{-- <li class="nav-item">
-                                <a href="#" class="nav-link ">Department</a>
-                            </li> --}}
+                            <li class="nav-item">
+                                <a href="{{ route('endocrineDisorders') }}" class="nav-link ">Endocrine Disorders</a>
+                            </li>
 
 
                             <li class="nav-item">
-                                <a href="contact.html" class="nav-link">Blog</a>
+                                {{-- <a href="contact.html" class="nav-link">Blog</a> --}}
                             </li>
                         </ul><!--/.navbar-nav -->
                         <div class="others-options d-flex align-items-center">

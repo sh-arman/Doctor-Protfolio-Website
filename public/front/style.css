@@ -2190,8 +2190,8 @@ Start Footer style
 .inner-ftr-info{
   background: var(--clr-theme-primary);
   border: 10px solid var(--clr-common-white);
-  border-radius:20px;
-  padding: 37px;
+  border-radius:30px;
+  padding: 10px;
 }
 .inner-ftr-info .row .border-right,
 .inner-ftr-info .row .col-lg-4{
@@ -2200,33 +2200,38 @@ Start Footer style
 .ftr-info-wrap {
   position: relative;
   padding-left: 105px;
-  min-height: 80px;
+  min-height: 200px;
+  background: var(--clr-common-white);
+  border-radius:20px;
+  border: 1px solid var(--clr-theme-primary);
 }
 .ftr-info-wrap .icon {
   width: 80px;
   height: 80px;
-  background: var(--clr-theme-secondary);
+  /* background: var(--clr-theme-secondary); */
   text-align: center;
   border-radius: 50%;
   line-height: 80px;
   position: absolute;
-  left: 0;
-  top: 0;
+  left: 10px;
+  top: 25%;
 }
 .ftr-info-wrap .icon img {
   vertical-align: middle;
 }
 .ftr-info-wrap h4 {
-  color: var(--clr-common-white);
+  color: var(--clr-theme-primary);
   margin-bottom: 20px;
+  padding-top: 10px;
 }
 .ftr-info-wrap p {
-  max-width: 190px;
-  color: var(--clr-common-white);
+  /* max-width: 190px; */
+  /* height: 40px; */
+  color: var(--clr-body-heading);
 }
 .ftr-info-wrap p a {
-  color: var(--clr-common-white);
-  word-break: break-all;
+  color: var(--clr-body-heading);
+  /* word-break: break-all; */
 }
 
 .footers{
@@ -2236,7 +2241,7 @@ Start Footer style
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
-  padding-top: 210px;
+  padding-top: 50px;
   margin-top: -90px;
 }
 .footers:after{
@@ -2263,7 +2268,7 @@ Start Footer style
 }
 .ftr-widget.about p{
   padding-top: 35px;
-  max-width: 314px;
+  /* max-width: 314px; */
 }
 
 .ftr-widget .socials {
@@ -3259,15 +3264,19 @@ Start Home 3 style
   background-color: var(--clr-theme-primary);
   background-attachment: fixed;
 }
+.custom-tabs .nav-item {
+    margin: 3px;
+}
 .custom-tabs .nav-link {
   background: var(--clr-bg-white);
   border-radius: 500px;
-  text-align: left;
-  height: 80px;
-  line-height: 80px;
   padding: 0;
+  height: 60px;
+  /* line-height: 30px; */
+  display: table-cell;
+  vertical-align: middle;
   padding-right: 8px;
-  padding-left: 88px;
+  padding-left: 70px;
   position: relative;
   font-weight: 700;
   font-size: 20px;
@@ -3276,13 +3285,13 @@ Start Home 3 style
 .custom-tabs .nav-link span {
   display: inline-block;
   background: var(--clr-theme-secondary);
-  width: 54px;
-  height: 54px;
+  width: 45px;
+  height: 45px;
   border-radius: 50%;
   text-align: center;
   position: absolute;
-  left: 13px;
-  top: 13px;
+  left: 10px;
+  top: 8px;
   line-height: 51px;
 }
 .custom-tabs .nav-link span img {
@@ -4032,7 +4041,7 @@ Start Page Breadcrumb style
   background-repeat: no-repeat;
   background-size: cover;
   background-position: right center;
-  padding: 110px 0;
+  padding: 20px 0;
   position: relative;
   z-index: 1;
 }
@@ -4054,7 +4063,7 @@ Start Page Breadcrumb style
   color: var(--clr-common-white);
 }
 .breadcrumb .active{
-  color: var(--clr-theme-secondary);
+  color: var(--clr-common-white);
 }
 .breadcrumb-item+.breadcrumb-item::before{
   content: '-';

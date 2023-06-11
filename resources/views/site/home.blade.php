@@ -24,7 +24,7 @@
             </div>
             <div class="col-md-6">
                 <div class="right-img-banner-v2">
-                    <img data-aos="flip-down" src="{{ asset("img/doc/pic25.jpeg") }}" alt="">
+                    <img data-aos="flip-down" src="{{ asset("img/doc/pic29-1.jpg") }}" alt="">
                 </div><!--/.right-img-banner-v2-->
             </div>
         </div>
@@ -36,7 +36,7 @@
 <section class="about-sec-medifest v2 position-relative">
     <div class="left-img-about-v2 d-flex justify-content-center align-items-center">
         <img src="{{ asset("img/doc/pic10.jpeg") }}" alt="">
-    </div><!--/.right-content-about-->
+    </div>
     <div class="container">
         <div class="row align-items-center">
             <div class="col-md-12 col-lg-6 ms-auto">
@@ -47,246 +47,160 @@
                         <p>
                             Dr. M A Halim Khan is an esteemed and highly experienced Endocrinologist with a vast wealth of knowledge in the field of Endocrinology. With extensive expertise in the management and treatment of various endocrine disorders, including diabetes, thyroid disorders, and hormone-related conditions, Dr. Khan stands out as a leading authority in his field.
                         </p>
-                        <!-- <ul class="bullet-list-icon row row-cols-1 row-cols-sm-2 g-0">
-                            <li class="col">
-                                <div class="icon">
-                                    <img src="img/icon/rocket.png" alt="">
-                                </div>
-                                <h4>Modern Technology</h4>
-                                <p>Fully committed to the success company</p>
-                            </li>
-                            <li class="col">
-                                <div class="icon">
-                                    <img src="img/icon/doctor.png" alt="">
-                                </div>
-                                <h4>Certified Doctors</h4>
-                                <p>Employees will always be my top priory</p>
-                            </li>
-                        </ul> -->
                         <a href="{{ route('about') }}" class="btn">Read More</a>
                     </div>
-                </div><!--/.about-left-content-->
+                </div>
             </div>
-
         </div>
-    </div><!--/.container-->
+    </div>
 
 </section>
 <!--about medifest end-->
 
-<!--our services v2 start-->
-<section class="services-sec-v2 px-120">
-    <div class="container">
-        <div class="row">
-            <div class="col-12">
-                <div class="sec-title text-center mb-50">
-                    <h3 class="d-flex align-items-center justify-content-center"><span class="tb d-flex"><span data-aos="fade-left"></span><span data-aos="fade-right"></span></span> Our Treatment</h3>
-                    <h2>Explore Treatment</h2>
+
+    <!--our service v3 start-->
+    <section class="our-service-v3-sec px-120">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="sec-title text-center mb-50">
+                        <h3 class="d-flex align-items-center justify-content-center text-white"><span class="tb clr3 d-flex"><span data-aos="fade-left" ></span><span data-aos="fade-right" ></span></span> Dr M A Halim Khan</h3>
+                        <h2 class="text-white">Special Treatments</h2>
+                    </div>
                 </div>
-            </div>
-            <div class="col-12">
-                <div class="row g-4">
-                    <div class="col-md-3">
-                        <div class="service-inner-v2" data-aos="zoom-in">
-                            <div class="imgs">
-                                <img src="img/ser/diabetis-pic.webp" alt="">
-                                <div class="icon">
-                                    <img src="{{ asset('img/ser/diabetis.png') }}" alt="">
-                                </div>
-                            </div>
-                            <h3>Diabetes</h3>
-                            <a href="service-details.html">Read More <i class="fa-solid fa-arrow-up"></i></a>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="service-inner-v2" data-aos="zoom-in" data-aos-delay="200">
-                            <div class="imgs">
-                                <img src="img/ser/hypothyroidism-in-pregnancy.jpg" alt="">
-                                <div class="icon">
-                                    <img src="img/ser/Hypothyroidism & Pregnancy.png" alt="">
-                                </div>
-                            </div>
-                                <h3>Hypothyroidism & Pregnancy</h3>
-                                <a href="service-details.html">Read More <i class="fa-solid fa-arrow-up"></i></a>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="service-inner-v2" data-aos="zoom-in" data-aos-delay="400">
-                            <div class="imgs">
-                                <img src="img/ser/Diabetes & Pregnancy-pic.png" alt="">
-                                <div class="icon">
-                                    <img src="img/ser/Diabetes & Pregnancy.png" alt="">
-                                </div>
-                            </div>
-                            <h3>Diabetes & Pregnancy</h3>
-                            <a href="service-details.html">Read More <i class="fa-solid fa-arrow-up"></i></a>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="service-inner-v2" data-aos="zoom-in">
-                            <div class="imgs">
-                                <img src="img/ser/Polycystic ovary syndrome-pic.jpg" alt="">
-                                <div class="icon">
-                                    <img src="img/ser/Polycystic ovary syndrome.jpg" alt="">
-                                </div>
-                            </div>
-                            <h3>Polycystic ovary syndrome</h3>
-                            <a href="service-details.html">Read More <i class="fa-solid fa-arrow-up"></i></a>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="service-inner-v2" data-aos="zoom-in" data-aos-delay="200">
-                            <div class="imgs">
-                                <img src="img/ser/Hirsutism-pic.jpg" alt="">
-                                <div class="icon">
-                                    <img src="img/ser/Hirsutism.jpg" alt="">
-                                </div>
-                            </div>
-                            <h3>Hirsutism</h3>
-                            <a href="service-details.html">Read More <i class="fa-solid fa-arrow-up"></i></a>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="service-inner-v2" data-aos="zoom-in" data-aos-delay="400">
-                            <div class="imgs">
-                                <img src="img/ser/Postmenopausal Syndrome-pic.webp" alt="">
-                                <div class="icon">
-                                    <img src="img/ser/Postmenopausal Syndrome.jpg" alt="">
-                                </div>
-                            </div>
-                            <h3>Postmenopausal Syndrome</h3>
-                            <a href="service-details.html">Read More <i class="fa-solid fa-arrow-up"></i></a>
-                        </div>
-                    </div>
+                <div class="col-12">
+                    <ul class="nav custom-tabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('diabetes') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Diabetes
+                            </a>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('thyroidHormoneProblems') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Thyroid hormone problems
+                            </a>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('hormonalProblems') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Hormonal problems
+                            </a>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('menstrualAndBreastProblems') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Menstrual and breast problems
+                            </a>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('infertilityDueToHormonalProblems') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Infertility due to hormonal problems
+                            </a>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('overweightAndObese') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Overweight and obese
+                            </a>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('cholesterolAndFatProblems') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Cholesterol and fat problems
+                            </a>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('extraShortForAge') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Extra short for age
+                            </a>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('largeMaleBreasts') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Large male breasts
+                            </a>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('excessivePhysicalWeakness') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Excessive physical weakness
+                            </a>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('calciumProblemInTheBody') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Calcium problem in the body
+                            </a>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('lossOfMemory') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Loss of memory
+                            </a>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('highBloodPressure') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> High blood pressure
+                            </a>
+                        </li>
+                         <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('adolescentProblems') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Adolescent problems
+                            </a>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('maleTesticularProblems') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Male testicular problems
+                            </a>
+                        </li>
 
-                    <div class="col-md-3">
-                        <div class="service-inner-v2" data-aos="zoom-in" data-aos-delay="400">
-                            <div class="imgs">
-                                <img src="img/ser/Hormone & Bodyache-pic.jpg" alt="">
-                                <div class="icon">
-                                    <img src="img/ser/Hormone & Bodyache.png" alt="">
-                                </div>
-                            </div>
-                            <h3>Hormone & Bodyache</h3>
-                            <a href="service-details.html">Read More <i class="fa-solid fa-arrow-up"></i></a>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="service-inner-v2" data-aos="zoom-in" data-aos-delay="400">
-                            <div class="imgs">
-                                <img src="img/ser/Burning Sensation of Limbs.jpg" alt="">
-                                <div class="icon">
-                                    <img src="img/ser/Burning hands_feet.png" alt="">
-                                </div>
-                            </div>
-                            <h3>Burning Sensation of Limbs</h3>
-                            <a href="service-details.html">Read More <i class="fa-solid fa-arrow-up"></i></a>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="service-inner-v2" data-aos="zoom-in" data-aos-delay="400">
-                            <div class="imgs">
-                                <img src="img/ser/Polyuria-pic.png" alt="">
-                                <div class="icon">
-                                    <img src="img/ser/Polyuria.jpg" alt="">
-                                </div>
-                            </div>
-                            <h3>Polyuria</h3>
-                            <a href="service-details.html">Read More <i class="fa-solid fa-arrow-up"></i></a>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="service-inner-v2" data-aos="zoom-in" data-aos-delay="400">
-                            <div class="imgs">
-                                <img src="img/ser/obesity.jpeg" alt="">
-                                <div class="icon">
-                                    <img src="img/ser/Overweight and obese .png" alt="">
-                                </div>
-                            </div>
-                            <h3>Obesity</h3>
-                            <a href="service-details.html">Read More <i class="fa-solid fa-arrow-up"></i></a>
-                        </div>
-                    </div>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('maleAndFemaleSexIssues') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Male and female sex issues
+                            </a>
+                        </li>
 
-                    <div class="col-md-3">
-                        <div class="service-inner-v2" data-aos="zoom-in" data-aos-delay="400">
-                            <div class="imgs">
-                                <img src="img/ser/Thyroid-Problems.jpeg" alt="">
-                                <div class="icon">
-                                    <img src="img/ser/thyroid.png" alt="">
-                                </div>
-                            </div>
-                            <h3>Thyroid Cancers</h3>
-                            <a href="service-details.html">Read More <i class="fa-solid fa-arrow-up"></i></a>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="service-inner-v2" data-aos="zoom-in" data-aos-delay="400">
-                            <div class="imgs">
-                                <img src="img/ser/Cholesterol and fat problems-pic.jpg" alt="">
-                                <div class="icon">
-                                    <img src="img/ser/Cholesterol and fat problems.png" alt="">
-                                </div>
-                            </div>
-                            <h3>Cholesterol disorders</h3>
-                            <a href="service-details.html">Read More <i class="fa-solid fa-arrow-up"></i></a>
-                        </div>
-                    </div>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('preventionOfBoneLoss') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Prevention of bone loss / back pain / body pain
+                            </a>
+                        </li>
 
-                    <div class="col-md-3">
-                        <div class="service-inner-v2" data-aos="zoom-in" data-aos-delay="400">
-                            <div class="imgs">
-                                <img src="img/ser/Fatty liver-pic.webp" alt="">
-                                <div class="icon">
-                                    <img src="img/ser/Fatty liver.jpg" alt="">
-                                </div>
-                            </div>
-                            <h3>Fatty liver</h3>
-                            <a href="service-details.html">Read More <i class="fa-solid fa-arrow-up"></i></a>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="service-inner-v2" data-aos="zoom-in" data-aos-delay="400">
-                            <div class="imgs">
-                                <img src="img/ser/Metabolic disorders-pic.png" alt="">
-                                <div class="icon">
-                                    <img src="img/ser/Metabolic disorders.jpg" alt="">
-                                </div>
-                            </div>
-                            <h3>Metabolic disorders</h3>
-                            <a href="service-details.html">Read More <i class="fa-solid fa-arrow-up"></i></a>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="service-inner-v2" data-aos="zoom-in" data-aos-delay="400">
-                            <div class="imgs">
-                                <img src="img/ser/extra short.jpeg" alt="">
-                                <div class="icon">
-                                    <img src="img/ser/Extra short for age.png" alt="">
-                                </div>
-                            </div>
-                            <h3>Short Stature</h3>
-                            <a href="service-details.html">Read More <i class="fa-solid fa-arrow-up"></i></a>
-                        </div>
-                    </div>
-                    <div class="col-md-3">
-                        <div class="service-inner-v2" data-aos="zoom-in" data-aos-delay="400">
-                            <div class="imgs">
-                                <img src="img/ser/Tall Stature-pic.jpg" alt="">
-                                <div class="icon">
-                                    <img src="img/ser/Tall Stature.jpg" alt="">
-                                </div>
-                            </div>
-                            <h3>Tall Stature</h3>
-                            <a href="service-details.html">Read More <i class="fa-solid fa-arrow-up"></i></a>
-                        </div>
-                    </div>
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('hormonalPsychologicalProblems') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Hormonal psychological problems
+                            </a>
+                        </li>
+
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('adrenalProblems') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Adrenal/pituitary/brain problems
+                            </a>
+                        </li>
+
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('suddenWeightGainLoss') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Sudden weight gain/loss
+                            </a>
+                        </li>
+
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('physicalAndMentalRestlessness') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Physical and mental restlessness
+                            </a>
+                        </li>
+
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('deficiencyAndExcessOfSaltInTheBody') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Deficiency and excess of salt in the body
+                            </a>
+                        </li>
+
+                        <li class="nav-item" role="presentation">
+                            <a class="nav-link active" href="{{ route('burningHandsFeet') }}" >
+                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Burning hands/feet
+                            </a>
+                        </li>
+
+
+
+                    </ul>
                 </div>
             </div>
         </div>
-    </div><!--/.container-->
-</section>
-<!--our services end-->
+    </section>
 
 
 {{-- <!--portfolio sec start-->
@@ -743,70 +657,169 @@
             <div class="col-12">
                 <div class="sec-title text-center mb-50">
                     <h3 class="d-flex align-items-center justify-content-center "><span class="tb d-flex"><span data-aos="fade-left"></span><span data-aos="fade-right"></span></span> Dr. M A Halim</h3>
-                    <h2>Publication</h2>
+                    <h2>Publication & Journal</h2>
                 </div>
             </div>
             <div class="col-12">
                 <div class="row g-4">
-                    <div class="col-md-4">
+                    <div class="col-md-3">
                         <div class="single-blog-inner" data-aos="fade-in" data-aos-delay="100">
                             <div class="imgs">
                                 <img src="img/publication/confirm.jpg" alt="">
-                                {{-- <span class="tag">Ct Scan Working</span> --}}
-                                <a href="blog-details.html" class="hidden-link">go there</a>
+                                {{-- <a href="blog-details.html" class="hidden-link">go there</a> --}}
                             </div>
                             <div class="cont">
                                 <ul class="meta">
                                     <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
-                                    {{-- <li><i class="fa-regular fa-calendar-days"></i> 10 Jan 2023</li> --}}
                                 </ul>
-                                <h4><a href="blog-details.html">
-                                    Confirm A Unique Guideline For Quick Revision & Correct Answer of MD/MS/MPhil/Diploma MCQs
-                                </a></h4>
-                                <a href="blog-details.html" class="readM">Read More <i class="fa-solid fa-long-arrow-right"></i></a>
+                                <h4>
+                                    {{-- <a href="blog-details.html"> --}}
+                                    {{-- Confirm A Unique Guideline For Quick Revision & Correct Answer of MD/MS/MPhil/Diploma MCQs --}}
+                                {{-- </a> --}}
+                            </h4>
+                                {{-- <a href="blog-details.html" class="readM">Read More <i class="fa-solid fa-long-arrow-right"></i></a> --}}
                             </div>
-                        </div><!--/.single-blog-inner-->
+                        </div>
                     </div>
-                    <div class="col-md-4">
+                    <div class="col-md-3">
                         <div class="single-blog-inner" data-aos="fade-in" data-aos-delay="300">
                             <div class="imgs">
-                                <img src="img/publication/ki khaben.jpg" alt="">
-                                {{-- <span class="tag">Research Laboratory</span> --}}
-                                <a href="blog-details.html" class="hidden-link">go there</a>
+                                <img src="{{ asset('img/publication/pub4.jpeg') }}" alt="">
+                                {{-- <a href="blog-details.html" class="hidden-link">go there</a> --}}
                             </div>
                             <div class="cont">
                                 <ul class="meta">
                                     <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
-                                    {{-- <li><i class="fa-regular fa-calendar-days"></i> 10 Jan 2023</li> --}}
                                 </ul>
-                                <h4><a href="blog-details.html">আজীবন সুস্থ থাকতে কী খাবেন কী করবেন</a></h4>
-                                <a href="blog-details.html" class="readM">Read More <i class="fa-solid fa-long-arrow-right"></i></a>
+                                <h4>
+                                    {{-- <a href="blog-details.html"> --}}
+                                        {{-- রমজানে ডায়েবেটিস রোগীর করণীয় --}}
+                                    {{-- </a> --}}
+                                </h4>
+                                {{-- <a href="blog-details.html" class="readM">Read More <i class="fa-solid fa-long-arrow-right"></i></a> --}}
                             </div>
-                        </div><!--/.single-blog-inner-->
+                        </div>
                     </div>
-                    <div class="col-md-4">
+                    <div class="col-md-3">
                         <div class="single-blog-inner" data-aos="fade-in" data-aos-delay="500">
                             <div class="imgs">
                                 <img src="img/publication/diabetics.jpg" alt="">
-                                {{-- <span class="tag">Doctors Meeting</span> --}}
-                                <a href="blog-details.html" class="hidden-link">go there</a>
+                                {{-- <a href="blog-details.html" class="hidden-link">go there</a> --}}
                             </div>
                             <div class="cont">
                                 <ul class="meta">
                                     <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
-                                    {{-- <li><i class="fa-regular fa-calendar-days"></i> 10 Jan 2023</li> --}}
                                 </ul>
-                                <h4><a href="blog-details.html">ডায়বেটিস নিয়ন্ত্রণের চাবি কাঠি </a></h4>
-                                <a href="blog-details.html" class="readM">Read More <i class="fa-solid fa-long-arrow-right"></i></a>
+                                <h4>
+                                    {{-- <a href="blog-details.html"> --}}
+                                        {{-- ডায়বেটিস নিয়ন্ত্রণের চাবি কাঠি --}}
+                                    {{-- </a> --}}
+                                </h4>
+                                {{-- <a href="blog-details.html" class="readM">Read More <i class="fa-solid fa-long-arrow-right"></i></a> --}}
                             </div>
-                        </div><!--/.single-blog-inner-->
+                        </div>
                     </div>
+                    <div class="col-md-3">
+                        <div class="single-blog-inner" data-aos="fade-in" data-aos-delay="500">
+                            <div class="imgs">
+                                <img src="{{ asset('img/publication/journal-1.png') }}" alt="">
+                                <a href="{{ asset('img/publication/journal-1.pdf') }}" class="hidden-link">go there</a>
+                            </div>
+                            <div class="cont">
+                                <ul class="meta">
+                                    <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                </ul>
+                                {{-- <h4> --}}
+                                    {{-- <a href="blog-details.html"> --}}
+                                        {{-- ডায়বেটিস নিয়ন্ত্রণের চাবি কাঠি --}}
+                                    {{-- </a> --}}
+                                {{-- </h4> --}}
+                                {{-- <a href="blog-details.html" class="readM">Read More <i class="fa-solid fa-long-arrow-right"></i></a> --}}
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="single-blog-inner" data-aos="fade-in" data-aos-delay="500">
+                            <div class="imgs">
+                                <img src="{{ asset('img/publication/journal-2.png') }}" alt="">
+                                <a href="{{ asset('img/publication/journal-2.pdf') }}" class="hidden-link">go there</a>
+                            </div>
+                            <div class="cont">
+                                <ul class="meta">
+                                    <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                </ul>
+                                {{-- <h4> --}}
+                                    {{-- <a href="blog-details.html"> --}}
+                                        {{-- ডায়বেটিস নিয়ন্ত্রণের চাবি কাঠি --}}
+                                    {{-- </a> --}}
+                                {{-- </h4> --}}
+                                {{-- <a href="blog-details.html" class="readM">Read More <i class="fa-solid fa-long-arrow-right"></i></a> --}}
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="single-blog-inner" data-aos="fade-in" data-aos-delay="500">
+                            <div class="imgs">
+                                <img src="{{ asset('img/publication/journal-3.png') }}" alt="">
+                                <a href="{{ asset('img/publication/journal-3.pdf') }}" class="hidden-link">go there</a>
+                            </div>
+                            <div class="cont">
+                                <ul class="meta">
+                                    <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                </ul>
+                                {{-- <h4> --}}
+                                    {{-- <a href="blog-details.html"> --}}
+                                        {{-- ডায়বেটিস নিয়ন্ত্রণের চাবি কাঠি --}}
+                                    {{-- </a> --}}
+                                {{-- </h4> --}}
+                                {{-- <a href="blog-details.html" class="readM">Read More <i class="fa-solid fa-long-arrow-right"></i></a> --}}
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="single-blog-inner" data-aos="fade-in" data-aos-delay="500">
+                            <div class="imgs">
+                                <img src="{{ asset('img/publication/journal-4.png') }}" alt="">
+                                <a href="{{ asset('img/publication/journal-4.pdf') }}" class="hidden-link">go there</a>
+                            </div>
+                            <div class="cont">
+                                <ul class="meta">
+                                    <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                </ul>
+                                {{-- <h4> --}}
+                                    {{-- <a href="blog-details.html"> --}}
+                                        {{-- ডায়বেটিস নিয়ন্ত্রণের চাবি কাঠি --}}
+                                    {{-- </a> --}}
+                                {{-- </h4> --}}
+                                {{-- <a href="blog-details.html" class="readM">Read More <i class="fa-solid fa-long-arrow-right"></i></a> --}}
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="single-blog-inner" data-aos="fade-in" data-aos-delay="500">
+                            <div class="imgs">
+                                <img src="{{ asset('img/publication/journal-5.png') }}" alt="">
+                                <a href="{{ asset('img/publication/journal-5.pdf') }}" class="hidden-link">go there</a>
+                            </div>
+                            <div class="cont">
+                                <ul class="meta">
+                                    <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                </ul>
+                                {{-- <h4> --}}
+                                    {{-- <a href="blog-details.html"> --}}
+                                        {{-- ডায়বেটিস নিয়ন্ত্রণের চাবি কাঠি --}}
+                                    {{-- </a> --}}
+                                {{-- </h4> --}}
+                                {{-- <a href="blog-details.html" class="readM">Read More <i class="fa-solid fa-long-arrow-right"></i></a> --}}
+                            </div>
+                        </div>
+                    </div>
+
                 </div>
             </div>
         </div>
-    </div><!--/.container-->
+    </div>
 </section>
-<!--publication sec end-->
 
 {{-- <!--blog sec start-->
 <section class="blog-sec px-120">
