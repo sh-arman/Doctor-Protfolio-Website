@@ -54,7 +54,7 @@ margin-bottom: 5.5rem;
                                 <a href="https://goo.gl/maps/vk8MkRpodJqF8WaDA" target="_blank">
                                     <h4>3.	D Akbar Healthcare ltd </h4>
                                     <p>Address: Bashundhara RA, House no-50, Road no-2, Block-D, Dhaka.</p>
-                                    <p>Phone: <a href="tel:12356">+88 1300936013</a></p>
+                                    <p>Phone: <a href="tel:01300936013">+88 1300936013</a></p>
                                     <p>Visiting Hour:  8.30pm to 10.30pm  </p>
                                     <p>Open Days:  Sunday, Tuesday and Wednesday </p>
                                 </a>
@@ -142,40 +142,6 @@ margin-bottom: 5.5rem;
                                 </ul>
                             </div><!--/.ftr-widget-->
                         </div>
-
-                        <!-- <div class="col-sm-6 col-lg-3">
-                            <div class="ftr-widget schedule">
-                                <h2>Opening Hours</h2>
-                                <div class="table-responsive">
-                                    <table>
-                                        <tr>
-                                            <td><i class="fa-solid fa-angles-right"></i> Monday:</td>
-                                            <td>09:00 am - 10.00 pm</td>
-                                        </tr>
-                                        <tr>
-                                            <td><i class="fa-solid fa-angles-right"></i> Tuesday:</td>
-                                            <td>09:00 am - 10.00 pm</td>
-                                        </tr>
-                                        <tr>
-                                            <td><i class="fa-solid fa-angles-right"></i> Wednesday:</td>
-                                            <td>09:00 am - 10.00 pm</td>
-                                        </tr>
-                                        <tr>
-                                            <td><i class="fa-solid fa-angles-right"></i> Thursday:</td>
-                                            <td>09:00 am - 10.00 pm</td>
-                                        </tr>
-                                        <tr>
-                                            <td><i class="fa-solid fa-angles-right"></i> Friday:</td>
-                                            <td>09:00 am - 10.00 pm</td>
-                                        </tr>
-                                        <tr>
-                                            <td><i class="fa-solid fa-angles-right"></i> Sat - Sunday:</td>
-                                            <td><span>Closed</span></td>
-                                        </tr>
-                                    </table>
-                                </div>
-                            </div>
-                        </div> -->
                     </div>
                 </div>
             </div>
@@ -188,12 +154,6 @@ margin-bottom: 5.5rem;
             <div class="col-md-12">
                 <p class="text-center">2023 © All rights reserved by Panacea Live</p>
             </div>
-            <!-- <div class="col-md-6">
-                <ul>
-                    <li><a href="#">Privacy Policy</a></li>
-                    <li><a href="#">Terms &amp; Conditions</a></li>
-                </ul>
-            </div> -->
         </div>
     </div>
 </div>

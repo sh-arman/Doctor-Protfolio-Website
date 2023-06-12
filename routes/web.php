@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Controller;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -47,4 +48,8 @@ Route::get('/service/deficiencyAndExcessOfSaltInTheBody', function () { return v
 Route::get('/service/burningHandsFeet', function () { return view('site.service.burningHandsFeet'); })->name('burningHandsFeet');
 
 Route::get('/service/endocrineDisorders', function () { return view('site.endocrineDisorders'); })->name('endocrineDisorders');
+
+
+Route::get('/service/appointment', function () { return view('site.appointment'); })->name('appointment');
+Route::get('/sendAppointmentToMail', [Controller::class, 'sendAppointmentToMail'])->name('sendAppointmentToMail');
 

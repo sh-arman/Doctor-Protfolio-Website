@@ -54,8 +54,7 @@
                             <ul class="social">
                                 <li><a title="Facebook ID" href="https://www.facebook.com/drhalimkhan?mibextid=ZbWKwL"><i class="fa-brands fa-facebook-f"></i></a></li>
                                 <li><a title="Facebook Page" href="https://www.facebook.com/profile.php?id=100063774326038&mibextid=ZbWKwL"><i class="fa-brands fa-facebook-f"></i></a></li>
-                                {{-- <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
-                                <li><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li> --}}
+
                                 <li><a title="Youtube" href="https://youtube.com/@dr.m.ahalimkhan2992"><i class="fa-brands fa-youtube"></i></a></li>
                                 {{-- <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li> --}}
                             </ul>
@@ -171,37 +170,6 @@
                                     <li>Used to speak at national & international seminars</li>
                                     <p>Media link: Regular @ National Electronic & print medias as a guest to talk about health-related issues</p>
                                 </ul>
-                            </div>
-
-                            <div class="col-lg-12">
-                                <h2>Skills of Doctor</h2>
-                                <div class="single-progress">
-                                    <label class="d-flex justify-content-between">
-                                        <span>Patient Satisfaction</span>
-                                        <span>99%</span>
-                                    </label>
-                                    <div class="progress">
-                                        <div class="progress-bar" data-aos="fade-right" data-aos-easing="linear" data-aos-duration="1000" data-aos-anchor-placement="top bottom" role="progressbar" aria-label="Basic example" style="width: 99%" aria-valuenow="99" aria-valuemin="0" aria-valuemax="100"></div>
-                                    </div>
-                                </div><!--/.single-progress-->
-                                <div class="single-progress">
-                                    <label class="d-flex justify-content-between">
-                                        <span>Medic Success</span>
-                                        <span>95%</span>
-                                    </label>
-                                    <div class="progress st2">
-                                        <div class="progress-bar" data-aos="fade-right" data-aos-easing="linear" data-aos-duration="1000" data-aos-anchor-placement="top bottom" role="progressbar" aria-label="Basic example" style="width: 95%" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-                                    </div>
-                                </div><!--/.single-progress-->
-                                <div class="single-progress">
-                                    <label class="d-flex justify-content-between">
-                                        <span>Patient Referral</span>
-                                        <span>70%</span>
-                                    </label>
-                                    <div class="progress st3">
-                                        <div class="progress-bar" data-aos="fade-right" data-aos-easing="linear" data-aos-duration="1000" data-aos-anchor-placement="top bottom" role="progressbar" aria-label="Basic example" style="width: 70%" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-                                    </div>
-                                </div><!--/.single-progress-->
                             </div>
                         </div>
                     </div>

@@ -170,84 +170,8 @@
                                     <p>Media link: Regular @ National Electronic & print medias as a guest to talk about health-related issues</p>
                                 </ul>
                             </div>
-
-                            <div class="col-lg-12">
-                                <h2>Skills of Doctor</h2>
-                                <div class="single-progress">
-                                    <label class="d-flex justify-content-between">
-                                        <span>Patient Satisfaction</span>
-                                        <span>99%</span>
-                                    </label>
-                                    <div class="progress">
-                                        <div class="progress-bar" data-aos="fade-right" data-aos-easing="linear" data-aos-duration="1000" data-aos-anchor-placement="top bottom" role="progressbar" aria-label="Basic example" style="width: 99%" aria-valuenow="99" aria-valuemin="0" aria-valuemax="100"></div>
-                                    </div>
-                                </div><!--/.single-progress-->
-                                <div class="single-progress">
-                                    <label class="d-flex justify-content-between">
-                                        <span>Medic Success</span>
-                                        <span>95%</span>
-                                    </label>
-                                    <div class="progress st2">
-                                        <div class="progress-bar" data-aos="fade-right" data-aos-easing="linear" data-aos-duration="1000" data-aos-anchor-placement="top bottom" role="progressbar" aria-label="Basic example" style="width: 95%" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-                                    </div>
-                                </div><!--/.single-progress-->
-                                <div class="single-progress">
-                                    <label class="d-flex justify-content-between">
-                                        <span>Patient Referral</span>
-                                        <span>70%</span>
-                                    </label>
-                                    <div class="progress st3">
-                                        <div class="progress-bar" data-aos="fade-right" data-aos-easing="linear" data-aos-duration="1000" data-aos-anchor-placement="top bottom" role="progressbar" aria-label="Basic example" style="width: 70%" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-                                    </div>
-                                </div><!--/.single-progress-->
-                            </div>
                         </div>
                     </div>
-                    {{-- <div class="appnt-schdules-doc">
-                        <h2>Appointment Schedules: </h2>
-                        <div class="table-responsive">
-                            <table class="table">
-                                <thead>
-                                    <tr>
-                                        <td>Day</td>
-                                        <td>Time</td>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr><td class="h-15" colspan="3"></td></tr>
-                                    <tr>
-                                        <td>
-                                            SUN
-                                        </td>
-                                        <td>11:30AM- 02:30PM</td>
-                                        <td>
-                                            <a href="#" class="btn st3">Now Appointment</a>
-                                        </td>
-                                    </tr>
-                                    <tr><td class="h-15" colspan="3"></td></tr>
-                                    <tr>
-                                        <td>
-                                            THU
-                                        </td>
-                                        <td>12:00PM- 05:30PM</td>
-                                        <td>
-                                            <a href="#" class="btn st3">Now Appointment</a>
-                                        </td>
-                                    </tr>
-                                    <tr><td class="h-15" colspan="3"></td></tr>
-                                    <tr>
-                                        <td>
-                                            SUN
-                                        </td>
-                                        <td>02:00PM- 07:00PM</td>
-                                        <td>
-                                            <a href="#" class="btn st3">Now Appointment</a>
-                                        </td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
-                    </div> --}}
                 </div>
             </div>
         </div><!--/.container-->

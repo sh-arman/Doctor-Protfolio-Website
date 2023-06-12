@@ -6,11 +6,11 @@
                     <div class="left-content-top">
                         <ul>
                             <li>
-                                <a href="#"><i class='fa-solid fa-phone'></i> +880 1766111137 , +880 1712560552</a>
+                                <a href="tel:01766111137"><i class='fa-solid fa-phone'></i> +880 1766111137 , +880 1712560552</a>
                                 <!-- <a href="#"><i class='fa-solid fa-phone'></i> +880 1712560552</a> -->
                             </li>
                             <li>
-                                <a href="#"><i class='fa-solid fa-envelope'></i> dr.mahalimkhan@gmail.com</a>
+                                <a href ="mailto: dr.mahalimkhan@gmail.com"><i class='fa-solid fa-envelope'></i>  dr.mahalimkhan@gmail.com</a>
                             </li>
                             <li class="d-none d-xl-inline-block">
                                 <a href="https://goo.gl/maps/LPPgVF7wLBu5aJ297" target="_blank"><i class="fa-solid fa-location-dot"></i> Farazy Hospital, Banasree, Dhaka</a>
@@ -98,7 +98,7 @@
                         </ul><!--/.navbar-nav -->
                         <div class="others-options d-flex align-items-center">
                             <div class="option-item d-none d-xl-inline-block">
-                                <a href="doctor-appointment.html" class="btn">Appointment</a>
+                                <a href="{{ route('appointment') }}" class="btn">Appointment</a>
                             </div>
                         </div><!--/.others-options-->
                     </div>
