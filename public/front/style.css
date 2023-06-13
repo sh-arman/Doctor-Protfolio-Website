@@ -40,7 +40,9 @@
    Global styles
 ---------------------------- */
 
-
+ul li h4 {
+    margin-top: 1rem;
+}
 /*colors*/
 :root {
   --clr-common-white: #fff;
