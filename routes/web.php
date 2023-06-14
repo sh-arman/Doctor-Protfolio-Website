@@ -50,6 +50,7 @@ Route::get('/service/burningHandsFeet', function () { return view('site.service.
 Route::get('/service/endocrineDisorders', function () { return view('site.endocrineDisorders'); })->name('endocrineDisorders');
 
 
+Route::get('/gallary', function () { return view('site.gallary'); })->name('gallary');
 Route::get('/service/appointment', function () { return view('site.appointment'); })->name('appointment');
 Route::get('/sendAppointmentToMail', [Controller::class, 'sendAppointmentToMail'])->name('sendAppointmentToMail');
 

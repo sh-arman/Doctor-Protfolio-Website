@@ -55,7 +55,7 @@
                     <div class="logo">
                         <a href="{{ route('home') }}">
                             {{-- <img src="{{ asset('img/logo2.png') }}"  alt="image"> --}}
-                            <img style="border-radius: 100%; width: 4rem; height: 4rem;" src="{{ asset('img/doc/pic1.jpeg') }}" alt="">
+                            <img style="border-radius: 100%; width: 4rem; height: 4rem;" src="{{ asset('img/doc/logo.jpeg') }}" alt="">
                         </a>
                     </div><!--/.logo-->
                 </div>
@@ -65,9 +65,9 @@
             <div class="container">
                 <nav class="navbar navbar-expand-md navbar-light">
                     <a class="navbar-brand" href="{{ route('home') }}">
-                        <img style="border-radius: 100%; width: 4rem; height: 4rem;" src="{{ asset('img/doc/pic1.jpeg') }}" alt="image">
+                        <img style="border-radius: 100%; width: 4rem; height: 4rem;" src="{{ asset('img/doc/logo.jpeg') }}" alt="image">
                     </a>
-                    <a class="nav-link active" href="{{ route('home') }}">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dr. M A Halim Khan</a>
+                    <a class="nav-link" href="{{ route('home') }}">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dr. M A Halim Khan</a>
                     <div class="collapse navbar-collapse mean-menu" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto">
 
@@ -75,7 +75,7 @@
 
 
                             <li class="nav-item">
-                                <a href="{{ route('home') }}" class="nav-link active"> Home
+                                <a href="{{ route('home') }}" class="nav-link"> Home
                                 </a>
                             </li>
                             <li class="nav-item">
@@ -93,14 +93,14 @@
 
 
                             <li class="nav-item">
-                                {{-- <a href="contact.html" class="nav-link">Blog</a> --}}
+                                <a href="{{ route('gallary') }}" class="nav-link">Gallary & Events</a>
                             </li>
-                        </ul><!--/.navbar-nav -->
+                        </ul>
                         <div class="others-options d-flex align-items-center">
                             <div class="option-item d-none d-xl-inline-block">
                                 <a href="{{ route('appointment') }}" class="btn">Appointment</a>
                             </div>
-                        </div><!--/.others-options-->
+                        </div>
                     </div>
                 </nav><!--/.navbar-->
             </div>

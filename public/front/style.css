@@ -1,39 +1,4 @@
-/*
- * Title:  Medifast - Health & Medical Bootstrap 5 Template
- * Author: devsnest-llc
- */
 
-/* --------------------------------------------------------
-[Table of contents]
-1. Global styles
-2. Menu styles
-3. Banner
-4. About style
-5. Pricing plan style
-6. Services sec style
-7. Portfolio sec style
-8. why us sec style
-9. Funfact sec style
-10. Doctors sec style
-11. Blog sec style
-12. Footer style
-13. Responsive style
-14. Home 2 style
-15. Home 3 style
-16. Page Breadcrumb style
-17. About features style
-18. Service details page style
-19. Doctor details page style
-20. Doctor Appointment page style
-21. Project details page style
-22. Faq page style
-23. Blog page style
-24. Blog Details style
-25. Contact page style
-
-
-[End table of contents]
------------------------------------------------------------------------ */
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Quicksand:wght@300;400;500;600;700&display=swap');
 
 /* ------------------------------
@@ -261,10 +226,14 @@ p{
 .pb-120{
   padding-bottom: 120px;
 }
-.px-120{
-  padding-top: 120px;
-  padding-bottom: 120px;
+.px-80{
+  padding-top: 80px;
+  padding-bottom: 80px;
 }
+.px-120{
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
 .mt-50{
   margin-top: 50px;
 }
@@ -3903,7 +3872,7 @@ Start Home 3 style
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
-  padding: 110px 0;
+  padding: 60px 0;
 }
 .appt-title{
   max-width: 695px;
@@ -3917,7 +3886,45 @@ Start Home 3 style
 .appt-title .btn{
   margin-top: 45px;
 }
-.video-right-ftr{
+.video {
+    /* position: relative;
+    text-align: center;
+    border-radius: 10px; */
+}
+
+.video-box{
+    max-width: 520px;
+    /* height: 70px; */
+
+    position: relative;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.video-img {
+    border-radius: 10px;
+}
+.video-play {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+.video-play i {
+    border: 5px solid var(--clr-theme-primary);
+    background: var(--clr-common-white);
+    width: 70px;
+    height: 70px;
+    text-align: center;
+    margin: auto;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* opacity: 1; */
+}
+/* .video-right-ftr{
   position: relative;
   z-index: 1;
   background-image: url(../img/home3/video-bg.jpg);
@@ -3964,7 +3971,7 @@ Start Home 3 style
   line-height: 56px;
   font-size: 20px;
   color: var(--clr-theme-primary);
-}
+} */
 /*appointment ftr*/
 
 /*responsive*/

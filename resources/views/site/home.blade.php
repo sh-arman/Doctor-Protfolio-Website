@@ -1,6 +1,40 @@
 @extends('site.layouts.layout')
 
 @section('title','Home | Dr. M A Halim Khan')
+<style>
+    .collapsible {
+        background-color: #0463FA;
+      color: white;
+      cursor: pointer;
+      padding: 18px;
+      width: 100%;
+      border: none;
+      text-align: left;
+      outline: none;
+      font-size: 15px;
+      border: 1px solid white;
+    }
+
+    .active, .collapsible:hover {
+        background-color: #0463FA;
+        color: white;
+    }
+
+    .content {
+      padding: 0 18px;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.2s ease-out;
+      /* background-color: #f1f1f1; */
+      width: 100%;
+    background-image: url(../img/home3/service-bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-color: #0463FA;
+    background-attachment: fixed;
+    }
+    </style>
 
 @section('content')
 
@@ -62,6 +96,7 @@
                         <h2 class="text-white">Special Treatments</h2>
                     </div>
                 </div>
+
                 <div class="col-12">
                     <ul class="nav custom-tabs" role="tablist">
                         <li class="nav-item" role="presentation">
@@ -99,90 +134,93 @@
                                 <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Cholesterol and fat problems
                             </a>
                         </li>
-                        {{--
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('extraShortForAge') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Extra short for age
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('largeMaleBreasts') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Large male breasts
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('excessivePhysicalWeakness') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Excessive physical weakness
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('calciumProblemInTheBody') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Calcium problem in the body
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('lossOfMemory') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Loss of memory
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('highBloodPressure') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> High blood pressure
-                            </a>
-                        </li>
-                         <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('adolescentProblems') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Adolescent problems
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('maleTesticularProblems') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Male testicular problems
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('maleAndFemaleSexIssues') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Male and female sex issues
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('preventionOfBoneLoss') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Prevention of bone loss / back pain / body pain
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('hormonalPsychologicalProblems') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Hormonal psychological problems
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('adrenalProblems') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Adrenal/pituitary/brain problems
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('suddenWeightGainLoss') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Sudden weight gain/loss
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('physicalAndMentalRestlessness') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Physical and mental restlessness
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('deficiencyAndExcessOfSaltInTheBody') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Deficiency and excess of salt in the body
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('burningHandsFeet') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Burning hands/feet
-                            </a>
-                        </li> --}}
+                    </ul>
 
+                    <button class="btn border border-white rounded collapsible">See More</button>
+                        <ul class="nav custom-tabs content" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link active" href="{{ route('extraShortForAge') }}" >
+                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Extra short for age
+                                </a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link active" href="{{ route('largeMaleBreasts') }}" >
+                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Large male breasts
+                                </a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link active" href="{{ route('excessivePhysicalWeakness') }}" >
+                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Excessive physical weakness
+                                </a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link active" href="{{ route('calciumProblemInTheBody') }}" >
+                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Calcium problem in the body
+                                </a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link active" href="{{ route('lossOfMemory') }}" >
+                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Loss of memory
+                                </a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link active" href="{{ route('highBloodPressure') }}" >
+                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> High blood pressure
+                                </a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link active" href="{{ route('adolescentProblems') }}" >
+                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Adolescent problems
+                                </a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link active" href="{{ route('maleTesticularProblems') }}" >
+                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Male testicular problems
+                                </a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link active" href="{{ route('maleAndFemaleSexIssues') }}" >
+                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Male and female sex issues
+                                </a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link active" href="{{ route('preventionOfBoneLoss') }}" >
+                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Prevention of bone loss / back pain / body pain
+                                </a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link active" href="{{ route('hormonalPsychologicalProblems') }}" >
+                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Hormonal psychological problems
+                                </a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link active" href="{{ route('adrenalProblems') }}" >
+                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Adrenal/pituitary/brain problems
+                                </a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link active" href="{{ route('suddenWeightGainLoss') }}" >
+                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Sudden weight gain/loss
+                                </a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link active" href="{{ route('physicalAndMentalRestlessness') }}" >
+                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Physical and mental restlessness
+                                </a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link active" href="{{ route('deficiencyAndExcessOfSaltInTheBody') }}" >
+                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Deficiency and excess of salt in the body
+                                </a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link active" href="{{ route('burningHandsFeet') }}" >
+                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Burning hands/feet
+                                </a>
+                            </li>
 
-
+                        </ul>
+                        {{-- <button class="btn collapsible">See More</button> --}}
                     </ul>
                 </div>
             </div>
@@ -242,7 +280,35 @@
     </div>
 </div>
 
-<section class="faq-sec px-120">
+    <!--appointment ftr sec start-->
+    <div class="appointment-ftr-sec">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+                <div class="col-md-6">
+                    <div class="sec-title appt-title">
+                        <h3>Latest Events of</h3>
+                        <h2>Dr. M A Halim Khan</h2>
+                        <a href="doctor-appointment.html" class="btn">See More</a>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="video">
+                        <div class="video-box">
+                            <a href="https://www.youtube.com/watch?v=sCma3bSqlvY" class="video-popup">
+                            <img class="video-img" src="{{ asset("img/doc/pic12.jpeg") }}" alt="">
+                                <span class="video-play d-inline-flex  justify-content-center align-items-center">
+                                    <i class="fa fa-play"></i>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--appointment ftr sec end-->
+
+<section class="faq-sec px-80">
         <div class="container">
             <div class="row">
                 <div class="col-md-6 ms-auto">
@@ -300,36 +366,36 @@
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingFour">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                            <h2 class="accordion-header" id="headingFive">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFour">
                                     Who is at risk of developing Thyroid disease?
                                 </button>
                             </h2>
-                            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#Gen_accordion">
+                            <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#Gen_accordion">
                                 <div class="accordion-body">
                                     <p>Family history of thyroid is the main risk factor. If you have a family history and you have symptoms suggestive of under- or overactive thyroid, it is worth seeing your doctor for a physical examination and blood test.</p>
                                 </div>
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingFour">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                            <h2 class="accordion-header" id="headingSix">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseFour">
                                     Is Goitre and Cancer same?
                                 </button>
                             </h2>
-                            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#Gen_accordion">
+                            <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix" data-bs-parent="#Gen_accordion">
                                 <div class="accordion-body">
                                     <p>No, certainly not. Thyroid cancer is not common. A big thyroid gland for whatever the reason is called goitre.</p>
                                 </div>
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingFour">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                            <h2 class="accordion-header" id="headingSeven">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSeven" aria-expanded="false" aria-controls="collapseFour">
                                     If I have thyroid problem, is my baby at risk?
                                 </button>
                             </h2>
-                            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#Gen_accordion">
+                            <div id="collapseSeven" class="accordion-collapse collapse" aria-labelledby="headingSeven" data-bs-parent="#Gen_accordion">
                                 <div class="accordion-body">
                                     <p>Baby in mother’s womb needs good thyroid balance of the mother, thyroid hormone problem is a common cause of miscarriage.
                                         Also for growth of the baby depends on mother’s thyroid balance. It is very rare to have thyroid problem in the baby for mother’s thyroid issue, so there is nothing much to worry from that point.
@@ -338,12 +404,12 @@
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <h2 class="accordion-header" id="headingFour">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                            <h2 class="accordion-header" id="headingEight">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEight" aria-expanded="false" aria-controls="collapseFour">
                                     Is there a treatment for short stature? Why an adult cannot grow taller?
                                 </button>
                             </h2>
-                            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#Gen_accordion">
+                            <div id="collapseEight" class="accordion-collapse collapse" aria-labelledby="headingEight" data-bs-parent="#Gen_accordion">
                                 <div class="accordion-body">
                                     <p>Yes, there is treatment for short stature. Initially good balanced diet with exercise, thyroid function screening and treatment of chronic diseases are tried with regular growth monitoring.
                                     </p>
@@ -529,5 +595,22 @@
         </div>
     </div>
 </section>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+
+    for (i = 0; i < coll.length; i++) {
+      coll[i].addEventListener("click", function() {
+        this.classList.toggle("active");
+        var content = this.nextElementSibling;
+        if (content.style.maxHeight){
+          content.style.maxHeight = null;
+        } else {
+          content.style.maxHeight = content.scrollHeight + "px";
+        }
+      });
+    }
+</script>
 
 @endsection
