@@ -56,6 +56,7 @@
                         <a href="{{ route('home') }}">
                             {{-- <img src="{{ asset('img/logo2.png') }}"  alt="image"> --}}
                             <img style="border-radius: 100%; width: 4rem; height: 4rem;" src="{{ asset('img/doc/pic1.jpeg') }}" alt="">
+                            {{-- <a class="nav-link active" href="{{ route('home') }}">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dr. M A Halim Khan</a> --}}
                         </a>
                     </div><!--/.logo-->
                 </div>
@@ -95,14 +96,14 @@
                             <li class="nav-item">
                                 {{-- <a href="contact.html" class="nav-link">Blog</a> --}}
                             </li>
-                        </ul><!--/.navbar-nav -->
+                        </ul>
                         <div class="others-options d-flex align-items-center">
-                            <div class="option-item d-none d-xl-inline-block">
+                            <div class="option-item  d-xl-inline-block">
                                 <a href="{{ route('appointment') }}" class="btn">Appointment</a>
                             </div>
-                        </div><!--/.others-options-->
+                        </div>
                     </div>
-                </nav><!--/.navbar-->
+                </nav>
             </div>
         </div>
     </div>
