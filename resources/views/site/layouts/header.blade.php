@@ -97,12 +97,12 @@
                             </li>
                         </ul>
                         <div class="others-options d-flex align-items-center">
-                            <div class="option-item d-none d-xl-inline-block">
+                            <div class="option-item  d-xl-inline-block">
                                 <a href="{{ route('appointment') }}" class="btn">Appointment</a>
                             </div>
                         </div>
                     </div>
-                </nav><!--/.navbar-->
+                </nav>
             </div>
         </div>
     </div>
