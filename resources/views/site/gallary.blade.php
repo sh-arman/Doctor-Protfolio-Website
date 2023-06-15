@@ -101,15 +101,9 @@
 
             {{-- ============================================ --}}
 
-            <div class="row align-items-center">
-                <div class="col-md-6">
-                    <div class="sec-title appt-title">
-                        <h3>Dr. M A Halim Khan</h3>
-                        <h2>থাইরয়েড ও অন্যান্য হরমোন জনিত সমস্যায় ডাঃ হালিমের পরামর্শ | Shastho Protidin | EP 4601 </h2>
-                        {{-- <a href="doctor-appointment.html" class="btn">See More</a> --}}
-                    </div>
-                </div>
-                <div class="col-md-6">
+            <div class="row align-items-center mt-4 mb-4">
+
+                <div class="col-md-6 mt-4">
                     <div class="video">
                         <div class="video-box">
                             <a href="https://www.youtube.com/watch?v=sCma3bSqlvY" class="video-popup">
@@ -121,15 +115,17 @@
                         </div>
                     </div>
                 </div>
-            </div>
-
-            <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="sec-title appt-title">
                         <h3>Dr. M A Halim Khan</h3>
-                        <h2>হরমোনের সমস্যা | HORMONAL PROBLEM | Dr. M A HALIM KHAN | COLOURS FM 101.6</h2>
+                        <h2>থাইরয়েড ও অন্যান্য হরমোন জনিত সমস্যায় ডাঃ হালিমের পরামর্শ | Shastho Protidin | EP 4601 </h2>
+                        {{-- <a href="doctor-appointment.html" class="btn">See More</a> --}}
                     </div>
                 </div>
+            </div>
+
+            <div class="row align-items-center mb-4">
+
                 <div class="col-md-6">
                     <div class="video">
                         <div class="video-box">
@@ -142,15 +138,16 @@
                         </div>
                     </div>
                 </div>
-            </div>
-
-            <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="sec-title appt-title">
                         <h3>Dr. M A Halim Khan</h3>
-                        <h2>ডায়াবেটিস ও হরমোন সমস্যা এবং তার চিকিৎসা | Dr. M A Halim Khan | ColoursFM 101.6 Radio Show</h2>
+                        <h2>হরমোনের সমস্যা | HORMONAL PROBLEM | Dr. M A HALIM KHAN | COLOURS FM 101.6</h2>
                     </div>
                 </div>
+            </div>
+
+            <div class="row align-items-center mb-4">
+
                 <div class="col-md-6">
                     <div class="video">
                         <div class="video-box">
@@ -163,15 +160,16 @@
                         </div>
                     </div>
                 </div>
-            </div>
-
-            <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="sec-title appt-title">
                         <h3>Dr. M A Halim Khan</h3>
-                        <h2>কি করে বুঝবেন আপনার ডায়াবেটিস হয়েছে কি না | Diabetes | Dr M A Halim Khan | Shahabuddin Shuvo</h2>
+                        <h2>ডায়াবেটিস ও হরমোন সমস্যা এবং তার চিকিৎসা | Dr. M A Halim Khan | ColoursFM 101.6 Radio Show</h2>
                     </div>
                 </div>
+            </div>
+
+            <div class="row align-items-center mb-4">
+
                 <div class="col-md-6">
                     <div class="video">
                         <div class="video-box">
@@ -184,15 +182,16 @@
                         </div>
                     </div>
                 </div>
-            </div>
-
-            <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="sec-title appt-title">
                         <h3>Dr. M A Halim Khan</h3>
-                        <h2>Thyroid problems in women-Thyroid problems in men-থাইরয়েড সমস্যার সমাধান-থাইরয়েড রোগের লক্ষণ</h2>
+                        <h2>কি করে বুঝবেন আপনার ডায়াবেটিস হয়েছে কি না | Diabetes | Dr M A Halim Khan | Shahabuddin Shuvo</h2>
                     </div>
                 </div>
+            </div>
+
+            <div class="row align-items-center mb-4">
+
                 <div class="col-md-6">
                     <div class="video">
                         <div class="video-box">
@@ -205,15 +204,16 @@
                         </div>
                     </div>
                 </div>
-            </div>
-
-            <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="sec-title appt-title">
                         <h3>Dr. M A Halim Khan</h3>
-                        <h2>স্বল্প ওষুধে ডায়াবেটিস কন্ট্রোলে রাখার উপায় - ডাঃ এম এ হালিম খান - Diabetes Treatment Naturally</h2>
+                        <h2>Thyroid problems in women-Thyroid problems in men-থাইরয়েড সমস্যার সমাধান-থাইরয়েড রোগের লক্ষণ</h2>
                     </div>
                 </div>
+            </div>
+
+            <div class="row align-items-center mb-4">
+
                 <div class="col-md-6">
                     <div class="video">
                         <div class="video-box">
@@ -226,15 +226,16 @@
                         </div>
                     </div>
                 </div>
-            </div>
-
-            <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="sec-title appt-title">
                         <h3>Dr. M A Halim Khan</h3>
-                        <h2>ডায়াবেটিসজনিত জটিলতা ও প্রতিকার | Valo Thakun | Dr. M A Halim Khan | Dr. Md Farhad Uddin | EP 771</h2>
+                        <h2>স্বল্প ওষুধে ডায়াবেটিস কন্ট্রোলে রাখার উপায় - ডাঃ এম এ হালিম খান - Diabetes Treatment Naturally</h2>
                     </div>
                 </div>
+            </div>
+
+            <div class="row align-items-center mb-4">
+
                 <div class="col-md-6">
                     <div class="video">
                         <div class="video-box">
@@ -247,16 +248,17 @@
                         </div>
                     </div>
                 </div>
-            </div>
-
-
-            <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="sec-title appt-title">
                         <h3>Dr. M A Halim Khan</h3>
-                        <h2>ঘরে বসেই ডায়াবেটিসের চিকিৎসা -ডায়াবেটোলজিস্ট ডাঃ এম এ হালিম খান Control Diabetes Naturally</h2>
+                        <h2>ডায়াবেটিসজনিত জটিলতা ও প্রতিকার | Valo Thakun | Dr. M A Halim Khan | Dr. Md Farhad Uddin | EP 771</h2>
                     </div>
                 </div>
+            </div>
+
+
+            <div class="row align-items-center mb-4">
+
                 <div class="col-md-6">
                     <div class="video">
                         <div class="video-box">
@@ -269,15 +271,16 @@
                         </div>
                     </div>
                 </div>
-            </div>
-
-            <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="sec-title appt-title">
                         <h3>Dr. M A Halim Khan</h3>
-                        <h2>Hormonal imbalance-hormone problem female-thyroid problems in women-health tips bangla language</h2>
+                        <h2>ঘরে বসেই ডায়াবেটিসের চিকিৎসা -ডায়াবেটোলজিস্ট ডাঃ এম এ হালিম খান Control Diabetes Naturally</h2>
                     </div>
                 </div>
+            </div>
+
+            <div class="row align-items-center mb-4">
+
                 <div class="col-md-6">
                     <div class="video">
                         <div class="video-box">
@@ -290,15 +293,16 @@
                         </div>
                     </div>
                 </div>
-            </div>
-
-            <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="sec-title appt-title">
                         <h3>Dr. M A Halim Khan</h3>
-                        <h2>করোনায় হরমোনজনিত সমস্যা | ডা. হালিম খান এর পরামর্শ | স্বাস্থ্য প্রতিদিন | EP 3841</h2>
+                        <h2>Hormonal imbalance-hormone problem female-thyroid problems in women-health tips bangla language</h2>
                     </div>
                 </div>
+            </div>
+
+            <div class="row align-items-center mb-4">
+
                 <div class="col-md-6">
                     <div class="video">
                         <div class="video-box">
@@ -311,15 +315,16 @@
                         </div>
                     </div>
                 </div>
-            </div>
-
-            <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="sec-title appt-title">
                         <h3>Dr. M A Halim Khan</h3>
-                        <h2>Valo Thakun | ভালো থাকুন | Dr. Md Farhad Uddin | Dr. M.A Halim Khan | EP 776 | Banglavision</h2>
+                        <h2>করোনায় হরমোনজনিত সমস্যা | ডা. হালিম খান এর পরামর্শ | স্বাস্থ্য প্রতিদিন | EP 3841</h2>
                     </div>
                 </div>
+            </div>
+
+            <div class="row align-items-center mb-4">
+
                 <div class="col-md-6">
                     <div class="video">
                         <div class="video-box">
@@ -332,15 +337,16 @@
                         </div>
                     </div>
                 </div>
-            </div>
-
-            <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="sec-title appt-title">
                         <h3>Dr. M A Halim Khan</h3>
-                        <h2>Thyroid Disorder: Symptoms, Treatment, and Prevention in Bangla</h2>
+                        <h2>Valo Thakun | ভালো থাকুন | Dr. Md Farhad Uddin | Dr. M.A Halim Khan | EP 776 | Banglavision</h2>
                     </div>
                 </div>
+            </div>
+
+            <div class="row align-items-center mb-4">
+
                 <div class="col-md-6">
                     <div class="video">
                         <div class="video-box">
@@ -351,6 +357,12 @@
                                 </span>
                             </a>
                         </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="sec-title appt-title">
+                        <h3>Dr. M A Halim Khan</h3>
+                        <h2>Thyroid Disorder: Symptoms, Treatment, and Prevention in Bangla</h2>
                     </div>
                 </div>
             </div>

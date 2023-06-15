@@ -96,6 +96,7 @@
                     </div>
                 </div>
                 <div class="col-12">
+
                     <ul class="nav custom-tabs" role="tablist">
 
                         <li class="nav-item" role="presentation">
@@ -136,7 +137,8 @@
                     </ul>
 
                     <button class="btn border border-white rounded collapsible">See More</button>
-                        <ul class="nav custom-tabs content" role="tablist">
+
+                    <ul class="nav custom-tabs con" role="tablist">
                             <li class="nav-item" role="presentation">
                                 <a class="nav-link active" href="{{ route('extraShortForAge') }}" >
                                     <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Extra short for age
@@ -220,6 +222,8 @@
 
                         </ul>
                     </ul>
+
+
                 </div>
             </div>
         </div>
@@ -566,21 +570,22 @@
     </div>
 </div>
 
-    <!--appointment ftr sec start-->
-    <div class="appointment-ftr-sec">
+
+<div class="appointment-ftr-sec">
         <div class="container">
             <div class="row align-items-center gy-5">
                 <div class="col-md-6">
                     <div class="sec-title appt-title">
                         <h3>Latest Events of</h3>
                         <h2>Dr. M A Halim Khan</h2>
-                        <a href="doctor-appointment.html" class="btn">See More</a>
+                        <p>you can make quickly schedule an appointment with Dr. M A Halim Khan at a nearby chamber, you can easily do so within minutes by make an appointment. Simply choose a Chamber and time time that suits you best, and make appointment for yourself.</p>
+                        <a href="{{ route('gallary') }}" class="btn">See More</a>
                     </div>
                 </div>
                 <div class="col-md-6">
                     <div class="video">
                         <div class="video-box">
-                            <a href="https://www.youtube.com/watch?v=sCma3bSqlvY" class="video-popup">
+                            <a href="https://www.youtube.com/watch?v=sCma3bSqlvY" >
                             <img class="video-img" src="{{ asset("img/doc/pic12.jpeg") }}" alt="">
                                 <span class="video-play d-inline-flex  justify-content-center align-items-center">
                                     <i class="fa fa-play"></i>
@@ -591,8 +596,7 @@
                 </div>
             </div>
         </div>
-    </div>
-    <!--appointment ftr sec end-->
+</div>
 
 <section class="faq-sec px-80">
         <div class="container">
