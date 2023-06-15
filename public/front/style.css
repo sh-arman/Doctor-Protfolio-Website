@@ -2669,10 +2669,12 @@ Start Home 2 style
   background-color: var(--clr-white-light);
 }
 .service-inner-v2 {
+  min-height: 300px;
+  /* max-height: 400px; */
   background: var(--clr-bg-white);
   border-radius: 10px;
   text-align: center;
-  padding: 20px;
+  padding: 10px;
 }
 
 .service-inner-v2 .imgs {
@@ -2683,9 +2685,11 @@ Start Home 2 style
   display: block;
   margin: auto;
   border-radius: 10px;
+  height: 200px;
+  width: 100%;
 }
 
-.service-inner-v2 .imgs .icon {
+/* .service-inner-v2 .imgs .icon {
   border: 8px solid var(--clr-common-white);
   border-radius: 500px 500px 0px 500px;
   background: var(--clr-theme-extra);
@@ -2704,10 +2708,10 @@ Start Home 2 style
 .service-inner-v2 .imgs .icon img {
   vertical-align: middle;
   display: inline-block;
-}
+} */
 
 .service-inner-v2 h3 {
-  margin-top: 70px;
+  margin-top: 25px;
 }
 .service-inner-v2:hover h3 {
   color: var(--clr-theme-primary);

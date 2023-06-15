@@ -39,6 +39,24 @@
             /* margin-left: 36pt; */
             font-size: 14pt;
         }
+
+        .ListParagraph_heading {
+            background: #0463FA;
+            color: white;
+            font: bold;
+            border-radius: 10px;
+            margin-top: 1rem;
+            margin-bottom: 10px;
+            font-size: 19pt;
+            padding: 5px 15px;
+            display: block;
+        }
+
+        .ListParagraph_sub_heading {
+            /* color: #0463FA; */
+            font-weight: bold;
+            /* font-size: 17pt; */
+        }
     </style>
 
     <section class="service-details-pg ">
@@ -53,8 +71,8 @@
 
                         <div>
                             <ol>
+                                <span class="ListParagraph_heading">Diabetes</span>
                                 <li class="ListParagraph">
-                                    <span style="color:#2A82F8; font-size:17pt;">Diabetes:</span>
 
                                     Diabetes is a
                                     chronic medical condition characterized by high levels of blood glucose, commonly
@@ -98,48 +116,47 @@
                                     individuals with
                                     type 2 diabetes may not experience noticeable symptoms initially.</span></p>
                             <p><span tyle=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol  >
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="color:#2A82F8; font-size:17pt;">Hypothyroidism</span><span>:</span><span
-                                        style="font-weight:normal"> Hypothyroidism refers to an underactive thyroid gland,
-                                        which means the
-                                        thyroid does not produce enough thyroid hormones to meet the body's needs. The
-                                        thyroid gland plays a
-                                        crucial role in regulating metabolism and various bodily functions. When
-                                        hypothyroidism occurs
-                                        during pregnancy, it can have significant effects on both the mother and the
-                                        developing baby.</span>
+                            <ol>
+                                <span class="ListParagraph_heading">Hypothyroidism</span>
+                                <li class="ListParagraph">
+                                    Hypothyroidism refers to an underactive thyroid gland,
+                                    which means the
+                                    thyroid does not produce enough thyroid hormones to meet the body's needs. The
+                                    thyroid gland plays a
+                                    crucial role in regulating metabolism and various bodily functions. When
+                                    hypothyroidism occurs
+                                    during pregnancy, it can have significant effects on both the mother and the
+                                    developing baby.
                                 </li>
                             </ol>
-                            <p class="ListParagraph"><span>During pregnancy,
-                                    hormonal changes can impact thyroid function. The thyroid hormone is essential for the
-                                    baby's brain
-                                    development, particularly during the first trimester. Therefore, it is crucial to
-                                    maintain adequate
-                                    thyroid hormone levels throughout pregnancy.</span></p>
-                            <p class="ListParagraph"><span>It
-                                    is important for
-                                    pregnant women with hypothyroidism to work closely with their healthcare providers to
-                                    ensure proper
-                                    monitoring and management of their thyroid function. By maintaining adequate thyroid
-                                    hormone levels, the
-                                    risks associated with hypothyroidism during pregnancy can be minimized, promoting a
-                                    healthy pregnancy
-                                    and optimal development for the baby.</span></p>
-                            <p class="ListParagraph"><span style=" -aw-import:ignore">&#xa0;</span>
+                            <p class="ListParagraph">During pregnancy,
+                                hormonal changes can impact thyroid function. The thyroid hormone is essential for the
+                                baby's brain
+                                development, particularly during the first trimester. Therefore, it is crucial to
+                                maintain adequate
+                                thyroid hormone levels throughout pregnancy.
                             </p>
-                            <ol start="3" >
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="color:#2A82F8; font-size:17pt;">Diabetes &amp; Pregnancy</span><span>:
-                                    </span><span style="font-weight:normal">Diabetes and pregnancy is a topic that relates
-                                        to the management of
-                                        diabetes in women who are pregnant or planning to become pregnant. It involves
-                                        understanding the
-                                        effects of diabetes on pregnancy, the potential risks involved, and the strategies
-                                        for effectively
-                                        managing diabetes during this crucial period.</span>
+                            <p class="ListParagraph">It
+                                is important for
+                                pregnant women with hypothyroidism to work closely with their healthcare providers to
+                                ensure proper
+                                monitoring and management of their thyroid function. By maintaining adequate thyroid
+                                hormone levels, the
+                                risks associated with hypothyroidism during pregnancy can be minimized, promoting a
+                                healthy pregnancy
+                                and optimal development for the baby.
+                            </p>
+                            <p class="ListParagraph"><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <ol start="3">
+                                <span class="ListParagraph_heading">Diabetes &amp; Pregnancy</span>
+                                <li class="ListParagraph">
+                                    Diabetes and pregnancy is a topic that relates
+                                    to the management of
+                                    diabetes in women who are pregnant or planning to become pregnant. It involves
+                                    understanding the
+                                    effects of diabetes on pregnancy, the potential risks involved, and the strategies
+                                    for effectively
+                                    managing diabetes during this crucial period.
                                 </li>
                             </ol>
                             <p class="ListParagraph"><span>Here
@@ -148,27 +165,28 @@
                             </p>
                             <ul type="disc">
                                 <li class="ListParagraph">
-                                    <span style=" font-weight:bold">Pre-existing
-                                        diabetes:</span><span> Women who have been
-                                        diagnosed with diabetes before pregnancy,
-                                        whether it's type 1 or type 2 diabetes, are considered to have pre-existing
-                                        diabetes. It's important
-                                        for women with pre-existing diabetes to carefully plan their pregnancy and work
-                                        closely with their
-                                        healthcare team to ensure optimal blood sugar control before and during
-                                        pregnancy.</span>
+                                    <span class="ListParagraph_sub_heading"> Pre-existing diabetes:</span>
+                                    Women who have been
+                                    diagnosed with diabetes before pregnancy,
+                                    whether it's type 1 or type 2 diabetes, are considered to have pre-existing
+                                    diabetes. It's important
+                                    for women with pre-existing diabetes to carefully plan their pregnancy and work
+                                    closely with their
+                                    healthcare team to ensure optimal blood sugar control before and during
+                                    pregnancy.
+
                                 </li>
                                 <li class="ListParagraph">
-                                    <span style=" font-weight:bold">Gestational
-                                        diabetes:</span><span> Gestational diabetes
-                                        mellitus (GDM) is a type of diabetes
-                                        that develops during pregnancy. It usually occurs around the 24th to 28th week of
-                                        gestation and is
-                                        typically temporary. Women who develop gestational diabetes are at a higher risk of
-                                        developing type
-                                        2 diabetes later in life. Proper management of blood sugar levels during pregnancy
-                                        is crucial for
-                                        the health of both the mother and the baby.</span>
+                                    <span class="ListParagraph_sub_heading">Gestational diabetes:</span>
+                                    Gestational diabetes
+                                    mellitus (GDM) is a type of diabetes
+                                    that develops during pregnancy. It usually occurs around the 24th to 28th week of
+                                    gestation and is
+                                    typically temporary. Women who develop gestational diabetes are at a higher risk of
+                                    developing type
+                                    2 diabetes later in life. Proper management of blood sugar levels during pregnancy
+                                    is crucial for
+                                    the health of both the mother and the baby.</span>
                                 </li>
                                 <li class="ListParagraph">
                                     <span style=" font-weight:bold">Potential
@@ -220,11 +238,10 @@
                             </ul>
 
                             <p><span tyle=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="4" >
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="color:#2A82F8; font-size:17pt;">Polycystic ovary syndrome:</span><span
-                                        style="-aw-import:spaces">&#xa0; </span><span style="font-weight:normal">Polycystic
+                            <ol start="4">
+                                <span class="ListParagraph_heading">Polycystic ovary syndrome</span>
+                                <li class="ListParagraph">
+                                    <span style="font-weight:normal">Polycystic
                                         ovary syndrome
                                         (PCOS) is a common hormonal disorder that affects women of reproductive age. It is
                                         characterized by
@@ -321,11 +338,10 @@
                                     outcomes.</span></p>
 
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="5" >
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="color:#2A82F8; font-size:17pt;">Hirsutism: </span><span
-                                        style="font-weight:normal">Hirsutism
+                            <ol start="5">
+                                <li class="ListParagraph">
+                                    <span class="ListParagraph_heading">Hirsutism</span>
+                                    <span style="font-weight:normal">Hirsutism
                                         refers to the excessive growth of dark, coarse hair in areas where hair growth is
                                         typically more
                                         prominent in males. In women, hirsutism usually occurs in a pattern similar to that
@@ -352,11 +368,10 @@
                                     help determine
                                     the most appropriate treatment plan.</span></p>
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="6" >
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="color:#2A82F8; font-size:17pt;">Postmenopausal Syndrome:</span><span>
-                                    </span><span style="font-weight:normal">Postmenopausal syndrome, also known as
+                            <ol start="6">
+                                <li class="ListParagraph">
+                                    <span class="ListParagraph_heading">Postmenopausal Syndrome</span>
+                                    <span style="font-weight:normal">Postmenopausal syndrome, also known as
                                         postmenopause, refers to a range
                                         of symptoms experienced by women after they have gone through menopause. During
                                         menopause, the
@@ -381,11 +396,10 @@
                             </ol>
                             <p class="ListParagraph"><span style=" -aw-import:ignore">&#xa0;</span>
                             </p>
-                            <ol start="7" >
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="color:#2A82F8; font-size:17pt;">Hormone &amp; Bodyache:</span><span>
-                                    </span><span style="font-weight:normal">Hormones play a significant role in regulating
+                            <ol start="7">
+                                <span class="ListParagraph_heading">Hormone &amp; Bodyache:</span>
+                                <li class="ListParagraph">
+                                    <span style="font-weight:normal">Hormones play a significant role in regulating
                                         various bodily functions,
                                         including pain perception and the body's response to pain. Hormonal imbalances can
                                         sometimes
@@ -443,11 +457,10 @@
                                     professional for a
                                     comprehensive evaluation and appropriate management strategies.</span></p>
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="8" >
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="color:#2A82F8; font-size:17pt;">Burning Sensation of Limbs:</span><span>
-                                    </span><span style="font-weight:normal">A burning sensation in the limbs, also known as
+                            <ol start="8">
+                                <li class="ListParagraph">
+                                    <span class="ListParagraph_heading">Burning Sensation of Limbs</span>
+                                    <span style="font-weight:normal">A burning sensation in the limbs, also known as
                                         paresthesia, refers to an
                                         abnormal sensation of heat, tingling, or discomfort in the arms, legs, hands, or
                                         feet. This
@@ -517,10 +530,10 @@
                                     tests to determine the underlying cause and recommend appropriate treatment
                                     options.</span></p>
                             <p><span tyle=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="9" >
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="color:#2A82F8; font-size:17pt;">Polyuria: </span><span
+                            <ol start="9">
+                                <span class="ListParagraph_heading">Polyuria</span>
+                                <li class="ListParagraph">
+                                    <span
                                         style="font-weight:normal">Polyuria, which
                                         refers to excessive urination or increased urine output, is a symptom that can
                                         indicate an
@@ -544,18 +557,19 @@
                                 </li>
                             </ol>
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="10" >
-                                <li class="ListParagraph" style=" font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Obesity:</span><span> </span><span
+                            <ol start="10">
+                                <span class="ListParagraph_heading">Obesity</span>
+                                <span
                                         style="font-weight:normal">Obesity is a medical condition characterized by an
                                         excess accumulation of
                                         body fat that has negative effects on health. It is typically determined by
                                         measuring body mass
                                         index (BMI), which is calculated using a person's weight and height. A BMI of 30 or
                                         above is
-                                        considered indicative of obesity.</span></li>
+                                        considered indicative of obesity.</span>
+                                </li>
                             </ol>
-                            <p ><span>Here
+                            <p><span>Here
                                     are some key points
                                     about obesity:</span></p>
                             <ul>
@@ -589,9 +603,10 @@
                                     rather than
                                     solely on weight or appearance.</span></p>
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="11" >
+                            <ol start="11">
+                                <span class="ListParagraph_heading">Thyroid Cancers</span>
                                 <li class="ListParagraph" style=" font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Thyroid Cancers:</span><span> </span><span
+                                    <span
                                         style="font-weight:normal">Thyroid cancer refers to the abnormal growth of cells in
                                         the thyroid
                                         gland, a butterfly-shaped gland located in the front of the neck. It is a relatively
@@ -600,7 +615,8 @@
                                         types of thyroid
                                         cancer, each with distinct characteristics and treatment approaches. Here are some
                                         key points about
-                                        thyroid cancers:</span></li>
+                                        thyroid cancers:</span>
+                                </li>
                             </ol>
                             <ul>
                                 <li class="ListParagraph">
@@ -643,10 +659,10 @@
                                     professionals for
                                     proper evaluation, diagnosis, and personalized management strategies.</span></p>
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="12" >
+                            <ol start="12">
+                                <span class="ListParagraph_heading">Cholesterol disorders</span>
                                 <li class="ListParagraph" style=" font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Cholesterol disorders</span><span>:
-                                    </span><span style="font-weight:normal">Cholesterol disorders refer to abnormal levels
+                                    <span style="font-weight:normal">Cholesterol disorders refer to abnormal levels
                                         of
                                         cholesterol in the
                                         blood, which can have implications for cardiovascular health. Cholesterol is a waxy,
@@ -657,7 +673,8 @@
                                         However, imbalances in
                                         cholesterol levels can contribute to the development of cardiovascular diseases.
                                         Here are some key
-                                        points about cholesterol disorders:</span></li>
+                                        points about cholesterol disorders:</span>
+                                </li>
                             </ol>
                             <p><span>Cholesterol is divided
                                     into different types based on the lipoproteins that carry it in the blood:</span></p>
@@ -697,16 +714,18 @@
                                     cardiovascular health.</span></p>
                             <p class="ListParagraph"><span style=" -aw-import:ignore">&#xa0;</span>
                             </p>
-                            <ol start="13" >
+                            <ol start="13">
+                                <span class="ListParagraph_heading">Fatty liver</span>
                                 <li class="ListParagraph" style=" font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Fatty liver:</span><span> </span><span
+                                    <span
                                         style="font-weight:normal">Fatty liver, also known as hepatic steatosis, is a
                                         condition
                                         characterized by the accumulation of excess fat in the liver cells. This build-up of
                                         fat can occur
                                         due to various factors and can have implications for liver function and overall
                                         health. Here are
-                                        some key points about fatty liver:</span></li>
+                                        some key points about fatty liver:</span>
+                                </li>
                             </ol>
                             <p><span>Types
                                     of Fatty Liver:
@@ -739,10 +758,10 @@
                                     conditions contributing
                                     to the development of fatty liver.</span></p>
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="14" >
+                            <ol start="14">
+                                <span class="ListParagraph_heading">Metabolic disorders</span>
                                 <li class="ListParagraph" style=" font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Metabolic disorders:</span><span>
-                                    </span><span style="font-weight:normal">Metabolic disorders, also known as metabolic
+                                    <span style="font-weight:normal">Metabolic disorders, also known as metabolic
                                         diseases or
                                         metabolic
                                         syndromes, refer to a group of medical conditions characterized by abnormalities in
@@ -752,7 +771,8 @@
                                         various chemical reactions necessary for life. When metabolic processes are
                                         disrupted or impaired,
                                         it can lead to a range of health problems. Here are some key points about metabolic
-                                        disorders:</span></li>
+                                        disorders:</span>
+                                </li>
                             </ol>
                             <p class="ListParagraph"><span>Types of Metabolic
                                     Disorders: There are several types of metabolic disorders, each with its own specific
@@ -804,9 +824,10 @@
                                     managing metabolic
                                     disorders and reducing associated health risks.</span></p>
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="15" >
+                            <ol start="15">
+                                <span class="ListParagraph_heading">Short Stature</span>
                                 <li class="ListParagraph" style=" font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Short Stature: </span><span
+                                    <span
                                         style="font-weight:normal">Short
                                         stature, also known as dwarfism or growth retardation, refers to a condition in
                                         which an
@@ -817,7 +838,8 @@
                                         Short stature can be caused by various factors, including genetic conditions,
                                         hormonal imbalances,
                                         nutritional deficiencies, chronic illnesses, or other underlying medical
-                                        conditions.</span></li>
+                                        conditions.</span>
+                                </li>
                             </ol>
                             <p class="ListParagraph"><span>Causes of Short
                                     Stature: Short stature can result from different factors, including:</span></p>
@@ -858,10 +880,10 @@
                                     growth progress, and address any concerns or specific needs related to short
                                     stature.</span></p>
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="16" >
+                            <ol start="16">
+                                <span class="ListParagraph_heading">Tall Stature</span>
                                 <li class="ListParagraph" style=" font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Tall Stature:</span><span> </span><span
-                                        style="font-weight:normal">Tall stature refers to a condition in which an
+                                    <span style="font-weight:normal">Tall stature refers to a condition in which an
                                         individual's height is
                                         significantly above the average height for their age and sex. It is determined by
                                         comparing the
@@ -869,7 +891,8 @@
                                         be caused by
                                         various factors, including genetic influences, hormonal imbalances, certain medical
                                         conditions, or a
-                                        combination of these factors. </span></li>
+                                        combination of these factors. </span>
+                                </li>
                             </ol>
                             <p class="ListParagraph"><span>Causes of Tall
                                     Stature: Tall stature can result from different factors, including:</span></p>
@@ -906,11 +929,10 @@
                                     health and
                                     well-being.</span></p>
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="17" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Adrenal insufficiency</span><span>:
-                                    </span><span style="font-weight:normal">Adrenal insufficiency, also known as Addison's
+                            <ol start="17">
+                                <span class="ListParagraph_heading">Adrenal insufficiency</span>
+                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                    <span style="font-weight:normal">Adrenal insufficiency, also known as Addison's
                                         disease,
                                         is a rare
                                         disorder characterized by the inadequate production of hormones by the adrenal
@@ -921,390 +943,387 @@
                                 </li>
                             </ol>
                             <p "><span>In
-                                    adrenal insufficiency, the adrenal glands are damaged or destroyed, leading to a
-                                    deficiency in cortisol
-                                    and other hormones. This can result in a range of symptoms, including fatigue, weakness,
-                                    weight loss,
-                                    nausea, vomiting, low blood pressure, and skin</span><span
-                                    style=" font-weight:bold"> </span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Causes
-                                    of Adrenal insufficiency: Adrenal insufficiency: </span><span>The
-                                    causes of adrenal insufficiency can be broadly categorized into two main types:</span>
-                            </p>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol >
-                                <li class="ListParagraph">
-                                    <span style="font-weight:bold">Primary Adrenal Insufficiency (Addison's Disease):
-                                    </span><span>This type
-                                        of adrenal insufficiency occurs due to a problem with the adrenal glands themselves.
-                                        The most common
-                                        cause is autoimmune destruction, where the body's immune system mistakenly attacks
-                                        and damages the
-                                        adrenal glands. Other causes include infections, such as tuberculosis or fungal
-                                        infections, certain
-                                        genetic disorders, and rarely, cancerous growths affecting the adrenal
-                                        glands.</span>
-                                </li>
-                            </ol>
-                            <p class="ListParagraph" style="margin-left:108pt; line-height:115%; font-size:14pt"><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol  >
-                                <li class="ListParagraph">
-                                    <span style="font-weight:bold">Secondary Adrenal Insufficiency:</span><span> This type
-                                        of adrenal
-                                        insufficiency is caused by a dysfunction in the pituitary gland or hypothalamus,
-                                        which are located
-                                        in the brain and regulate the production of hormones that stimulate the adrenal
-                                        glands. Conditions
-                                        such as pituitary tumors, radiation therapy, or certain medications can interfere
-                                        with the
-                                        production of adrenocorticotropic hormone (ACTH) or corticotropin-releasing hormone
-                                        (CRH), leading
-                                        to inadequate stimulation of the adrenal glands and reduced hormone
-                                        production.</span>
-                                </li>
-                            </ol>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Symptom:</span><span> Adrenal
-                                    insufficiency can cause a variety of
-                                    symptoms, which can
-                                    vary in severity and onset. Common symptoms of adrenal insufficiency include:</span></p>
-                            <p class="ListParagraph" ><span>Fatigue and
-                                    weakness.</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
-                                    <span>1. Weight loss</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span>2. Decreased appetite.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span>3. Gastrointestinal.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span>4. Low blood pressure</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span>5. Muscle and joint pain.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span>6. Salt cravings.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span>7. Skin changes.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span>8. Mood changes</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span>9. Sexual Dysfunction</span>
-                                </li>
-                            </ol>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="18" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Incidental adrenal:</span><span
-                                        style="font-weight:normal">
-                                        Incidental adrenal refers to the discovery or detection of an adrenal gland
-                                        abnormality or finding
-                                        that is unrelated to the reason for medical evaluation. It means that an abnormality
-                                        in the adrenal
-                                        glands is incidentally discovered during imaging or testing performed for a
-                                        different
-                                        purpose.</span>
-                                </li>
-                            </ol>
-                            <p class="ListParagraph" ><span>Incidental adrenal
-                                    findings are quite common,
-                                    especially with the
-                                    increasing use of imaging techniques like computed tomography (CT) scans and magnetic
-                                    resonance imaging
-                                    (MRI). These imaging modalities can reveal adrenal masses or lesions, such as adrenal
-                                    adenomas, cysts,
-                                    or even tumors.</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Causes
-                                    of Incidental adrenals: </span><span>The causes
-                                    of incidental
-                                    adrenal findings can vary and may include:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Adrenal Adenomas:</span><span> Adrenal adenomas are
-                                        non-cancerous tumors
-                                        that arise from the adrenal gland. These are the most common adrenal masses found
-                                        incidentally.
-                                        Adenomas are typically small, solitary, and do not produce excess hormones.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Adrenal Cysts:</span><span> Adrenal cysts are
-                                        fluid-filled sacs that can
-                                        develop in the adrenal gland. They are usually benign and may not cause any
-                                        symptoms.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Adrenal Hyperplasia:</span><span> Adrenal hyperplasia
-                                        refers to the
-                                        enlargement or overgrowth of the adrenal gland tissue. It can be caused by various
-                                        factors,
-                                        including genetic mutations or hormone imbalances.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Adrenal Hemorrhage:</span><span> Adrenal hemorrhage
-                                        occurs when there is
-                                        bleeding into the adrenal gland, often due to trauma, surgery, or certain medical
-                                        conditions. It can
-                                        result in the formation of an adrenal mass.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Adrenal Carcinomas:</span><span> Although rare, adrenal
-                                        carcinomas are
-                                        malignant tumors that can be incidentally detected. These tumors have the potential
-                                        to produce
-                                        excess hormones and can be aggressive in nature.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Metastatic Adrenal Lesions:</span><span> Occasionally,
-                                        adrenal masses can
-                                        be secondary tumors that have spread (metastasized) to the adrenal glands from other
-                                        primary cancer
-                                        sites, such as the lungs, breasts, or kidneys.</span>
-                                </li>
-                            </ol>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Symptoms of Incidental
-                                    adrenals: </span><span>Most incidental adrenal
-                                    findings do not cause specific symptoms.
-                                    Incidental adrenal findings are often discovered in asymptomatic individuals.</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
-                                    <span>Benign adrenal masses, such as adenomas or cysts, are common incidental
-                                        findings.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span>Functioning adrenal masses may cause symptoms related to hormone
-                                        imbalances.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span>Symptoms, if present, are usually specific to the hormones being overproduced or
-                                        any compression
-                                        effects on nearby organs.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span>Further evaluation is recommended to determine the nature and significance of the
-                                        adrenal
-                                        mass.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span>It is important to consult with a healthcare professional for proper evaluation
-                                        and
-                                        guidance.</span><span
-                                        style="-aw-import:spaces">&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;
-                                    </span>
-                                </li>
-                            </ol>
-                            <p class="ListParagraph" style="margin-left:108pt; line-height:115%; font-size:14pt"><span
-                                    style=" -aw-import:spaces">&#xa0;</span></p>
-                            <ol start="19" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Primary hyperaldosteronism:</span><span>
-                                    </span><span style="font-weight:normal">Primary hyperaldosteronism, also known as
-                                        Conn's syndrome, is a medical
-                                        condition characterized by the excessive production of aldosterone hormone by the
-                                        adrenal glands.
-                                        Aldosterone is responsible for regulating the body's electrolyte balance,
-                                        particularly the levels of
-                                        sodium and potassium.</span>
-                                </li>
-                            </ol>
-                            <p class="ListParagraph" ><span>In
-                                    primary hyperaldosteronism, there is an abnormal overproduction of aldosterone, leading
-                                    to increased
-                                    sodium retention and potassium excretion by the kidneys. This disrupts the normal
-                                    balance of
-                                    electrolytes in the body, resulting in high blood pressure (hypertension) and low
-                                    potassium levels
-                                    (hypokalemia).</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Cause
-                                    of Primary hyperaldosteronism: </span><span>primary cause
-                                    of</span><span>Primary
-                                    hyperaldosteronism are:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Aldosterone-Producing Adenoma (APA): </span><span>This
-                                        is a benign tumor
-                                        that develops in one of the adrenal glands, leading to excessive production of
-                                        aldosterone. Adenomas
-                                        account for the majority of cases of primary hyperaldosteronism.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Bilateral Adrenal Hyperplasia:</span><span> In some
-                                        cases, both adrenal
-                                        glands become enlarged and overproduce aldosterone. This condition can be either
-                                        inherited or
-                                        acquired.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Glucocorticoid-Remediable Aldosteronism
-                                        (GRA):</span><span> GRA is an
-                                        inherited form of primary hyperaldosteronism caused by a genetic mutation. In this
-                                        condition, the
-                                        aldosterone production is under the control of adrenocorticotropic hormone (ACTH)
-                                        instead of renin,
-                                        resulting in excessive aldosterone secretion.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Idiopathic Hyperaldosteronism:</span><span> In a small
-                                        number of cases,
-                                        the exact cause of primary hyperaldosteronism cannot be identified. This is referred
-                                        to as
-                                        idiopathic hyperaldosteronism.</span>
-                                </li>
-                            </ol>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Secondary cause of Primary
-                                    hyperaldosteronism
-                                    are:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Renin-Producing Tumors: </span><span>Rarely, tumors
-                                        outside the adrenal
-                                        glands, such as juxtaglomerular cell tumors in the kidneys, can produce renin, which
-                                        in turn
-                                        stimulates excessive aldosterone production.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Renovascular Hypertension:</span><span> Blockages or
-                                        narrowing in the
-                                        renal arteries can lead to decreased blood flow to the kidneys, triggering the
-                                        release of renin and
-                                        subsequent aldosterone production.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Chronic Kidney Disease:</span><span> Impaired kidney
-                                        function can disrupt
-                                        the normal regulation of aldosterone, leading to its excessive production.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Certain Medications and Conditions:</span><span> Some
-                                        medications, such
-                                        as nonsteroidal anti-inflammatory drugs (NSAIDs), can interfere with the regulation
-                                        of aldosterone.
-                                        Additionally, conditions like heart failure, liver cirrhosis, and Bartter syndrome
-                                        may contribute to
-                                        secondary hyperaldosteronism.</span>
-                                </li>
-                            </ol>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Symptoms of Primary
-                                    hyperaldosteronism:</span>
-                            </p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Hypertension (High Blood Pressure):</span><span> Primary
-                                        hyperaldosteronism often leads to persistent or treatment-resistant high blood
-                                        pressure.
-                                        Hypertension may be moderate to severe and can be difficult to control with
-                                        conventional blood
-                                        pressure medications alone.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Muscle Weakness or Cramps:</span><span> Low potassium
-                                        levels
-                                        (hypokalemia) resulting from excessive potassium excretion can cause muscle weakness
-                                        or cramps,
-                                        especially in the legs. These symptoms may worsen with physical activity.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Fatigue and Weakness:</span><span> Low potassium levels
-                                        can also lead to
-                                        generalized fatigue and weakness, affecting overall energy levels.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Frequent Urination:</span><span> Excessive aldosterone
-                                        can increase urine
-                                        production, leading to increased frequency of urination.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Excessive Thirst:</span><span> Increased urine
-                                        production due to primary
-                                        hyperaldosteronism can cause dehydration, leading to excessive thirst.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Headaches:</span><span> Some individuals may experience
-                                        recurrent
-                                        headaches, although this symptom is not specific to primary hyperaldosteronism and
-                                        can occur in
-                                        various other conditions.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Numbness or Tingling:</span><span> In rare cases, low
-                                        potassium levels
-                                        may cause numbness or tingling sensations, usually in the extremities.</span>
-                                </li>
-                            </ol>
-                            <p class="ListParagraph" ><span>It's
-                                    important to note
-                                    that these symptoms can be nonspecific and overlap with other medical conditions.
-                                    Moreover, some
-                                    individuals with primary hyperaldosteronism may not exhibit any noticeable symptoms at
-                                    all. Therefore, a
-                                    thorough evaluation by a healthcare professional is crucial to establish an accurate
-                                    diagnosis through
-                                    laboratory tests and imaging studies.</span></p>
-                            <p "><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="20" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Phaeochromocytoma and
-                                        Paraganglioma:</span><span style="font-weight:normal"> Phaeochromocytoma and
+                                            adrenal insufficiency, the adrenal glands are damaged or destroyed, leading to a
+                                            deficiency in cortisol
+                                            and other hormones. This can result in a range of symptoms, including fatigue, weakness,
+                                            weight loss,
+                                            nausea, vomiting, low blood pressure, and skin</span><span
+                                            style=" font-weight:bold"> </span></p>
+                                    <p class="ListParagraph" ><span
+                                            style=" font-weight:bold">Causes
+                                            of Adrenal insufficiency: Adrenal insufficiency: </span><span>The
+                                            causes of adrenal insufficiency can be broadly categorized into two main types:</span>
+                                    </p>
+                                    <p ><span
+                                            style=" -aw-import:ignore">&#xa0;</span></p>
+                                    <ol >
+                                        <li class="ListParagraph">
+                                            <span style="font-weight:bold">Primary Adrenal Insufficiency (Addison's Disease):
+                                            </span><span>This type
+                                                of adrenal insufficiency occurs due to a problem with the adrenal glands themselves.
+                                                The most common
+                                                cause is autoimmune destruction, where the body's immune system mistakenly attacks
+                                                and damages the
+                                                adrenal glands. Other causes include infections, such as tuberculosis or fungal
+                                                infections, certain
+                                                genetic disorders, and rarely, cancerous growths affecting the adrenal
+                                                glands.</span>
+                                        </li>
+                                    </ol>
+                                    <p class="ListParagraph" style="margin-left:108pt; line-height:115%; font-size:14pt"><span
+                                            style=" -aw-import:ignore">&#xa0;</span></p>
+                                    <ol  >
+                                        <li class="ListParagraph">
+                                            <span style="font-weight:bold">Secondary Adrenal Insufficiency:</span><span> This type
+                                                of adrenal
+                                                insufficiency is caused by a dysfunction in the pituitary gland or hypothalamus,
+                                                which are located
+                                                in the brain and regulate the production of hormones that stimulate the adrenal
+                                                glands. Conditions
+                                                such as pituitary tumors, radiation therapy, or certain medications can interfere
+                                                with the
+                                                production of adrenocorticotropic hormone (ACTH) or corticotropin-releasing hormone
+                                                (CRH), leading
+                                                to inadequate stimulation of the adrenal glands and reduced hormone
+                                                production.</span>
+                                        </li>
+                                    </ol>
+                                    <p class="ListParagraph" ><span
+                                            style=" font-weight:bold">Symptom:</span><span> Adrenal
+                                            insufficiency can cause a variety of
+                                            symptoms, which can
+                                            vary in severity and onset. Common symptoms of adrenal insufficiency include:</span></p>
+                                    <p class="ListParagraph" ><span>Fatigue and
+                                            weakness.</span></p>
+                                    <ol type="I" >
+                                        <li class="ListParagraph"
+                                            >
+                                            <span>1. Weight loss</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span>2. Decreased appetite.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span>3. Gastrointestinal.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span>4. Low blood pressure</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span>5. Muscle and joint pain.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span>6. Salt cravings.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span>7. Skin changes.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span>8. Mood changes</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span>9. Sexual Dysfunction</span>
+                                        </li>
+                                    </ol>
+                                    <p ><span
+                                            style=" -aw-import:ignore">&#xa0;</span></p>
+                                    <ol start="18" >
+                                        <span class="ListParagraph_heading">Incidental adrenal</span>
+                                        <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                            <span
+                                                style="font-weight:normal">
+                                                Incidental adrenal refers to the discovery or detection of an adrenal gland
+                                                abnormality or finding
+                                                that is unrelated to the reason for medical evaluation. It means that an abnormality
+                                                in the adrenal
+                                                glands is incidentally discovered during imaging or testing performed for a
+                                                different
+                                                purpose.</span>
+                                        </li>
+                                    </ol>
+                                    <p class="ListParagraph" ><span>Incidental adrenal
+                                            findings are quite common,
+                                            especially with the
+                                            increasing use of imaging techniques like computed tomography (CT) scans and magnetic
+                                            resonance imaging
+                                            (MRI). These imaging modalities can reveal adrenal masses or lesions, such as adrenal
+                                            adenomas, cysts,
+                                            or even tumors.</span></p>
+                                    <p class="ListParagraph" ><span
+                                            style=" -aw-import:ignore">&#xa0;</span></p>
+                                    <p class="ListParagraph" ><span
+                                            style=" font-weight:bold">Causes
+                                            of Incidental adrenals: </span><span>The causes
+                                            of incidental
+                                            adrenal findings can vary and may include:</span></p>
+                                    <ol type="I" >
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Adrenal Adenomas:</span><span> Adrenal adenomas are
+                                                non-cancerous tumors
+                                                that arise from the adrenal gland. These are the most common adrenal masses found
+                                                incidentally.
+                                                Adenomas are typically small, solitary, and do not produce excess hormones.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Adrenal Cysts:</span><span> Adrenal cysts are
+                                                fluid-filled sacs that can
+                                                develop in the adrenal gland. They are usually benign and may not cause any
+                                                symptoms.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Adrenal Hyperplasia:</span><span> Adrenal hyperplasia
+                                                refers to the
+                                                enlargement or overgrowth of the adrenal gland tissue. It can be caused by various
+                                                factors,
+                                                including genetic mutations or hormone imbalances.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Adrenal Hemorrhage:</span><span> Adrenal hemorrhage
+                                                occurs when there is
+                                                bleeding into the adrenal gland, often due to trauma, surgery, or certain medical
+                                                conditions. It can
+                                                result in the formation of an adrenal mass.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Adrenal Carcinomas:</span><span> Although rare, adrenal
+                                                carcinomas are
+                                                malignant tumors that can be incidentally detected. These tumors have the potential
+                                                to produce
+                                                excess hormones and can be aggressive in nature.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Metastatic Adrenal Lesions:</span><span> Occasionally,
+                                                adrenal masses can
+                                                be secondary tumors that have spread (metastasized) to the adrenal glands from other
+                                                primary cancer
+                                                sites, such as the lungs, breasts, or kidneys.</span>
+                                        </li>
+                                    </ol>
+                                    <p ><span
+                                            style=" -aw-import:ignore">&#xa0;</span></p>
+                                    <p class="ListParagraph" ><span
+                                            style=" font-weight:bold">Symptoms of Incidental
+                                            adrenals: </span><span>Most incidental adrenal
+                                            findings do not cause specific symptoms.
+                                            Incidental adrenal findings are often discovered in asymptomatic individuals.</span></p>
+                                    <ol type="I" >
+                                        <li class="ListParagraph"
+                                            >
+                                            <span>Benign adrenal masses, such as adenomas or cysts, are common incidental
+                                                findings.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span>Functioning adrenal masses may cause symptoms related to hormone
+                                                imbalances.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span>Symptoms, if present, are usually specific to the hormones being overproduced or
+                                                any compression
+                                                effects on nearby organs.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span>Further evaluation is recommended to determine the nature and significance of the
+                                                adrenal
+                                                mass.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span>It is important to consult with a healthcare professional for proper evaluation
+                                                and
+                                                guidance.</span><span
+                                                style="-aw-import:spaces">&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;
+                                            </span>
+                                        </li>
+                                    </ol>
+                                    <p class="ListParagraph" style="margin-left:108pt; line-height:115%; font-size:14pt"><span
+                                            style=" -aw-import:spaces">&#xa0;</span></p>
+                                    <ol start="19" >
+                                        <span class="ListParagraph_heading">Primary hyperaldosteronism</span>
+                                        <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                            <span style="font-weight:normal">Primary hyperaldosteronism, also known as
+                                                Conn's syndrome, is a medical
+                                                condition characterized by the excessive production of aldosterone hormone by the
+                                                adrenal glands.
+                                                Aldosterone is responsible for regulating the body's electrolyte balance,
+                                                particularly the levels of
+                                                sodium and potassium.</span>
+                                        </li>
+                                    </ol>
+                                    <p class="ListParagraph" ><span>In
+                                            primary hyperaldosteronism, there is an abnormal overproduction of aldosterone, leading
+                                            to increased
+                                            sodium retention and potassium excretion by the kidneys. This disrupts the normal
+                                            balance of
+                                            electrolytes in the body, resulting in high blood pressure (hypertension) and low
+                                            potassium levels
+                                            (hypokalemia).</span></p>
+                                    <p class="ListParagraph" ><span
+                                            style=" -aw-import:ignore">&#xa0;</span></p>
+                                    <p class="ListParagraph" ><span
+                                            style=" font-weight:bold">Cause
+                                            of Primary hyperaldosteronism: </span><span>primary cause
+                                            of</span><span>Primary
+                                            hyperaldosteronism are:</span></p>
+                                    <ol type="I" >
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Aldosterone-Producing Adenoma (APA): </span><span>This
+                                                is a benign tumor
+                                                that develops in one of the adrenal glands, leading to excessive production of
+                                                aldosterone. Adenomas
+                                                account for the majority of cases of primary hyperaldosteronism.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Bilateral Adrenal Hyperplasia:</span><span> In some
+                                                cases, both adrenal
+                                                glands become enlarged and overproduce aldosterone. This condition can be either
+                                                inherited or
+                                                acquired.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Glucocorticoid-Remediable Aldosteronism
+                                                (GRA):</span><span> GRA is an
+                                                inherited form of primary hyperaldosteronism caused by a genetic mutation. In this
+                                                condition, the
+                                                aldosterone production is under the control of adrenocorticotropic hormone (ACTH)
+                                                instead of renin,
+                                                resulting in excessive aldosterone secretion.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Idiopathic Hyperaldosteronism:</span><span> In a small
+                                                number of cases,
+                                                the exact cause of primary hyperaldosteronism cannot be identified. This is referred
+                                                to as
+                                                idiopathic hyperaldosteronism.</span>
+                                        </li>
+                                    </ol>
+                                    <p class="ListParagraph" ><span
+                                            style=" font-weight:bold">Secondary cause of Primary
+                                            hyperaldosteronism
+                                            are:</span></p>
+                                    <ol type="I" >
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Renin-Producing Tumors: </span><span>Rarely, tumors
+                                                outside the adrenal
+                                                glands, such as juxtaglomerular cell tumors in the kidneys, can produce renin, which
+                                                in turn
+                                                stimulates excessive aldosterone production.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Renovascular Hypertension:</span><span> Blockages or
+                                                narrowing in the
+                                                renal arteries can lead to decreased blood flow to the kidneys, triggering the
+                                                release of renin and
+                                                subsequent aldosterone production.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Chronic Kidney Disease:</span><span> Impaired kidney
+                                                function can disrupt
+                                                the normal regulation of aldosterone, leading to its excessive production.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Certain Medications and Conditions:</span><span> Some
+                                                medications, such
+                                                as nonsteroidal anti-inflammatory drugs (NSAIDs), can interfere with the regulation
+                                                of aldosterone.
+                                                Additionally, conditions like heart failure, liver cirrhosis, and Bartter syndrome
+                                                may contribute to
+                                                secondary hyperaldosteronism.</span>
+                                        </li>
+                                    </ol>
+                                    <p class="ListParagraph" ><span
+                                            style=" font-weight:bold">Symptoms of Primary
+                                            hyperaldosteronism:</span>
+                                    </p>
+                                    <ol type="I" >
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Hypertension (High Blood Pressure):</span><span> Primary
+                                                hyperaldosteronism often leads to persistent or treatment-resistant high blood
+                                                pressure.
+                                                Hypertension may be moderate to severe and can be difficult to control with
+                                                conventional blood
+                                                pressure medications alone.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Muscle Weakness or Cramps:</span><span> Low potassium
+                                                levels
+                                                (hypokalemia) resulting from excessive potassium excretion can cause muscle weakness
+                                                or cramps,
+                                                especially in the legs. These symptoms may worsen with physical activity.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Fatigue and Weakness:</span><span> Low potassium levels
+                                                can also lead to
+                                                generalized fatigue and weakness, affecting overall energy levels.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Frequent Urination:</span><span> Excessive aldosterone
+                                                can increase urine
+                                                production, leading to increased frequency of urination.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Excessive Thirst:</span><span> Increased urine
+                                                production due to primary
+                                                hyperaldosteronism can cause dehydration, leading to excessive thirst.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Headaches:</span><span> Some individuals may experience
+                                                recurrent
+                                                headaches, although this symptom is not specific to primary hyperaldosteronism and
+                                                can occur in
+                                                various other conditions.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Numbness or Tingling:</span><span> In rare cases, low
+                                                potassium levels
+                                                may cause numbness or tingling sensations, usually in the extremities.</span>
+                                        </li>
+                                    </ol>
+                                    <p class="ListParagraph" ><span>It's
+                                            important to note
+                                            that these symptoms can be nonspecific and overlap with other medical conditions.
+                                            Moreover, some
+                                            individuals with primary hyperaldosteronism may not exhibit any noticeable symptoms at
+                                            all. Therefore, a
+                                            thorough evaluation by a healthcare professional is crucial to establish an accurate
+                                            diagnosis through
+                                            laboratory tests and imaging studies.</span></p>
+                                    <p "><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <ol start="20">
+                                <span class="ListParagraph_heading">Phaeochromocytoma and Paraganglioma</span>
+                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                    <span style="font-weight:normal"> Phaeochromocytoma and
                                         paraganglioma are both rare
                                         tumors that arise from
                                         specialized cells called chromaffin cells. These tumors can develop in various
@@ -1314,9 +1333,8 @@
                                         parasympathetic nervous system (paraganglioma).</span>
                                 </li>
                             </ol>
-                            <ol >
-                                <li class="ListParagraph"
-                                    >
+                            <ol>
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Phaeochromocytoma:</span><span> Phaeochromocytomas are
                                         tumors that arise
                                         from chromaffin cells in the adrenal glands, which are located on top of the
@@ -1332,8 +1350,7 @@
                                         (often paroxysmal or episodic), headaches, sweating, palpitations, anxiety, and
                                         flushing.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Paraganglioma:</span><span> Paragangliomas are similar
                                         to
                                         phaeochromocytomas but develop outside the adrenal glands along the sympathetic and
@@ -1350,15 +1367,13 @@
                                         affected.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Causes
+                            <p class="ListParagraph"><span style=" font-weight:bold">Causes
                                     of Phaeochromocytoma and Paraganglioma: </span><span>Phaeochromocytoma and paraganglioma
                                     can have both
                                     genetic and
                                     sporadic causes. Here are the different factors associated with these tumors:</span></p>
-                            <ol >
-                                <li class="ListParagraph"
-                                    >
+                            <ol>
+                                <li class="ListParagraph">
                                     <span style=" font-weight:bold">Genetic
                                         Mutations:</span><span> In some cases,
                                         phaeochromocytomas and paragangliomas are
@@ -1367,9 +1382,8 @@
                                         mutations can be inherited from one or both parents or occur sporadically due to new
                                         genetic
                                         changes. Some of the genetic syndromes associated with these tumors include:</span>
-                                    <ol >
-                                        <li class="ListParagraph"
-                                            >
+                                    <ol>
+                                        <li class="ListParagraph">
                                             <span style="font-weight:bold">Multiple Endocrine Neoplasia type 2
                                                 (MEN2)</span><span>: This
                                                 syndrome is caused by mutations in the RET gene and is associated with an
@@ -1377,8 +1391,7 @@
                                                 phaeochromocytomas, as well as medullary thyroid cancer and parathyroid
                                                 tumors.</span>
                                         </li>
-                                        <li class="ListParagraph"
-                                            >
+                                        <li class="ListParagraph">
                                             <span style="font-weight:bold">von Hippel-Lindau (VHL) syndrome:</span><span>
                                                 This syndrome is
                                                 caused by mutations in the VHL gene and is associated with an increased risk
@@ -1387,8 +1400,7 @@
                                                 (tumors in the
                                                 central nervous system), and other tumors.</span>
                                         </li>
-                                        <li class="ListParagraph"
-                                            >
+                                        <li class="ListParagraph">
                                             <span style="font-weight:bold">Neurofibromatosis type 1 (NF1):</span><span>
                                                 This genetic
                                                 disorder, caused by mutations in the NF1 gene, is associated with an
@@ -1396,8 +1408,7 @@
                                                 phaeochromocytomas, along with neurofibromas (benign nerve tumors) and other
                                                 manifestations.</span>
                                         </li>
-                                        <li class="ListParagraph"
-                                            >
+                                        <li class="ListParagraph">
                                             <span style="font-weight:bold">Succinate dehydrogenase (SDH) gene mutations:
                                             </span><span>Mutations in the SDH gene complex, including SDHB, SDHC, and SDHD
                                                 genes, are
@@ -1407,11 +1418,9 @@
                                     </ol>
                                 </li>
                             </ol>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol  >
-                                <li class="ListParagraph"
-                                    >
+                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <ol>
+                                <li class="ListParagraph">
                                     <span style=" font-weight:bold">Sporadic
                                         Cases:</span><span> Phaeochromocytomas and
                                         paragangliomas can also occur
@@ -1420,14 +1429,14 @@
                                         these sporadic cases are not fully understood.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span>It's
+                            <p class="ListParagraph"><span>It's
                                     worth noting that
                                     certain environmental factors or physiological conditions, such as pregnancy or certain
                                     medications, can
                                     provoke or unmask symptoms in individuals with underlying phaeochromocytomas or
                                     paragangliomas. However,
                                     these factors are not considered direct causes of the tumors themselves.</span></p>
-                            <p class="ListParagraph" ><span>If
+                            <p class="ListParagraph"><span>If
                                     phaeochromocytoma or
                                     paraganglioma is suspected, genetic counseling and testing may be recommended,
                                     particularly in
@@ -1436,14 +1445,11 @@
                                     testing can help identify any underlying genetic mutations, guide screening
                                     recommendations for at-risk
                                     family members, and inform treatment decisions.</span></p>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="21" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Congenital adrenal
-                                        hyperplasia</span><span>:
-                                    </span><span style="font-weight:normal">Congenital adrenal hyperplasia (CAH) refers to
+                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <ol start="21">
+                                <span class="ListParagraph_heading">Congenital adrenal hyperplasia</span>
+                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                    <span style="font-weight:normal">Congenital adrenal hyperplasia (CAH) refers to
                                         a group of genetic
                                         disorders that affect the adrenal glands, which are small glands located on top of
                                         the kidneys.
@@ -1453,7 +1459,7 @@
                                         well.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span>CAH is typically
+                            <p class="ListParagraph"><span>CAH is typically
                                     caused by mutations in genes
                                     responsible for
                                     producing enzymes involved in the synthesis of cortisol. The most common form of CAH is
@@ -1462,8 +1468,7 @@
                                     cortisol
                                     production and an increase in androgen production, which are male sex hormones</span>
                             </p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Causes of Congenital adrenal
+                            <p class="ListParagraph"><span style=" font-weight:bold">Causes of Congenital adrenal
                                     hyperplasia:
                                 </span><span>Congenital adrenal hyperplasia (CAH) is
                                     a group of
@@ -1472,7 +1477,7 @@
                                     the synthesis of cortisol, a hormone produced by the adrenal glands. The specific causes
                                     of CAH depend
                                     on the type of enzyme deficiency and the genetic mutation involved.</span></p>
-                            <p class="ListParagraph" ><span>The most common form
+                            <p class="ListParagraph"><span>The most common form
                                     of CAH is 21-hydroxylase
                                     deficiency,
                                     accounting for about 95% of cases. This deficiency is caused by mutations in the CYP21A2
@@ -1480,28 +1485,25 @@
                                     produces an enzyme called 21-hydroxylase. Without this enzyme, the body cannot make
                                     enough cortisol and
                                     often also lacks aldosterone, another hormone produced by the adrenal glands.</span></p>
-                            <p class="ListParagraph" ><span>In
+                            <p class="ListParagraph"><span>In
                                     rare cases, CAH can also be caused by abnormalities in other genes or genetic disorders
                                     that affect the
                                     adrenal glands or hormone production. Additionally, exposure to certain medications or
                                     toxins during
                                     fetal development can sometimes result in adrenal hyperplasia and hormone
                                     imbalances.</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Symptoms of Congenital adrenal
+                            <p class="ListParagraph"><span style=" font-weight:bold">Symptoms of Congenital adrenal
                                     hyperplasia</span><span>: Some common signs and
                                     symptoms of CAH
                                     include:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
+                            <ol type="I">
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Ambiguous Genitalia:</span><span> In females with severe
                                         CAH, excess
                                         androgens during fetal development can result in ambiguous or masculinized external
                                         genitalia.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Salt Wasting:</span><span> CAH can impair the production
                                         of another
                                         hormone called aldosterone, which is responsible for regulating salt and water
@@ -1510,37 +1512,33 @@
                                         dehydration,
                                         low blood pressure, and electrolyte imbalances.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Precocious Puberty:</span><span> In some cases of CAH,
                                         the excess
                                         androgen production can lead to early onset of puberty in both boys and
                                         girls.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Virilization:</span><span> Excess androgens can cause
                                         masculinization
                                         features in girls, such as deepening of the voice, facial hair growth, and early
                                         appearance of pubic
                                         and axillary hair.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Growth and Developmental Issues:</span><span> CAH,
                                         especially when
                                         untreated or poorly managed, can affect growth and development in children due to
                                         disruptions in
                                         hormone production.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Menstrual Irregularities:</span><span> In women with
                                         CAH, irregular or
                                         absent menstrual periods may occur due to hormonal imbalances.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span>Diagnosis of CAH
+                            <p class="ListParagraph"><span>Diagnosis of CAH
                                     involves genetic testing to identify specific enzyme deficiencies, as well as hormone
                                     level measurements
                                     and imaging studies of the adrenal glands. Treatment typically involves hormone
@@ -1550,13 +1548,11 @@
                                     production. Regular monitoring and management by an endocrinologist are essential to
                                     optimize hormone
                                     levels, prevent adrenal crises, and manage long-term health outcomes.</span></p>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="22" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Spontaneous hypoglycaemia</span><span>:
-                                        S</span><span style="font-weight:normal">pontaneous hypoglycemia refers to low
+                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <ol start="22">
+                                <span class="ListParagraph_heading">Spontaneous hypoglycaemia</span>
+                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                    <span style="font-weight:normal">pontaneous hypoglycemia refers to low
                                         blood sugar levels that occur
                                         without any apparent external cause or trigger. Hypoglycemia is defined as a blood
                                         glucose level
@@ -1567,15 +1563,13 @@
                                         cause).</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Causes of Spontaneous
+                            <p class="ListParagraph"><span style=" font-weight:bold">Causes of Spontaneous
                                     hypoglycaemia:
                                 </span><span>Here are some possible causes and
                                     contributing factors to
                                     consider:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
+                            <ol type="I">
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Insulinoma:</span><span> Insulinoma is a tumor of the
                                         pancreas that
                                         produces excessive amounts of insulin, leading to recurrent episodes of
@@ -1583,8 +1577,7 @@
                                         are usually benign but can cause significant fluctuations in blood sugar
                                         levels.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Noninsulinoma Pancreatogenous Hypoglycemia Syndrome
                                         (NIPHS):</span><span>
                                         NIPHS is a rare condition characterized by hypoglycemia due to abnormal secretion of
@@ -1592,8 +1585,7 @@
                                         the pancreas in the absence of an insulinoma. The exact cause of NIPHS is
                                         unknown.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Medications:</span><span> Certain medications, such as
                                         insulin or
                                         sulfonylureas used to treat diabetes, can cause hypoglycemia if the dosage or timing
@@ -1602,8 +1594,7 @@
                                         rarely cause
                                         hypoglycemia as a side effect.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Hormonal Imbalances:</span><span> Hormonal imbalances
                                         involving hormones
                                         that regulate blood sugar, such as insulin, glucagon, or cortisol, can lead to
@@ -1613,8 +1604,7 @@
                                         hormone deficiency, or pituitary disorders can be associated with
                                         hypoglycemia.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Liver Disease:</span><span> The liver plays a crucial
                                         role in maintaining
                                         blood glucose levels by releasing stored glucose when needed. Liver diseases, such
@@ -1623,8 +1613,7 @@
                                         contribute to
                                         hypoglycemia.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Disorders of Fatty Acid Metabolism:</span><span> Certain
                                         inherited
                                         disorders, such as medium-chain acyl-CoA dehydrogenase (MCAD) deficiency or other
@@ -1633,8 +1622,7 @@
                                         energy
                                         demand.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Endocrine Disorders</span><span>: Conditions affecting
                                         the adrenal glands
                                         (e.g., Addison's disease), pituitary gland (e.g., pituitary tumors), or other
@@ -1642,15 +1630,14 @@
                                         disrupt the balance of hormones involved in glucose regulation and lead to
                                         hypoglycemia.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Alcohol Consumption:</span><span> Excessive alcohol
                                         intake, particularly
                                         on an empty stomach, can lead to hypoglycemia by impairing glucose production and
                                         utilization.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span>It
+                            <p class="ListParagraph"><span>It
                                     is essential to evaluate and diagnose the underlying cause of spontaneous hypoglycemia
                                     through a
                                     comprehensive medical examination, blood tests, and possibly additional diagnostic
@@ -1662,10 +1649,8 @@
                                     involves addressing the underlying condition while ensuring adequate blood glucose
                                     levels to prevent
                                     complications and alleviate symptoms.</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">symptoms of Spontaneous
+                            <p class="ListParagraph"><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <p class="ListParagraph"><span style=" font-weight:bold">symptoms of Spontaneous
                                     hypoglycaemia:
                                 </span><span>The symptoms of spontaneous
                                     hypoglycemia, which refers to
@@ -1674,83 +1659,72 @@
                                     symptoms are primarily due to the brain's response to inadequate glucose supply. Common
                                     signs and
                                     symptoms include:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
+                            <ol type="I">
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Sweating:</span><span> Excessive sweating, often
                                         described as cold or
                                         clammy sweat, is a common symptom of hypoglycemia.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Shakiness and Tremors</span><span>: Uncontrollable
                                         shaking or tremors,
                                         particularly in the hands, is a typical manifestation of hypoglycemia.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Palpitations and Rapid Heartbeat:</span><span> A
                                         sensation of a racing or
                                         pounding heart may occur during an episode of spontaneous hypoglycemia.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Hunger:</span><span> Intense hunger or cravings for
                                         food, especially
                                         sugary or carbohydrate-rich foods, can be experienced during hypoglycemia.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Irritability and Mood Changes</span><span>: Hypoglycemia
                                         can lead to
                                         irritability, restlessness, mood swings, or even anxiety or panic attacks.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Fatigue and Weakness:</span><span> Low blood sugar
                                         levels can cause
                                         feelings of fatigue, weakness, or lethargy.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Confusion and Difficulty Concentrating:</span><span>
                                         Impaired cognitive
                                         function, difficulty concentrating, confusion, and memory problems may occur during
                                         episodes of
                                         spontaneous hypoglycemia.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Dizziness and Light-headedness:</span><span> A sense of
                                         dizziness or
                                         light-headedness, along with difficulty with balance, can be present.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Blurred Vision:</span><span> Vision changes, including
                                         blurred vision or
                                         double vision, may be experienced.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Headaches:</span><span> Some individuals may develop
                                         headaches or
                                         migraines during episodes of hypoglycemia.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span>Severe
+                            <p class="ListParagraph"><span>Severe
                                     or prolonged
                                     hypoglycemia can lead to more serious symptoms, such as seizures, loss of consciousness,
                                     or coma.
                                     However, it's important to note that the severity and specific symptoms can vary
                                     depending on the
                                     individual and the degree of hypoglycemia.</span></p>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="23" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Hypopituitarism:</span><span> </span><span
+                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <ol start="23">
+                                <span class="ListParagraph_heading">Hypopituitarism</span>
+                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                    <span
                                         style="font-weight:normal">Hypopituitarism, also known as pituitary insufficiency,
                                         is a condition
                                         characterized by inadequate functioning of the pituitary gland, a small gland
@@ -1761,11 +1735,9 @@
                                         body.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold; -aw-import:ignore">&#xa0;</span>
+                            <p class="ListParagraph"><span style=" font-weight:bold; -aw-import:ignore">&#xa0;</span>
                             </p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Causes
+                            <p class="ListParagraph"><span style=" font-weight:bold">Causes
                                     of Hypopituitarism:</span><span> Hypopituitarism
                                     can result from
                                     damage or dysfunction of the pituitary gland itself, or it may occur as a consequence of
@@ -1773,9 +1745,8 @@
                                     affecting the hypothalamus, which is the part of the brain that controls the pituitary
                                     gland. Some
                                     possible causes and contributing factors of hypopituitarism include:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
+                            <ol type="I">
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Tumors:</span><span> Noncancerous (benign) or cancerous
                                         tumors in or
                                         around the pituitary gland can interfere with its normal function and hormone
@@ -1783,45 +1754,39 @@
                                         tumors may directly damage the pituitary tissue or disrupt the flow of blood to the
                                         gland.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Pituitary Surgery or Radiation Therapy</span><span>:
                                         Surgical removal of
                                         the pituitary gland (hypophysectomy) or radiation therapy to the brain can
                                         inadvertently damage the
                                         pituitary tissue, leading to hypopituitarism.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Traumatic Brain Injury: </span><span>Severe head
                                         injuries or trauma that
                                         affects the pituitary or hypothalamus can disrupt hormone production and result in
                                         hypopituitarism.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Infections:</span><span> Certain infections, such as
                                         tuberculosis or
                                         meningitis, can invade and damage the pituitary gland, leading to impaired hormone
                                         secretion.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Infections:</span><span> Certain infections, such as
                                         tuberculosis or
                                         meningitis, can invade and damage the pituitary gland, leading to impaired hormone
                                         secretion.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Genetic Disorders:</span><span> Rare genetic conditions,
                                         such as
                                         septo-optic dysplasia or Kallmann syndrome, can affect the development and function
                                         of the pituitary
                                         gland, leading to hypopituitarism.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Vascular Disorders:</span><span> Reduced blood supply to
                                         the pituitary
                                         gland due to conditions like Sheehan syndrome (postpartum pituitary necrosis) or
@@ -1832,8 +1797,7 @@
                             </ol>
                             <p class="ListParagraph" style="margin-left:108pt; line-height:115%; font-size:14pt"><span
                                     style=" -aw-import:ignore">&#xa0;</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Symptoms of
+                            <p class="ListParagraph"><span style=" font-weight:bold">Symptoms of
                                     Hypopituitarism:</span><span> Hypopituitarism
                                     refers to inadequate functioning of the pituitary
                                     gland, which can lead to deficiencies in one or more hormones it produces. The specific
@@ -1842,18 +1806,15 @@
                                     are deficient and
                                     to what extent. Here are some common symptoms associated with hypopituitarism:</span>
                             </p>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
+                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <ol type="I">
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Fatigue and Weakness: </span>Individuals with
-                                        hypopituitarism
-                                        often experience persistent fatigue and a general feeling of weakness or
-                                        lethargy</span>
+                                    hypopituitarism
+                                    often experience persistent fatigue and a general feeling of weakness or
+                                    lethargy</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Weight Changes</span><span>: Unintentional weight loss
                                         or weight gain may
                                         occur. Weight loss is more common when cortisol and thyroid hormone deficiencies are
@@ -1861,8 +1822,7 @@
                                         weight gain can result from growth hormone deficiency or changes in sex hormone
                                         levels.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Sexual Dysfunction and Menstrual
                                         Irregularities:</span><span> Decreased
                                         libido, erectile dysfunction (in men), and menstrual irregularities (such as
@@ -1871,70 +1831,60 @@
                                         or
                                         estrogen.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Infertility:</span><span> Hypopituitarism can interfere
                                         with normal
                                         reproductive function, leading to infertility in both men and women.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Growth Impairment:</span><span> Children with
                                         hypopituitarism may
                                         experience growth failure or delayed growth due to deficient production of growth
                                         hormone.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Dry Skin and Hair:</span><span> Reduced production of
                                         thyroid hormones
                                         can lead to dry skin, brittle hair, and thinning of hair.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Cold Intolerance:</span><span> Thyroid hormone
                                         deficiency can cause
                                         increased sensitivity to cold temperatures.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Hypotension:</span><span> Low blood pressure may occur
                                         due to deficiency
                                         of adrenocorticotropic hormone (ACTH), which stimulates the production of cortisol
                                         by the adrenal
                                         glands.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Changes in Body Composition:</span><span> Growth hormone
                                         deficiency can
                                         result in changes in body composition, including decreased muscle mass and increased
                                         fat
                                         mass.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Sodium and Water Imbalance:</span><span> Deficiencies in
                                         antidiuretic
                                         hormone (ADH) can lead to excessive thirst and frequent urination, along with
                                         disturbances in sodium
                                         and water balance in the body.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Mood Changes and Depression:</span><span> Hormonal
                                         imbalances can
                                         contribute to mood changes, including depression, irritability, and anxiety.</span>
                                 </li>
                             </ol>
                             <p><span style="font-family:'Times New Roman'; -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="24" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Pituitary Tumour</span><span>:
-                                    </span><span style="font-weight:normal">A pituitary tumor, also known as a pituitary
-                                        adenoma, is
-                                        a noncancerous
+                            <ol start="24">
+                                <span class="ListParagraph_heading">Hypopituitarism</span>
+                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                    <span style="font-weight:normal">
+                                        A pituitary tumor, also known as a pituitary adenoma, is a noncancerous
                                         (benign) or, less commonly, cancerous (malignant) growth that develops in the
                                         pituitary gland. The
                                         pituitary gland is a small, pea-sized gland located at the base of the brain, just
@@ -1942,19 +1892,17 @@
                                         hypothalamus.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span>Pituitary tumors are
+                            <p class="ListParagraph"><span>Pituitary tumors are
                                     typically classified based
                                     on their size and
                                     hormone-secreting characteristics. They can be divided into two main types:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
+                            <ol type="I">
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Functioning Pituitary Tumors:</span><span> These tumors
                                         produce excessive
                                         amounts of one or more hormones normally produced by the pituitary gland.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Nonfunctioning Pituitary Tumors:</span><span> These
                                         tumors do not produce
                                         excess hormones but can still cause symptoms by pressing on surrounding structures
@@ -1965,101 +1913,97 @@
                                 </li>
                             </ol>
                             <p "><span
-                                    style=" font-weight:bold">Causes Of Pituitary Tumour:
-                                </span><span>The exact causes of pituitary tumors are
-                                    not fully understood.
-                                    However, there are several factors that may contribute to the development of these
-                                    tumors. These factors
-                                    include:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Genetic Mutations:</span><span> In some cases, genetic
-                                        mutations can play
-                                        a role in the development of pituitary tumors. Certain genetic syndromes, such as
-                                        multiple endocrine
-                                        neoplasia type 1 (MEN1), Carney complex, or familial isolated pituitary adenoma
-                                        (FIPA), are
-                                        associated with an increased risk of pituitary tumors.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Sporadic Mutations:</span><span> In many cases,
-                                        pituitary tumors occur
-                                        sporadically without a known genetic cause. Random genetic mutations within the
-                                        cells of the
-                                        pituitary gland may lead to uncontrolled cell growth and the formation of a
-                                        tumor.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Hormonal Imbalances:</span><span> Hormonal imbalances
-                                        may contribute to
-                                        the development of pituitary tumors. For example, excess estrogen exposure in women
-                                        or estrogen
-                                        replacement therapy can increase the risk of prolactinomas. Additionally, growth
-                                        hormone-releasing
-                                        hormone (GHRH) or insulin-like growth factor-1 (IGF-1) overproduction can lead to
-                                        growth
-                                        hormone-secreting tumors.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Environmental Factors</span><span>: Certain
-                                        environmental factors may
-                                        increase the risk of developing pituitary tumors, although the evidence is limited.
-                                        Exposure to
-                                        ionizing radiation, such as during radiation therapy for other conditions, has been
-                                        associated with
-                                        an increased risk of pituitary tumors.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Pituitary Hyperplasia:</span><span> In some cases,
-                                        abnormal growth and
-                                        enlargement of the pituitary gland, known as pituitary hyperplasia, can lead to the
-                                        formation of
-                                        tumors. The exact cause of pituitary hyperplasia is not fully understood but may
-                                        involve hormonal
-                                        imbalances or other factors.</span>
-                                </li>
-                            </ol>
-                            <p class="ListParagraph"><span>It's
-                                    important to note
-                                    that most pituitary tumors are not caused by inherited genetic mutations. They often
-                                    occur spontaneously
-                                    without a known cause. Additionally, the majority of pituitary tumors are benign
-                                    (noncancerous) and do
-                                    not spread to other parts of the body.</span>
-                            </p>
-                            <p >
-                                <span style=" -aw-import:ignore">&#xa0;</span>
-                            </p>
-                            <p "><span
-                                    style=" font-weight:bold">Symptoms of Pituitary Tumour:
+                                            style=" font-weight:bold">Causes Of Pituitary Tumour:
+                                        </span><span>The exact causes of pituitary tumors are
+                                            not fully understood.
+                                            However, there are several factors that may contribute to the development of these
+                                            tumors. These factors
+                                            include:</span></p>
+                                    <ol type="I" >
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Genetic Mutations:</span><span> In some cases, genetic
+                                                mutations can play
+                                                a role in the development of pituitary tumors. Certain genetic syndromes, such as
+                                                multiple endocrine
+                                                neoplasia type 1 (MEN1), Carney complex, or familial isolated pituitary adenoma
+                                                (FIPA), are
+                                                associated with an increased risk of pituitary tumors.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Sporadic Mutations:</span><span> In many cases,
+                                                pituitary tumors occur
+                                                sporadically without a known genetic cause. Random genetic mutations within the
+                                                cells of the
+                                                pituitary gland may lead to uncontrolled cell growth and the formation of a
+                                                tumor.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Hormonal Imbalances:</span><span> Hormonal imbalances
+                                                may contribute to
+                                                the development of pituitary tumors. For example, excess estrogen exposure in women
+                                                or estrogen
+                                                replacement therapy can increase the risk of prolactinomas. Additionally, growth
+                                                hormone-releasing
+                                                hormone (GHRH) or insulin-like growth factor-1 (IGF-1) overproduction can lead to
+                                                growth
+                                                hormone-secreting tumors.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Environmental Factors</span><span>: Certain
+                                                environmental factors may
+                                                increase the risk of developing pituitary tumors, although the evidence is limited.
+                                                Exposure to
+                                                ionizing radiation, such as during radiation therapy for other conditions, has been
+                                                associated with
+                                                an increased risk of pituitary tumors.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Pituitary Hyperplasia:</span><span> In some cases,
+                                                abnormal growth and
+                                                enlargement of the pituitary gland, known as pituitary hyperplasia, can lead to the
+                                                formation of
+                                                tumors. The exact cause of pituitary hyperplasia is not fully understood but may
+                                                involve hormonal
+                                                imbalances or other factors.</span>
+                                        </li>
+                                    </ol>
+                                    <p class="ListParagraph"><span>It's
+                                            important to note
+                                            that most pituitary tumors are not caused by inherited genetic mutations. They often
+                                            occur spontaneously
+                                            without a known cause. Additionally, the majority of pituitary tumors are benign
+                                            (noncancerous) and do
+                                            not spread to other parts of the body.</span>
+                                    </p>
+                                    <p >
+                                        <span style=" -aw-import:ignore">&#xa0;</span>
+                                    </p>
+                                    <p "><span style=" font-weight:bold">Symptoms of Pituitary Tumour:
                                 </span><span>The symptoms of pituitary tumors can
                                     vary depending on the size
                                     and type of the tumor, as well as which hormones are affected. Some common symptoms of
                                     pituitary tumors
                                     include:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
+                            <ol type="I">
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Headaches:</span><span> A persistent headache,
                                         especially if it's located
                                         in the front part of the head or behind the eyes, is a common symptom of pituitary
                                         tumors.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Vision Problems</span><span>: A pituitary tumor can
                                         press on the optic
                                         nerve, causing vision problems, such as double vision, blurred vision, or loss of
                                         peripheral
                                         vision.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Hormonal Imbalances: </span><span>Pituitary tumors can
                                         cause an
                                         overproduction or underproduction of certain hormones. Depending on which hormones
@@ -2067,69 +2011,58 @@
                                         symptoms can include:</span>
                                 </li>
                             </ol>
-                            <ul type="square" >
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                            <ul type="square">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>1. Excessive thirst and urination (diabetes
                                         insipidus)</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>2. Menstrual cycle changes and infertility in
                                         women</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>3. Erectile dysfunction and decreased sex
                                         drive in men</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>4. Breast milk production in women who are
                                         not pregnant or
                                         breastfeeding (galactorrhea)</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>5. Growth abnormalities in children and
                                         adolescents</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>6. Cushing's syndrome, which can cause weight
                                         gain, a round
                                         face, and easy bruising</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>7. Acromegaly, which can cause enlargement of
                                         the hands, feet,
                                         and facial features/</span>
                                 </li>
                             </ul>
-                            <ol start="4" type="I" >
-                                <li class="ListParagraph"
-                                    >
+                            <ol start="4" type="I">
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Fatigue:</span><span> Pituitary tumors can cause
                                         fatigue and weakness,
                                         which can be related to hormonal imbalances or pressure on the brain.</span>
                                 </li>
                             </ol>
-                            <ol start="5" type="I" >
-                                <li class="ListParagraph"
-                                    >
+                            <ol start="5" type="I">
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Nausea and Vomiting:</span><span> Pituitary tumors can
                                         cause nausea and
                                         vomiting, especially if they are large and pressing on the brain.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="25" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Hyperprolactinaemia</span><span>:
-                                    </span><span style="font-weight:normal">Hyperprolactinemia is a medical condition
+                            <p class="ListParagraph"><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <ol start="25">
+                                <span class="ListParagraph_heading">Hyperprolactinaemia</span>
+                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                    <span style="font-weight:normal">Hyperprolactinemia is a medical condition
                                         characterized
                                         by
                                         higher-than-normal levels of prolactin, a hormone produced by the pituitary gland.
@@ -2141,22 +2074,19 @@
                                         cycle, fertility, and sexual function.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Causes of Hyperprolactinaemia:
+                            <p class="ListParagraph"><span style=" font-weight:bold">Causes of Hyperprolactinaemia:
                                 </span><span>Hyperprolactinemia can occur due to
                                     various reasons,
                                     including:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
+                            <ol type="I">
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Prolactinomas:</span><span> The most common cause of
                                         hyperprolactinemia
                                         is a benign tumor of the pituitary gland called a prolactinoma. These tumors produce
                                         excessive
                                         amounts of prolactin, leading to elevated prolactin levels in the blood.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Medications:</span><span> Certain medications, such as
                                         antipsychotic
                                         drugs (e.g., risperidone, haloperidol), antidepressants (e.g., selective serotonin
@@ -2165,14 +2095,12 @@
                                         inhibitors), can
                                         increase prolactin levels.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Hypothyroidism:</span><span> Underactive thyroid gland
                                         (hypothyroidism)
                                         can be associated with elevated prolactin levels.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Stress and Physical Factors:</span><span> Stress,
                                         strenuous physical
                                         activity, nipple stimulation, chest wall injury, or any condition that irritates the
@@ -2180,33 +2108,28 @@
                                         temporarily increase prolactin levels.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph"><span
-                                    style=" font-weight:bold">Symptoms of
+                            <p class="ListParagraph"><span style=" font-weight:bold">Symptoms of
                                     Hyperprolactinaemia: </span><span>The symptoms
                                     of hyperprolactinemia can vary depending on the
                                     underlying cause, the level of prolactin elevation, and the gender of the individual. In
                                     women, common
                                     symptoms may include:</span></p>
-                            <ul type="square" >
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                            <ul type="square">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>1. Irregular or absent menstrual periods
                                         (oligomenorrhea or
                                         amenorrhea)</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>2. Milky discharge from the breasts unrelated
                                         to breastfeeding
                                         (galactorrhea).</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>3. Infertility or difficulty
                                         conceiving.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>4. Decreased libido and sexual
                                         dysfunction.</span>
                                 </li>
@@ -2215,22 +2138,18 @@
                                     style=" -aw-import:ignore">&#xa0;</span></p>
                             <p class="ListParagraph"><span>In
                                     men, the symptoms of hyperprolactinemia may include:</span></p>
-                            <ul type="square" >
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                            <ul type="square">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>1. Decreased libido and sexual
                                         dysfunction</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>2. Erectile dysfunction.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>3. Enlarged breasts (gynecomastia)</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>4. Infertility. </span>
                                 </li>
                             </ul>
@@ -2239,12 +2158,11 @@
                                     noticeable
                                     symptoms, especially if the prolactin levels are only slightly elevated.</span></p>
 
-                            <p class="ListParagraph" ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="26" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Prolactinoma: </span><span
+                            <p class="ListParagraph"><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <ol start="26">
+                                <span class="ListParagraph_heading">Prolactinoma</span>
+                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                    <span
                                         style="font-weight:normal">A
                                         prolactinoma is a benign (noncancerous) tumor of the pituitary gland that results in
                                         the excessive
@@ -2253,29 +2171,26 @@
                                         Prolactinomas are the most common type of pituitary tumor.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span>Prolactinomas can vary
+                            <p class="ListParagraph"><span>Prolactinomas can vary
                                     in size, ranging from
                                     very small
                                     (microprolactinomas) to large (macroprolactinomas). They are typically slow-growing and
                                     usually do not
                                     spread to other parts of the body.</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Causes of Prolactinoma:
+                            <p class="ListParagraph"><span style=" font-weight:bold">Causes of Prolactinoma:
                                 </span><span>The exact cause of prolactinomas is
                                     often unknown. However,
                                     certain factors may increase the risk or contribute to their development,
                                     including:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
+                            <ol type="I">
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Genetic Factors:</span><span> In some cases, genetic
                                         mutations or
                                         hereditary conditions, such as multiple endocrine neoplasia type 1 (MEN1) or Carney
                                         complex, may
                                         increase the risk of developing prolactinomas.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Hormonal Imbalances:</span><span> Disruptions in the
                                         delicate balance of
                                         hormones that regulate the pituitary gland can contribute to the development of
@@ -2284,8 +2199,7 @@
                                         estrogen-stimulating
                                         hormones can trigger the excessive production of prolactin.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Hormonal Imbalances:</span><span> Disruptions in the
                                         delicate balance of
                                         hormones that regulate the pituitary gland can contribute to the development of
@@ -2295,63 +2209,53 @@
                                         hormones can trigger the excessive production of prolactin.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph"><span
-                                    style=" font-weight:bold">Symptoms of
+                            <p class="ListParagraph"><span style=" font-weight:bold">Symptoms of
                                     Prolactinoma</span><span>: The symptoms of
                                     prolactinomas can vary depending on the size of
                                     the tumor and the level of prolactin overproduction. In women, common symptoms may
                                     include:</span></p>
-                            <ul type="square" >
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                            <ul type="square">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>1. Irregular or absent menstrual periods
                                         (oligomenorrhea or
                                         amenorrhea)</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>2. Milky discharge from the breasts unrelated
                                         to breastfeeding
                                         (galactorrhea)</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>3. Infertility or difficulty
                                         conceiving.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>4. Decreased libido and sexual
                                         dysfunction</span>
                                 </li>
                             </ul>
                             <p class="ListParagraph"><span>In
                                     men, the symptoms of prolactinomas may include:</span></p>
-                            <ul type="square" >
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                            <ul type="square">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>1. Erectile dysfunction</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>2. Decreased libido and sexual
                                         dysfunction</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>3. Enlarged breasts (gynecomastia)</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>4. Infertility.</span>
                                 </li>
                             </ul>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="27" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Acromegaly: </span><span
+                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <ol start="27">
+                                <span class="ListParagraph_heading">Acromegaly</span>
+                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                    <span
                                         style="font-weight:normal">Acromegaly is a
                                         rare hormonal disorder that occurs when the pituitary gland produces excessive
                                         amounts of growth
@@ -2360,7 +2264,7 @@
                                         enlarge over time.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span>Acromegaly is
+                            <p class="ListParagraph"><span>Acromegaly is
                                     typically caused by a noncancerous
                                     tumor of the
                                     pituitary gland called a pituitary adenoma. The adenoma produces an excess of growth
@@ -2368,32 +2272,28 @@
                                     responsible for regulating growth and metabolism. The tumor leads to uncontrolled
                                     production of growth
                                     hormone, resulting in elevated levels in the bloodstream.</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Causes of Acromegaly:
+                            <p class="ListParagraph"><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <p class="ListParagraph"><span style=" font-weight:bold">Causes of Acromegaly:
                                 </span><span>The primary cause of acromegaly is the
                                     presence of a noncancerous
                                     tumor called a pituitary adenoma in the pituitary gland. The pituitary adenoma secretes
                                     excessive
                                     amounts of growth hormone (GH), which leads to the development of acromegaly.</span></p>
-                            <p class="ListParagraph" ><span>The exact cause of
+                            <p class="ListParagraph"><span>The exact cause of
                                     pituitary adenomas is often
                                     unknown. However,
                                     certain factors and genetic mutations have been associated with their development. Here
                                     are some factors
                                     that may contribute to the development of acromegaly:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
+                            <ol type="I">
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Sporadic Cases:</span><span> In the majority of cases,
                                         pituitary adenomas
                                         develop spontaneously without any identifiable cause. These are known as sporadic
                                         cases and do not
                                         have a hereditary component.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Genetic Factors:</span><span> In a small percentage of
                                         cases, acromegaly
                                         may be associated with genetic syndromes or familial predisposition. For example,
@@ -2404,16 +2304,14 @@
                                         been linked to the
                                         development of pituitary adenomas.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Somatostatin Receptor Mutations:</span><span> Rarely,
                                         genetic mutations
                                         affecting somatostatin receptors, which are involved in regulating growth hormone
                                         secretion, can
                                         lead to the development of pituitary adenomas and subsequently acromegaly.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Pituitary Hyperplasia</span><span>: In some cases,
                                         rather than a discrete
                                         adenoma, the pituitary gland may become enlarged and overactive, resulting in
@@ -2421,20 +2319,19 @@
                                         and the development of acromegaly.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span>It's
+                            <p class="ListParagraph"><span>It's
                                     important to note
                                     that the majority of pituitary adenomas are benign and not related to cancer. They grow
                                     slowly and do
                                     not spread to other parts of the body. However, they can cause significant health
                                     problems due to the
                                     excessive production of growth hormone.</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Symptoms of Acromegaly:
+                            <p class="ListParagraph"><span style=" font-weight:bold">Symptoms of Acromegaly:
                                 </span><span>The signs and symptoms of acromegaly
                                     develop gradually and can
                                     vary among individuals. They may include:</span></p>
 
-                            <ol type="I" >
+                            <ol type="I">
                                 <li class="ListParagraph"
                                     style="margin-left:23pt; line-height:115%; padding-left:13pt;  font-size:14pt">
                                     <span style="font-weight:bold">Enlargement of the Hands and Feet</span><span>: The
@@ -2497,20 +2394,18 @@
                                         sleep.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span>In
+                            <p class="ListParagraph"><span>In
                                     addition to these
                                     physical changes, individuals with acromegaly may experience other health issues such as
                                     insulin
                                     resistance, diabetes mellitus, high blood pressure, increased sweating, fatigue, and
                                     joint
                                     problems.</span></p>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="28" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Cranipharyngioma</span><span>:
-                                    </span><span style="font-weight:normal">Craniopharyngioma is a rare type of benign
+                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <ol start="28">
+                                <span class="ListParagraph_heading">Cranipharyngioma</span>
+                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                    <span style="font-weight:normal">Craniopharyngioma is a rare type of benign
                                         (noncancerous) brain tumor
                                         that develops near the pituitary gland, a small gland located at the base of the
                                         brain.
@@ -2521,8 +2416,7 @@
                                         location and size.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Causes of Cranipharyngioma:
+                            <p class="ListParagraph"><span style=" font-weight:bold">Causes of Cranipharyngioma:
                                 </span><span>The exact cause of craniopharyngiomas
                                     is not fully understood.
                                     However, they are believed to develop from remnants of tissue that were present during
@@ -2530,9 +2424,8 @@
                                     development. Here are some factors that may contribute to the development of
                                     craniopharyngiomas:</span>
                             </p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
+                            <ol type="I">
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Embryonic Tissue Remnants:</span><span>
                                         Craniopharyngiomas are thought to
                                         arise from remnants of tissue that were originally part of the embryonic Rathke's
@@ -2543,16 +2436,14 @@
                                         craniopharyngiomas
                                         later in life.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Genetic Factors:</span><span> In some cases, genetic
                                         mutations or
                                         abnormalities may play a role in the development of craniopharyngiomas. However, the
                                         specific
                                         genetic factors involved are not yet well understood.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Environmental Factors:</span><span> Some studies have
                                         suggested a
                                         possible association between certain environmental factors and the development of
@@ -2561,8 +2452,7 @@
                                         the evidence is limited and more research is needed to establish a clear
                                         link.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Not Hereditary:</span><span> Craniopharyngiomas are
                                         generally not
                                         considered to be inherited or passed down through families. They typically occur
@@ -2584,17 +2474,15 @@
                                 </span><span>The symptoms of craniopharyngioma can
                                     vary depending on the size
                                     and location of the tumor. Common signs and symptoms include:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
+                            <ol type="I">
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Vision Problems</span><span>: Craniopharyngiomas can
                                         put pressure on the
                                         optic nerves or optic chiasm (the point where the optic nerves cross), leading to
                                         vision problems
                                         such as blurred vision, double vision, or loss of peripheral vision.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Endocrine Dysfunction:</span><span> The tumor can
                                         disrupt the normal
                                         function of the pituitary gland, leading to hormonal imbalances and various
@@ -2603,16 +2491,14 @@
                                         deficiency, and
                                         deficiencies in reproductive hormones.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Headaches:</span><span> Many individuals with
                                         craniopharyngiomas
                                         experience headaches, which can range from mild to severe. Headaches are often
                                         caused by increased
                                         pressure within the brain due to the presence of the tumor.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Cognitive and Behavioral Changes:</span><span>
                                         Craniopharyngiomas can
                                         affect the function of the hypothalamus, leading to cognitive and behavioral
@@ -2621,15 +2507,13 @@
                                         intellectual
                                         impairment.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Growth Disturbances:</span><span> In children,
                                         craniopharyngiomas can
                                         interfere with growth and development, resulting in delayed growth and short
                                         stature.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Increased Thirst and Urination:</span><span> Some
                                         individuals may
                                         experience increased thirst (polydipsia) and increased urination (polyuria) due to
@@ -2646,16 +2530,15 @@
                                     will depend on
                                     factors such as the size and location of the tumor, the age of the patient, and the
                                     overall health of
-                                    the individual.</span></p>
+                                    the individual.</span>
+                            </p>
                             <p class="ListParagraph" style="margin-left:1rem;"><span
                                     style=" font-weight:bold; -aw-import:ignore">&#xa0;</span>
                             </p>
-                            <ol start="29" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="-aw-import:spaces">&#xa0;</span><span
-                                        style="color:#2A82F8; font-size:17pt;">Diabetes
-                                        Insipidus:</span><span> </span><span style="font-weight:normal">Diabetes insipidus
+                            <ol start="29">
+                                <span class="ListParagraph_heading">Diabetes Insipidus</span>
+                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                    <span style="font-weight:normal">Diabetes insipidus
                                         (DI) is a rare
                                         disorder that affects the regulation of water balance in the body. It is
                                         characterized by excessive
@@ -2666,12 +2549,11 @@
                                         control.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span>There are two main
+                            <p class="ListParagraph"><span>There are two main
                                     types of diabetes
                                     insipidus:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
+                            <ol type="I">
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Central Diabetes Insipidus (CDI):</span><span> This
                                         form is caused by a
                                         deficiency or reduced production of ADH. It can result from damage to the
@@ -2680,8 +2562,7 @@
                                         genetic factors. CDI
                                         can be temporary or permanent, depending on the underlying cause.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Nephrogenic Diabetes Insipidus (NDI):</span><span> NDI
                                         occurs when the
                                         kidneys fail to respond to the normal levels of ADH. It can be caused by genetic
@@ -2696,8 +2577,7 @@
                             <p class="ListParagraph" style="margin-left:72pt; line-height:115%; font-size:14pt"><span
                                     style=" -aw-import:ignore">&#xa0;</span></p>
 
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Causes of Diabetes
+                            <p class="ListParagraph"><span style=" font-weight:bold">Causes of Diabetes
                                     Insipidus:</span><span> Diabetes insipidus is a
                                     condition that occurs when the body is
                                     unable to properly regulate the balance of fluids due to a deficiency in the production
@@ -2707,7 +2587,7 @@
                                     insipidus: central diabetes insipidus and nephrogenic diabetes insipidus. The causes of
                                     each type are
                                     different:</span></p>
-                            <ol >
+                            <ol>
                                 <li class="ListParagraph">
                                     <span style="font-weight:bold">Central diabetes insipidus:</span><span> This type of
                                         diabetes insipidus
@@ -2718,27 +2598,23 @@
                                 </li>
                             </ol>
                             <ul>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>1. Trauma or injury to the head or
                                         brain</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>2. Infections or tumors affecting the
                                         hypothalamus or pituitary
                                         gland</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>3. Autoimmune disorders</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>4. Genetic mutations.</span>
                                 </li>
                             </ul>
-                            <ol  >
+                            <ol>
                                 <li class="ListParagraph"">
                                     <span style="font-weight:bold">Nephrogenic diabetes insipidus:</span><span> This type
                                         of diabetes
@@ -2748,42 +2624,36 @@
                                 </li>
                             </ol>
                             <ul>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>1. Inherited genetic mutations that affect
                                         the kidneys' ability
                                         to respond to vasopressin</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>2. Chronic kidney disease</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>3. Certain medications, such as lithium and
                                         some
                                         diuretics</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem;">
+                                <li class="ListParagraph" style="margin-left: 1rem;">
                                     <span>4. Electrolyte imbalances, such as low
                                         potassium levels</span>
                                 </li>
                             </ul>
-                            <p class="ListParagraph" ><span>Other rare causes of
+                            <p class="ListParagraph"><span>Other rare causes of
                                     diabetes insipidus may include gestational diabetes insipidus during pregnancy, or
                                     primary polydipsia,
                                     which is excessive thirst due to drinking large amounts of fluids.</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Symptoms of Diabetes
+                            <p class="ListParagraph"><span style=" font-weight:bold">Symptoms of Diabetes
                                     Insipidus: </span><span>The symptoms of diabetes
                                     insipidus can vary depending on the
                                     severity of the condition. The main symptom is excessive thirst and excessive urination,
                                     but here are
                                     some common signs and symptoms:</span></p>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol type="I" >
+                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <ol type="I">
                                 <li class="ListParagraph">
                                     <span style="font-weight:bold">Polydipsia (excessive thirst):</span><span> People with
                                         diabetes
@@ -2824,22 +2694,19 @@
                                         muscle cramps, weakness, and abnormal heart rhythms</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold; -aw-import:ignore">&#xa0;</span>
+                            <p class="ListParagraph"><span style=" font-weight:bold; -aw-import:ignore">&#xa0;</span>
                             </p>
-                            <p class="ListParagraph" ><span>It's important to
+                            <p class="ListParagraph"><span>It's important to
                                     note that these symptoms may
                                     also be present in
                                     other conditions, so it is essential to consult a healthcare professional for an
                                     accurate diagnosis if
                                     you suspect you have diabetes insipidus.</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="30" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Cushing’s syndrome</span><span>:
-                                    </span><span style="font-weight:normal">Cushing's syndrome, also known as
+                            <p class="ListParagraph"><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <ol start="30">
+                                <span class="ListParagraph_heading">Cushing’s syndrome</span>
+                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                    <span style="font-weight:normal">Cushing's syndrome, also known as
                                         hypercortisolism, is
                                         a rare hormonal
                                         disorder characterized by an excessive and prolonged exposure to high levels of the
@@ -2851,14 +2718,12 @@
                                         response, and stress management.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Causes of Cushing’s
+                            <p class="ListParagraph"><span style=" font-weight:bold">Causes of Cushing’s
                                     syndrome:</span><span> Cushing's syndrome can be
                                     caused by various factors,
                                     including:</span></p>
-                            <ol >
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem; font-weight:bold">
+                            <ol>
+                                <li class="ListParagraph" style="margin-left: 1rem; font-weight:bold">
                                     <span>Excessive cortisol production:</span><span style="font-weight:normal"> This can
                                         occur due to a
                                         tumor in the adrenal glands (called adrenal Cushing's syndrome) or a tumor in the
@@ -2866,8 +2731,7 @@
                                         (called Cushing's disease). These tumors can be benign or, in some cases,
                                         cancerous.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 1rem; font-weight:bold">
+                                <li class="ListParagraph" style="margin-left: 1rem; font-weight:bold">
                                     <span>Prolonged use of glucocorticoid medications:</span><span
                                         style="font-weight:normal"> Taking high
                                         doses of corticosteroid medications, such as prednisone, for an extended period can
@@ -2876,70 +2740,60 @@
                                         syndrome.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph"><span
-                                    style=" font-weight:bold">Symptoms of Cushing’s
+                            <p class="ListParagraph"><span style=" font-weight:bold">Symptoms of Cushing’s
                                     syndrome:</span><span> The signs and symptoms of
                                     Cushing's syndrome can vary but may
                                     include:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
+                            <ol type="I">
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Weight gain:</span><span> Especially in the upper body
                                         (trunk) and face
                                         (moon face), while the limbs remain thin.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Fatigue and muscle weakness:</span><span> Weakness and
                                         a tendency to tire
                                         easily can be present.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Changes in body appearance: </span><span>Thinning and
                                         fragile skin, easy
                                         bruising, stretch marks (striae) on the abdomen, breasts, and thighs, and facial
                                         flushing may
                                         occur.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">High blood pressure:</span><span> Hypertension can
                                         develop or worsen due
                                         to the effects of cortisol on blood vessels.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Glucose intolerance:</span><span> Increased blood sugar
                                         levels or even
                                         diabetes can develop.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Osteoporosis:</span><span> Weakening of the bones can
                                         occur, leading to
                                         an increased risk of fractures.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Irregular menstrual periods:</span><span> Women may
                                         experience irregular
                                         or absent menstrual periods (amenorrhea) and excessive hair growth
                                         (hirsutism).</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Mood changes:</span><span> Individuals with Cushing's
                                         syndrome may
                                         experience irritability, anxiety, or depression.</span>
                                 </li>
                             </ol>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="31" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Hypercalcemia</span><span>: </span><span
+                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <ol start="31">
+                                <span class="ListParagraph_heading">Hypercalcemia</span>
+                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                    <span
                                         style="font-weight:normal">Hypercalcemia refers to a higher-than-normal level of
                                         calcium in the
                                         blood. Calcium is an essential mineral that plays a vital role in various bodily
@@ -2951,14 +2805,12 @@
                                         potentially serious complications.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Causes of
+                            <p class="ListParagraph"><span style=" font-weight:bold">Causes of
                                     Hypercalcemia:</span><span> Hypercalcemia can
                                     occur due to several underlying causes,
                                     including:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
+                            <ol type="I">
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Primary Hyperparathyroidism:</span><span> This is the
                                         most common cause
                                         of hypercalcemia. It involves the overproduction of parathyroid hormone (PTH) by the
@@ -2967,8 +2819,7 @@
                                         excretion by the
                                         kidneys.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Malignancy:</span><span> Some cancers, particularly
                                         those affecting the
                                         bone, lung, breast, and certain blood cancers, can cause hypercalcemia. Cancer cells
@@ -2977,8 +2828,7 @@
                                         calcium regulation in
                                         the body.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Excessive Vitamin D:</span><span> Excessive intake of
                                         vitamin D
                                         supplements or certain medical conditions that cause the body to produce too much
@@ -2986,8 +2836,7 @@
                                         to increased calcium absorption from the intestines and elevated blood calcium
                                         levels.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Medications:</span><span> Certain medications, such as
                                         thiazide diuretics
                                         (water pills) and lithium (used to treat certain psychiatric disorders), can disrupt
@@ -2995,60 +2844,50 @@
                                         in the body and lead to hypercalcemia.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph"><span
-                                    style=" font-weight:bold">Symptoms of hypercalcemia:
+                            <p class="ListParagraph"><span style=" font-weight:bold">Symptoms of hypercalcemia:
                                 </span></p>
                             <ul>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span>1 .Increased thirst and frequent
                                         urination</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span>2. Abdominal pain, constipation, or
                                         nausea</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span>3. Fatigue, weakness, and generalized muscle
                                         aches</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span>4. Bone pain or fractures</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span>5. Kidney stones or urinary tract
                                         infections</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span>6. Changes in mental status, including
                                         confusion, irritability,
                                         or depression</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span>7. Dehydration and weight loss</span>
                                 </li>
                                 <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span>8. Irregular heartbeat or palpitations</span>
                                 </li>
                             </ul>
-                            <p class="ListParagraph" ><span>Severe hypercalcemia
+                            <p class="ListParagraph"><span>Severe hypercalcemia
                                     can
                                     lead to complications, such as kidney damage, pancreatitis, and cardiac arrhythmias.
                                     Therefore, prompt
                                     medical attention is essential if hypercalcemia is suspected.</span></p>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="32" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Primary Hyperparathyroidism:</span><span>
-                                    </span><span style="font-weight:normal">Primary hyperparathyroidism is a disorder
+                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <ol start="32">
+                                <span class="ListParagraph_heading">Primary Hyperparathyroidism</span>
+                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                    <span style="font-weight:normal">Primary hyperparathyroidism is a disorder
                                         characterized by the
                                         overactivity of one or more of the parathyroid glands, resulting in excessive
                                         production of
@@ -3058,8 +2897,7 @@
                                         body.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Causes of Primary
+                            <p class="ListParagraph"><span style=" font-weight:bold">Causes of Primary
                                     hyperparathyroidism:
                                 </span><span>Primary hyperparathyroidism is
                                     primarily caused by
@@ -3070,17 +2908,15 @@
                                     four parathyroid glands. However, primary hyperparathyroidism can also be caused by
                                     other factors,
                                     including:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
+                            <ol type="I">
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Parathyroid Hyperplasia:</span><span> In some cases,
                                         more than one
                                         parathyroid gland becomes enlarged and overactive, leading to excessive PTH
                                         production. This
                                         condition is known as parathyroid hyperplasia.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    >
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Parathyroid Carcinoma:</span><span> Although rare,
                                         primary
                                         hyperparathyroidism can be caused by parathyroid carcinoma, which is a malignant
@@ -3089,27 +2925,24 @@
                                         cases.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span>In
+                            <p class="ListParagraph"><span>In
                                     most cases, the exact cause of primary hyperparathyroidism is not known. However, there
                                     are certain
                                     factors that may increase the risk of developing the condition:</span></p>
                             <ul>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style=" font-weight:bold">Age</span><span>: Primary
                                         hyperparathyroidism is more common
                                         in people over
                                         the age of 50.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style=" font-weight:bold">Gender</span><span>: Women are
                                         more likely to develop primary
                                         hyperparathyroidism
                                         than men.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style=" font-weight:bold">Genetics</span><span>: Some
                                         cases of primary hyperparathyroidism
                                         have a genetic
@@ -3118,8 +2951,7 @@
                                         neoplasia type 1) gene, can increase the risk of developing parathyroid
                                         tumors.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style=" font-weight:bold">Radiation
                                         exposure:</span><span> Previous radiation
                                         treatment to the head or neck area may
@@ -3133,487 +2965,483 @@
                                     individuals without any
                                     known risk factors.</span></p>
                             <p "><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <p class="ListParagraph"><span
-                                    style=" font-weight:bold">Symptoms of Primary
-                                    Hyperparathyroidism:
-                                </span><span>The symptoms of primary
-                                    hyperparathyroidism can vary and
-                                    may not be present in all cases. Some individuals may not experience any symptoms and
-                                    the condition is
-                                    incidentally discovered during routine blood tests. However, when symptoms do occur,
-                                    they can
-                                    include</span><span style=" font-weight:bold">:</span>
-                            </p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Hypercalcemia-</span><span>related symptoms: Elevated
-                                        levels of calcium
-                                        in the blood can lead to symptoms such as excessive thirst, frequent urination,
-                                        abdominal pain,
-                                        constipation, and nausea.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Kidney stones:</span><span> Increased calcium levels in
-                                        the urine can
-                                        contribute to the formation of kidney stones, leading to symptoms like flank pain,
-                                        blood in the
-                                        urine, or recurrent urinary tract infections.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Bone and joint pain:</span><span> High levels of PTH
-                                        can cause the
-                                        release of calcium from bones, resulting in bone thinning (osteoporosis) and bone
-                                        pain. Individuals
-                                        may experience generalized bone pain, particularly in the back, hips, and
-                                        wrists.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Fatigue and weakness:</span><span> Some people with
-                                        primary
-                                        hyperparathyroidism may feel tired and weak due to various factors, including
-                                        calcium imbalance and
-                                        potential effects on muscle function.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Cognitive and mood changes:</span><span> Hypercalcemia
-                                        can affect
-                                        cognitive function and mood, leading to memory problems, difficulty concentrating,
-                                        irritability,
-                                        depression, or anxiety.</span>
-                                </li>
-                            </ol>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="33" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Familial hypocalciuric
-                                        hypercalcaemia</span><span style="font-weight:normal">: Familial hypocalciuric
-                                        hypercalcemia (FHH), also known as familial
-                                        benign hypercalcemia, is a rare genetic disorder that affects the regulation of
-                                        calcium levels in
-                                        the body. It is typically inherited in an autosomal dominant pattern, meaning an
-                                        affected individual
-                                        has a 50% chance of passing the condition on to each of their children.</span>
-                                </li>
-                            </ol>
-                            <p class="ListParagraph" ><span>In
-                                    FHH, the kidneys are less responsive to the hormone calcitonin and have a reduced
-                                    ability to excrete
-                                    calcium into the urine. As a result, individuals with FHH have consistently elevated
-                                    levels of calcium
-                                    in their blood, but they do not typically experience the symptoms associated with
-                                    hypercalcemia.</span>
-                            </p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold; -aw-import:ignore">&#xa0;</span>
-                            </p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Causes of Familial
-                                    hypocalciuric
-                                    hypercalcaemia:</span><span> Familial
-                                    hypocalciuric hypercalcemia
-                                    (FHH) is primarily caused by mutations in the calcium-sensing receptor (CASR) gene. The
-                                    CASR gene
-                                    provides instructions for producing the calcium-sensing receptor protein, which plays a
-                                    crucial role in
-                                    regulating calcium levels in the body. Mutations in this gene lead to a malfunctioning
-                                    or altered
-                                    calcium-sensing receptor, resulting in the characteristic features of FHH.</span></p>
-                            <p class="ListParagraph" ><span>The CASR gene
-                                    mutations inherited in an
-                                    autosomal dominant pattern
-                                    are responsible for the majority of cases of FHH. This means that a person who carries a
-                                    mutation in one
-                                    copy of the CASR gene will have a 50% chance of passing on the mutation to each of their
-                                    children.</span></p>
-                            <p class="ListParagraph" ><span>The specific CASR
-                                    gene mutations associated with
-                                    FHH can vary
-                                    among affected individuals and families. Different mutations can result in varying
-                                    degrees of impairment
-                                    in the calcium-sensing receptor function, leading to different levels of calcium
-                                    dysregulation.</span>
-                            </p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Symptoms of Familial
-                                    hypocalciuric
-                                    hypercalcaemia: </span><span>Familial
-                                    hypocalciuric hypercalcemia
-                                    (FHH) is typically asymptomatic or associated with mild symptoms. Many individuals with
-                                    FHH may have no
-                                    symptoms at all and the condition is often detected incidentally during routine blood
-                                    tests. However,
-                                    some individuals with FHH may experience the following symptoms, although they are
-                                    generally milder
-                                    compared to other causes of hypercalcemia:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Fatigue</span><span>: Some individuals with FHH may
-                                        experience mild
-                                        fatigue or a general feeling of tiredness.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Muscle weakness: </span><span>Weakness or decreased
-                                        muscle strength may
-                                        occur, although it is typically not severe</span><span
-                                        style="font-weight:bold">.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Bone pain</span><span>: Some individuals may experience
-                                        mild bone pain or
-                                        discomfort, but it is not as common or severe as in other conditions associated with
-                                        hypercalcemia.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Digestive symptoms</span><span>: Occasionally, mild
-                                        gastrointestinal
-                                        symptoms such as abdominal discomfort, constipation, or nausea may be
-                                        present.</span>
-                                </li>
-                            </ol>
-                            <p class="ListParagraph" style="margin-left:72pt; line-height:115%; font-size:14pt"><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <p class="ListParagraph" ><span>It's
-                                    important to note
-                                    that the symptoms of FHH are usually mild and non-specific, and they can vary from
-                                    person to person.
-                                    Furthermore, many individuals with FHH may not experience any symptoms at all and live
-                                    their lives
-                                    without significant health issues related to the condition.</span></p>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="34" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Hypoparathyroidism:</span><span>
-                                    </span><span style="font-weight:normal">Hypoparathyroidism is a condition
-                                        characterized by
-                                        insufficient
-                                        production or inadequate function of parathyroid hormone (PTH). PTH is a hormone
-                                        produced by the
-                                        parathyroid glands, which are small glands located in the neck behind the thyroid
-                                        gland. PTH plays a
-                                        crucial role in maintaining appropriate levels of calcium and phosphorus in the
-                                        body.</span>
-                                </li>
-                            </ol>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Causes of Hypoparathyroidism:
-                                </span><span>Hypoparathyroidism can be classified
-                                    into two main types based on
-                                    the underlying cause:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Primary Hypoparathyroidism:</span><span> This type of
-                                        hypoparathyroidism
-                                        occurs due to dysfunction or damage to the parathyroid glands themselves. The most
-                                        common cause of
-                                        primary hypoparathyroidism is accidental surgical removal or damage to the
-                                        parathyroid glands during
-                                        neck surgery. Other causes may include autoimmune disorders, genetic conditions
-                                        (such as DiGeorge
-                                        syndrome), radiation therapy to the neck, or rare congenital disorders affecting the
-                                        development of
-                                        the parathyroid glands.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Secondary Hypoparathyroidism</span><span>: In this
-                                        type, the parathyroid
-                                        glands are structurally intact but do not produce enough PTH due to an underlying
-                                        condition. It can
-                                        be caused by conditions that lead to decreased PTH production or secretion, such as
-                                        magnesium
-                                        deficiency, vitamin D deficiency, chronic kidney disease, or certain
-                                        medications.</span>
-                                </li>
-                            </ol>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Symptoms of
-                                    Hypoparathyroidism: </span><span>The symptoms of
-                                    hypoparathyroidism are primarily related to the
-                                    low levels of calcium in the blood (hypocalcemia) and the resulting disturbances in
-                                    calcium and
-                                    phosphorus balance. Common symptoms include</span><span
-                                    style=" font-weight:bold">:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Tingling and numbness: </span><span>A characteristic
-                                        symptom of
-                                        hypoparathyroidism is a tingling or burning sensation in the fingertips, toes, lips,
-                                        or other
-                                        extremities. It can also involve muscle cramps or spasms.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Muscle problems:</span><span> Hypocalcemia can cause
-                                        muscle stiffness,
-                                        muscle cramps, twitching, or weakness. Severe muscle contractions (tetany) may
-                                        occur, leading to
-                                        muscle spasms or even seizures.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Fatigue and weakness:</span><span> People with
-                                        hypoparathyroidism may
-                                        experience generalized fatigue, weakness, and an overall lack of energy.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Mood and cognitive changes:</span><span> Hypocalcemia
-                                        can affect mood and
-                                        cognition, leading to symptoms such as irritability, anxiety, depression, memory
-                                        problems, or
-                                        difficulty concentrating.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Dry skin and hair:</span><span> Hypoparathyroidism can
-                                        cause dry skin,
-                                        brittle nails, and dry, coarse hair.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Dental problems: </span><span>Insufficient calcium
-                                        levels can affect
-                                        dental health, leading to tooth enamel defects, frequent cavities, or gum
-                                        problems.</span>
-                                </li>
-                            </ol>
-                            <p class="ListParagraph" ><span>It's
-                                    important to
-                                    consult with a healthcare professional for an accurate diagnosis and appropriate
-                                    management of
-                                    hypoparathyroidism. Treatment should be individualized based on the underlying cause and
-                                    specific needs
-                                    of each person.</span></p>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="35" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Delayed puberty:</span><span>
-                                    </span><span style="font-weight:normal">Delayed puberty, also known as delayed sexual
-                                        maturation, refers to a
-                                        condition in which the physical and sexual development of an individual is
-                                        significantly slower than
-                                        what is considered typical for their age and gender. It is generally diagnosed when
-                                        puberty does not
-                                        begin by the expected age.</span>
-                                </li>
-                            </ol>
-                            <p class="ListParagraph" ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <p class="ListParagraph" ><span>Puberty is a complex
-                                    process that involves the
-                                    maturation of the
-                                    reproductive system and the development of secondary sexual characteristics, such as
-                                    breast development
-                                    in females and testicular enlargement in males. It is typically initiated by the release
-                                    of hormones
-                                    from the hypothalamus and pituitary gland, which stimulate the production of sex
-                                    hormones, such as
-                                    estrogen and testosterone.</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Causes of Delayed puberty:
-                                </span><span>Delayed puberty can have various
-                                    underlying causes, which can be
-                                    categorized as follows:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Constitutional Delay:</span><span> This is the most
-                                        common cause of
-                                        delayed puberty, especially in males. It is often familial and occurs when the
-                                        child's development
-                                        follows a normal pattern but at a slower pace. Children with constitutional delay
-                                        tend to have a
-                                        delay in bone age, which means their bone development is younger than their
-                                        chronological
-                                        age.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Hypogonadism:</span><span> Hypogonadism refers to a
-                                        condition in which
-                                        the gonads (ovaries in females and testes in males) do not produce enough sex
-                                        hormones. It can be
-                                        due to a variety of factors, including genetic conditions (e.g., Turner syndrome in
-                                        females,
-                                        Klinefelter syndrome in males), certain medical conditions (e.g., autoimmune
-                                        disorders, chronic
-                                        illnesses, tumors), or damage to the gonads (e.g., radiation therapy,
-                                        surgery).</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Chronic Illness or Malnutrition:</span><span> Certain
-                                        chronic illnesses
-                                        or severe malnutrition can disrupt the hormonal balance and delay puberty. Examples
-                                        include cystic
-                                        fibrosis, kidney disease, and eating disorders.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Endocrine Disorders</span><span>: Disorders affecting
-                                        the endocrine
-                                        system, such as hypothyroidism or adrenal gland disorders, can interfere with
-                                        puberty and cause
-                                        delays.</span>
-                                </li>
-                            </ol>
-                            <p class="ListParagraph"><span
-                                    style=" font-weight:bold">Symptoms of Delayed puberty:
-                                </span><span>The primary symptom of delayed puberty
-                                    is the absence or lack of
-                                    development of secondary sexual characteristics by the expected age. These
-                                    characteristics can include
-                                    breast development, menstruation, testicular enlargement, voice changes, pubic and
-                                    axillary hair growth,
-                                    and growth spurts.</span></p>
-                            <p class="ListParagraph"><span>Delayed puberty may also
-                                    be associated with
-                                    other symptoms
-                                    depending on the underlying cause, such as short stature, delayed growth, fatigue,
-                                    weight loss, or
-                                    changes in vision.</span></p>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="36" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Amenorrhea:</span><span> </span><span
-                                        style="font-weight:normal">Amenorrhea is a medical term used to describe the
-                                        absence or cessation of
-                                        menstrual periods in females of reproductive age. It is not a disease itself but
-                                        rather a symptom or
-                                        a sign of an underlying condition. </span>
-                                </li>
-                            </ol>
-                            <p class="ListParagraph" ><span>There are two main
-                                    types of amenorrhea:</span>
-                            </p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Primary Amenorrhea</span><span>: This occurs when a
-                                        girl has not started
-                                        menstruating by the age of 16, despite the presence of other secondary sexual
-                                        characteristics, such
-                                        as breast development and pubic hair growth. It can be caused by factors such as
-                                        genetic disorders,
-                                        hormonal imbalances, structural abnormalities of the reproductive organs, or certain
-                                        chronic
-                                        illnesses.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Secondary Amenorrhea</span><span>: This refers to the
-                                        absence of
-                                        menstrual periods in a woman who previously had regular menstrual cycles. Secondary
-                                        amenorrhea is
-                                        diagnosed when a woman misses her periods for three or more consecutive cycles or
-                                        for a duration of
-                                        six months or longer. It can be caused by factors such as pregnancy, breastfeeding,
-                                        hormonal
-                                        imbalances (e.g., polycystic ovary syndrome, thyroid disorders), excessive exercise,
-                                        stress,
-                                        significant weight loss or gain, certain medications, or medical conditions
-                                        affecting the
-                                        reproductive system.</span>
-                                </li>
-                            </ol>
-                            <p class="ListParagraph" ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Causes of
-                                    Amenorrhea</span><span>: Amenorrhea, the absence
-                                    or cessation of menstrual periods in
-                                    females of reproductive age, can have various underlying causes. These causes can be
-                                    classified into
-                                    several categories:</span></p>
-                            <ol type="I" >
-                                <li class="ListParagraph"
-                                    style="font-weight:bold">
-                                    <span>Pregnancy:</span><span style="font-weight:normal"> The most common cause of
-                                        amenorrhea is
-                                        pregnancy. Once a woman becomes pregnant, her menstrual cycles cease until after
-                                        childbirth and the
-                                        postpartum period</span><span>.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    >
-                                    <span style="font-weight:bold">Hormonal Imbalances: </span><span>Hormonal imbalances
-                                        can disrupt the
-                                        normal menstrual cycle and lead to amenorrhea. Common hormonal causes
-                                        include:</span>
-                                </li>
-                            </ol>
-                            <ul>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
-                                    <span style=" font-weight:bold">Polycystic ovary
-                                        syndrome (PCOS):
-                                    </span><span>PCOS is a common condition
-                                        characterized by hormonal
-                                        imbalances, irregular or absent menstrual periods, and enlarged ovaries with small
-                                        cysts.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
-                                    <span style=" font-weight:bold">Hypothalamic
-                                        dysfunction</span><span>: Disruption of the
-                                        hypothalamus, which is responsible for
-                                        regulating hormone production, can result in amenorrhea. This can be caused by
-                                        factors such as
-                                        excessive exercise, significant weight loss or gain, stress, or eating
-                                        disorders.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
-                                    <span style=" font-weight:bold">Hypothyroidism</span><span>:
-                                        Insufficient production of thyroid
-                                        hormones can disrupt the
-                                        menstrual cycle and cause amenorrhea.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
-                                    <span style=" font-weight:bold">Hyperprolactinemia:</span><span>
-                                        Elevated levels of prolactin, a hormone
-                                        involved in milk
-                                        production, can interfere with normal ovulation and menstruation.</span>
-                                </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
-                                    <span style=" font-weight:bold">Premature ovarian
-                                        insufficiency
-                                        (POI):</span><span> Also known as premature
-                                        menopause, POI
-                                        occurs when the ovaries stop functioning normally before the age of 40. It can lead
-                                        to amenorrhea
-                                        and infertility.</span>
-                                </li>
-                            </ul>
-                            <p "><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="3" type="I" >
-                                <li class="ListParagraph"
-                                    >
+                                            style=" -aw-import:ignore">&#xa0;</span></p>
+                                    <p class="ListParagraph"><span
+                                            style=" font-weight:bold">Symptoms of Primary
+                                            Hyperparathyroidism:
+                                        </span><span>The symptoms of primary
+                                            hyperparathyroidism can vary and
+                                            may not be present in all cases. Some individuals may not experience any symptoms and
+                                            the condition is
+                                            incidentally discovered during routine blood tests. However, when symptoms do occur,
+                                            they can
+                                            include</span><span style=" font-weight:bold">:</span>
+                                    </p>
+                                    <ol type="I" >
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Hypercalcemia-</span><span>related symptoms: Elevated
+                                                levels of calcium
+                                                in the blood can lead to symptoms such as excessive thirst, frequent urination,
+                                                abdominal pain,
+                                                constipation, and nausea.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Kidney stones:</span><span> Increased calcium levels in
+                                                the urine can
+                                                contribute to the formation of kidney stones, leading to symptoms like flank pain,
+                                                blood in the
+                                                urine, or recurrent urinary tract infections.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Bone and joint pain:</span><span> High levels of PTH
+                                                can cause the
+                                                release of calcium from bones, resulting in bone thinning (osteoporosis) and bone
+                                                pain. Individuals
+                                                may experience generalized bone pain, particularly in the back, hips, and
+                                                wrists.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Fatigue and weakness:</span><span> Some people with
+                                                primary
+                                                hyperparathyroidism may feel tired and weak due to various factors, including
+                                                calcium imbalance and
+                                                potential effects on muscle function.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Cognitive and mood changes:</span><span> Hypercalcemia
+                                                can affect
+                                                cognitive function and mood, leading to memory problems, difficulty concentrating,
+                                                irritability,
+                                                depression, or anxiety.</span>
+                                        </li>
+                                    </ol>
+                                    <p ><span
+                                            style=" -aw-import:ignore">&#xa0;</span></p>
+                                    <ol start="33" >
+                                        <span class="ListParagraph_heading">Familial hypocalciuric hypercalcaemi</span>
+                                        <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                            <span style="font-weight:normal">: Familial hypocalciuric
+                                                hypercalcemia (FHH), also known as familial
+                                                benign hypercalcemia, is a rare genetic disorder that affects the regulation of
+                                                calcium levels in
+                                                the body. It is typically inherited in an autosomal dominant pattern, meaning an
+                                                affected individual
+                                                has a 50% chance of passing the condition on to each of their children.</span>
+                                        </li>
+                                    </ol>
+                                    <p class="ListParagraph" ><span>In
+                                            FHH, the kidneys are less responsive to the hormone calcitonin and have a reduced
+                                            ability to excrete
+                                            calcium into the urine. As a result, individuals with FHH have consistently elevated
+                                            levels of calcium
+                                            in their blood, but they do not typically experience the symptoms associated with
+                                            hypercalcemia.</span>
+                                    </p>
+                                    <p class="ListParagraph" ><span
+                                            style=" font-weight:bold; -aw-import:ignore">&#xa0;</span>
+                                    </p>
+                                    <p class="ListParagraph" ><span
+                                            style=" font-weight:bold">Causes of Familial
+                                            hypocalciuric
+                                            hypercalcaemia:</span><span> Familial
+                                            hypocalciuric hypercalcemia
+                                            (FHH) is primarily caused by mutations in the calcium-sensing receptor (CASR) gene. The
+                                            CASR gene
+                                            provides instructions for producing the calcium-sensing receptor protein, which plays a
+                                            crucial role in
+                                            regulating calcium levels in the body. Mutations in this gene lead to a malfunctioning
+                                            or altered
+                                            calcium-sensing receptor, resulting in the characteristic features of FHH.</span></p>
+                                    <p class="ListParagraph" ><span>The CASR gene
+                                            mutations inherited in an
+                                            autosomal dominant pattern
+                                            are responsible for the majority of cases of FHH. This means that a person who carries a
+                                            mutation in one
+                                            copy of the CASR gene will have a 50% chance of passing on the mutation to each of their
+                                            children.</span></p>
+                                    <p class="ListParagraph" ><span>The specific CASR
+                                            gene mutations associated with
+                                            FHH can vary
+                                            among affected individuals and families. Different mutations can result in varying
+                                            degrees of impairment
+                                            in the calcium-sensing receptor function, leading to different levels of calcium
+                                            dysregulation.</span>
+                                    </p>
+                                    <p class="ListParagraph" ><span
+                                            style=" font-weight:bold">Symptoms of Familial
+                                            hypocalciuric
+                                            hypercalcaemia: </span><span>Familial
+                                            hypocalciuric hypercalcemia
+                                            (FHH) is typically asymptomatic or associated with mild symptoms. Many individuals with
+                                            FHH may have no
+                                            symptoms at all and the condition is often detected incidentally during routine blood
+                                            tests. However,
+                                            some individuals with FHH may experience the following symptoms, although they are
+                                            generally milder
+                                            compared to other causes of hypercalcemia:</span></p>
+                                    <ol type="I" >
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Fatigue</span><span>: Some individuals with FHH may
+                                                experience mild
+                                                fatigue or a general feeling of tiredness.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Muscle weakness: </span><span>Weakness or decreased
+                                                muscle strength may
+                                                occur, although it is typically not severe</span><span
+                                                style="font-weight:bold">.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Bone pain</span><span>: Some individuals may experience
+                                                mild bone pain or
+                                                discomfort, but it is not as common or severe as in other conditions associated with
+                                                hypercalcemia.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Digestive symptoms</span><span>: Occasionally, mild
+                                                gastrointestinal
+                                                symptoms such as abdominal discomfort, constipation, or nausea may be
+                                                present.</span>
+                                        </li>
+                                    </ol>
+                                    <p class="ListParagraph" style="margin-left:72pt; line-height:115%; font-size:14pt"><span
+                                            style=" -aw-import:ignore">&#xa0;</span></p>
+                                    <p class="ListParagraph" ><span>It's
+                                            important to note
+                                            that the symptoms of FHH are usually mild and non-specific, and they can vary from
+                                            person to person.
+                                            Furthermore, many individuals with FHH may not experience any symptoms at all and live
+                                            their lives
+                                            without significant health issues related to the condition.</span></p>
+                                    <p ><span
+                                            style=" -aw-import:ignore">&#xa0;</span></p>
+                                    <ol start="34" >
+                                        <span class="ListParagraph_heading">Hypoparathyroidism</span>
+                                        <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                            <span style="font-weight:normal">Hypoparathyroidism is a condition
+                                                characterized by
+                                                insufficient
+                                                production or inadequate function of parathyroid hormone (PTH). PTH is a hormone
+                                                produced by the
+                                                parathyroid glands, which are small glands located in the neck behind the thyroid
+                                                gland. PTH plays a
+                                                crucial role in maintaining appropriate levels of calcium and phosphorus in the
+                                                body.</span>
+                                        </li>
+                                    </ol>
+                                    <p class="ListParagraph" ><span
+                                            style=" font-weight:bold">Causes of Hypoparathyroidism:
+                                        </span><span>Hypoparathyroidism can be classified
+                                            into two main types based on
+                                            the underlying cause:</span></p>
+                                    <ol type="I" >
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Primary Hypoparathyroidism:</span><span> This type of
+                                                hypoparathyroidism
+                                                occurs due to dysfunction or damage to the parathyroid glands themselves. The most
+                                                common cause of
+                                                primary hypoparathyroidism is accidental surgical removal or damage to the
+                                                parathyroid glands during
+                                                neck surgery. Other causes may include autoimmune disorders, genetic conditions
+                                                (such as DiGeorge
+                                                syndrome), radiation therapy to the neck, or rare congenital disorders affecting the
+                                                development of
+                                                the parathyroid glands.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Secondary Hypoparathyroidism</span><span>: In this
+                                                type, the parathyroid
+                                                glands are structurally intact but do not produce enough PTH due to an underlying
+                                                condition. It can
+                                                be caused by conditions that lead to decreased PTH production or secretion, such as
+                                                magnesium
+                                                deficiency, vitamin D deficiency, chronic kidney disease, or certain
+                                                medications.</span>
+                                        </li>
+                                    </ol>
+                                    <p class="ListParagraph" ><span
+                                            style=" font-weight:bold">Symptoms of
+                                            Hypoparathyroidism: </span><span>The symptoms of
+                                            hypoparathyroidism are primarily related to the
+                                            low levels of calcium in the blood (hypocalcemia) and the resulting disturbances in
+                                            calcium and
+                                            phosphorus balance. Common symptoms include</span><span
+                                            style=" font-weight:bold">:</span></p>
+                                    <ol type="I" >
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Tingling and numbness: </span><span>A characteristic
+                                                symptom of
+                                                hypoparathyroidism is a tingling or burning sensation in the fingertips, toes, lips,
+                                                or other
+                                                extremities. It can also involve muscle cramps or spasms.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Muscle problems:</span><span> Hypocalcemia can cause
+                                                muscle stiffness,
+                                                muscle cramps, twitching, or weakness. Severe muscle contractions (tetany) may
+                                                occur, leading to
+                                                muscle spasms or even seizures.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Fatigue and weakness:</span><span> People with
+                                                hypoparathyroidism may
+                                                experience generalized fatigue, weakness, and an overall lack of energy.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Mood and cognitive changes:</span><span> Hypocalcemia
+                                                can affect mood and
+                                                cognition, leading to symptoms such as irritability, anxiety, depression, memory
+                                                problems, or
+                                                difficulty concentrating.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Dry skin and hair:</span><span> Hypoparathyroidism can
+                                                cause dry skin,
+                                                brittle nails, and dry, coarse hair.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Dental problems: </span><span>Insufficient calcium
+                                                levels can affect
+                                                dental health, leading to tooth enamel defects, frequent cavities, or gum
+                                                problems.</span>
+                                        </li>
+                                    </ol>
+                                    <p class="ListParagraph" ><span>It's
+                                            important to
+                                            consult with a healthcare professional for an accurate diagnosis and appropriate
+                                            management of
+                                            hypoparathyroidism. Treatment should be individualized based on the underlying cause and
+                                            specific needs
+                                            of each person.</span></p>
+                                    <p ><span
+                                            style=" -aw-import:ignore">&#xa0;</span></p>
+                                    <ol start="35" >
+                                        <span class="ListParagraph_heading">Delayed puberty</span>
+                                        <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                            <span style="font-weight:normal">Delayed puberty, also known as delayed sexual
+                                                maturation, refers to a
+                                                condition in which the physical and sexual development of an individual is
+                                                significantly slower than
+                                                what is considered typical for their age and gender. It is generally diagnosed when
+                                                puberty does not
+                                                begin by the expected age.</span>
+                                        </li>
+                                    </ol>
+                                    <p class="ListParagraph" ><span
+                                            style=" -aw-import:ignore">&#xa0;</span></p>
+                                    <p class="ListParagraph" ><span>Puberty is a complex
+                                            process that involves the
+                                            maturation of the
+                                            reproductive system and the development of secondary sexual characteristics, such as
+                                            breast development
+                                            in females and testicular enlargement in males. It is typically initiated by the release
+                                            of hormones
+                                            from the hypothalamus and pituitary gland, which stimulate the production of sex
+                                            hormones, such as
+                                            estrogen and testosterone.</span></p>
+                                    <p class="ListParagraph" ><span
+                                            style=" -aw-import:ignore">&#xa0;</span></p>
+                                    <p class="ListParagraph" ><span
+                                            style=" font-weight:bold">Causes of Delayed puberty:
+                                        </span><span>Delayed puberty can have various
+                                            underlying causes, which can be
+                                            categorized as follows:</span></p>
+                                    <ol type="I" >
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Constitutional Delay:</span><span> This is the most
+                                                common cause of
+                                                delayed puberty, especially in males. It is often familial and occurs when the
+                                                child's development
+                                                follows a normal pattern but at a slower pace. Children with constitutional delay
+                                                tend to have a
+                                                delay in bone age, which means their bone development is younger than their
+                                                chronological
+                                                age.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Hypogonadism:</span><span> Hypogonadism refers to a
+                                                condition in which
+                                                the gonads (ovaries in females and testes in males) do not produce enough sex
+                                                hormones. It can be
+                                                due to a variety of factors, including genetic conditions (e.g., Turner syndrome in
+                                                females,
+                                                Klinefelter syndrome in males), certain medical conditions (e.g., autoimmune
+                                                disorders, chronic
+                                                illnesses, tumors), or damage to the gonads (e.g., radiation therapy,
+                                                surgery).</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Chronic Illness or Malnutrition:</span><span> Certain
+                                                chronic illnesses
+                                                or severe malnutrition can disrupt the hormonal balance and delay puberty. Examples
+                                                include cystic
+                                                fibrosis, kidney disease, and eating disorders.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Endocrine Disorders</span><span>: Disorders affecting
+                                                the endocrine
+                                                system, such as hypothyroidism or adrenal gland disorders, can interfere with
+                                                puberty and cause
+                                                delays.</span>
+                                        </li>
+                                    </ol>
+                                    <p class="ListParagraph"><span
+                                            style=" font-weight:bold">Symptoms of Delayed puberty:
+                                        </span><span>The primary symptom of delayed puberty
+                                            is the absence or lack of
+                                            development of secondary sexual characteristics by the expected age. These
+                                            characteristics can include
+                                            breast development, menstruation, testicular enlargement, voice changes, pubic and
+                                            axillary hair growth,
+                                            and growth spurts.</span></p>
+                                    <p class="ListParagraph"><span>Delayed puberty may also
+                                            be associated with
+                                            other symptoms
+                                            depending on the underlying cause, such as short stature, delayed growth, fatigue,
+                                            weight loss, or
+                                            changes in vision.</span></p>
+                                    <p ><span
+                                            style=" -aw-import:ignore">&#xa0;</span></p>
+                                    <ol start="36" >
+                                        <span class="ListParagraph_heading">Amenorrhea</span>
+                                        <li class="ListParagraph"
+                                            style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                            <span
+                                                style="font-weight:normal">Amenorrhea is a medical term used to describe the
+                                                absence or cessation of
+                                                menstrual periods in females of reproductive age. It is not a disease itself but
+                                                rather a symptom or
+                                                a sign of an underlying condition. </span>
+                                        </li>
+                                    </ol>
+                                    <p class="ListParagraph" ><span>There are two main
+                                            types of amenorrhea:</span>
+                                    </p>
+                                    <ol type="I" >
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Primary Amenorrhea</span><span>: This occurs when a
+                                                girl has not started
+                                                menstruating by the age of 16, despite the presence of other secondary sexual
+                                                characteristics, such
+                                                as breast development and pubic hair growth. It can be caused by factors such as
+                                                genetic disorders,
+                                                hormonal imbalances, structural abnormalities of the reproductive organs, or certain
+                                                chronic
+                                                illnesses.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Secondary Amenorrhea</span><span>: This refers to the
+                                                absence of
+                                                menstrual periods in a woman who previously had regular menstrual cycles. Secondary
+                                                amenorrhea is
+                                                diagnosed when a woman misses her periods for three or more consecutive cycles or
+                                                for a duration of
+                                                six months or longer. It can be caused by factors such as pregnancy, breastfeeding,
+                                                hormonal
+                                                imbalances (e.g., polycystic ovary syndrome, thyroid disorders), excessive exercise,
+                                                stress,
+                                                significant weight loss or gain, certain medications, or medical conditions
+                                                affecting the
+                                                reproductive system.</span>
+                                        </li>
+                                    </ol>
+                                    <p class="ListParagraph" ><span
+                                            style=" -aw-import:ignore">&#xa0;</span></p>
+                                    <p class="ListParagraph" ><span
+                                            style=" font-weight:bold">Causes of
+                                            Amenorrhea</span><span>: Amenorrhea, the absence
+                                            or cessation of menstrual periods in
+                                            females of reproductive age, can have various underlying causes. These causes can be
+                                            classified into
+                                            several categories:</span></p>
+                                    <ol type="I" >
+                                        <li class="ListParagraph"
+                                            style="font-weight:bold">
+                                            <span>Pregnancy:</span><span style="font-weight:normal"> The most common cause of
+                                                amenorrhea is
+                                                pregnancy. Once a woman becomes pregnant, her menstrual cycles cease until after
+                                                childbirth and the
+                                                postpartum period</span><span>.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            >
+                                            <span style="font-weight:bold">Hormonal Imbalances: </span><span>Hormonal imbalances
+                                                can disrupt the
+                                                normal menstrual cycle and lead to amenorrhea. Common hormonal causes
+                                                include:</span>
+                                        </li>
+                                    </ol>
+                                    <ul>
+                                        <li class="ListParagraph"
+                                            style="margin-left: 2rem;">
+                                            <span style=" font-weight:bold">Polycystic ovary
+                                                syndrome (PCOS):
+                                            </span><span>PCOS is a common condition
+                                                characterized by hormonal
+                                                imbalances, irregular or absent menstrual periods, and enlarged ovaries with small
+                                                cysts.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            style="margin-left: 2rem;">
+                                            <span style=" font-weight:bold">Hypothalamic
+                                                dysfunction</span><span>: Disruption of the
+                                                hypothalamus, which is responsible for
+                                                regulating hormone production, can result in amenorrhea. This can be caused by
+                                                factors such as
+                                                excessive exercise, significant weight loss or gain, stress, or eating
+                                                disorders.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            style="margin-left: 2rem;">
+                                            <span style=" font-weight:bold">Hypothyroidism</span><span>:
+                                                Insufficient production of thyroid
+                                                hormones can disrupt the
+                                                menstrual cycle and cause amenorrhea.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            style="margin-left: 2rem;">
+                                            <span style=" font-weight:bold">Hyperprolactinemia:</span><span>
+                                                Elevated levels of prolactin, a hormone
+                                                involved in milk
+                                                production, can interfere with normal ovulation and menstruation.</span>
+                                        </li>
+                                        <li class="ListParagraph"
+                                            style="margin-left: 2rem;">
+                                            <span style=" font-weight:bold">Premature ovarian
+                                                insufficiency
+                                                (POI):</span><span> Also known as premature
+                                                menopause, POI
+                                                occurs when the ovaries stop functioning normally before the age of 40. It can lead
+                                                to amenorrhea
+                                                and infertility.</span>
+                                        </li>
+                                    </ul>
+                                    <p "><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <ol start="3" type="I">
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Structural Abnormalities: </span><span>Certain
                                         structural abnormalities
                                         or conditions affecting the reproductive organs can cause amenorrhea. Examples
@@ -3621,91 +3449,79 @@
                                 </li>
                             </ol>
                             <ul>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style=" font-weight:bold">Congenital
                                         abnormalities</span><span>: Some women may
                                         be born with structural abnormalities of the
                                         reproductive system that can prevent menstruation.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style=" font-weight:bold">Asherman's
                                         syndrome</span><span>: This condition occurs
                                         when scar tissue forms in the uterus,
                                         often as a result of prior uterine surgery, leading to amenorrhea.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style=" font-weight:bold">Müllerian
                                         agenesis</span><span>: This rare condition
                                         is characterized by the absence or
                                         underdevelopment of the uterus and/or vagina, resulting in amenorrhea.</span>
                                 </li>
                             </ul>
-                            <ol start="4" type="I" >
-                                <li class="ListParagraph"
-                                    >
+                            <ol start="4" type="I">
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Medications and Medical Treatments</span><span>:
                                         Certain medications or
                                         medical treatments can cause amenorrhea as a side effect. Examples include:</span>
                                 </li>
                             </ol>
                             <ul>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span> 1. Some types of hormonal contraceptives
                                         (such as certain birth
                                         control pills or long-acting reversible contraceptives).</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span>2. Chemotherapy or radiation therapy for
                                         cancer, which can
                                         damage or disrupt the ovaries.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span>3. Certain medications used to treat mental
                                         health conditions,
                                         such as antipsychotics.</span>
                                 </li>
                             </ul>
-                            <ol start="5" type="I" >
-                                <li class="ListParagraph"
-                                    >
+                            <ol start="5" type="I">
+                                <li class="ListParagraph">
                                     <span style="font-weight:bold">Other Factors</span><span>: Other factors that can
                                         contribute to
                                         amenorrhea include:</span>
                                 </li>
                             </ol>
                             <ul>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span>1. Chronic illnesses or medical conditions,
                                         such as certain
                                         autoimmune disorders, kidney disease, or liver disease.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span>2. Sudden or extreme weight loss, as seen in
                                         eating disorders
                                         like anorexia nervosa.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span>3. Certain genetic or chromosomal
                                         abnormalities, such as Turner
                                         syndrome.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span>4. Pituitary gland disorders or tumors that
                                         can affect hormone
                                         production.</span>
                                 </li>
                             </ul>
-                            <p class="ListParagraph" ><span>It's
+                            <p class="ListParagraph"><span>It's
                                     important to note
                                     that the causes of amenorrhea can be multifactorial, and sometimes the exact cause may
                                     not be
@@ -3716,10 +3532,8 @@
                                     gynecologist or endocrinologist. They can perform a thorough evaluation, order necessary
                                     tests, and
                                     provide appropriate treatment or management based on the underlying cause.</span></p>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Symptoms of Amenorrhea:
+                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <p class="ListParagraph"><span style=" font-weight:bold">Symptoms of Amenorrhea:
                                 </span><span>The primary symptom of amenorrhea is
                                     the absence of menstrual
                                     periods in females of reproductive age. However, depending on the underlying cause,
@@ -3728,8 +3542,7 @@
                                     include:</span>
                             </p>
                             <ul>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style=" font-weight:bold">Changes in breast size
                                         or
                                         consistency:</span><span> Some women with
@@ -3738,15 +3551,13 @@
                                         or fullness, or a
                                         decrease in breast size.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style=" font-weight:bold">Vaginal
                                         dryness:</span><span> Decreased estrogen
                                         levels can lead to vaginal dryness and
                                         discomfort during sexual intercourse.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style=" font-weight:bold">Hair changes</span><span>:
                                         Hormonal imbalances can affect hair growth
                                         and lead to
@@ -3754,38 +3565,33 @@
                                         excessive hair growth
                                         (hirsutism) or hair loss (alopecia).</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style=" font-weight:bold">Headaches:</span><span> Some
                                         women with amenorrhea may experience
                                         headaches or
                                         migraines, which can be associated with hormonal imbalances.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style=" font-weight:bold">Vision
                                         changes</span><span>: In rare cases,
                                         hormonal imbalances associated with
                                         amenorrhea can cause changes in vision, such as blurred vision or difficulty
                                         focusing.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style=" font-weight:bold">Changes in
                                         mood:</span><span> Hormonal fluctuations can
                                         impact mood and emotions. Some
                                         women may experience mood swings, irritability, or changes in their emotional
                                         well-being.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style=" font-weight:bold">Reduced
                                         libido:</span><span> Hormonal imbalances can
                                         affect sexual desire or interest
                                         (libido) in some women with amenorrhea.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style=" font-weight:bold">Symptoms related to
                                         underlying causes:
                                     </span><span>Amenorrhea can be caused by various
@@ -3797,7 +3603,7 @@
                                         resistance.</span>
                                 </li>
                             </ul>
-                            <p class="ListParagraph" ><span>It's
+                            <p class="ListParagraph"><span>It's
                                     important to note
                                     that the presence or absence of these symptoms can vary depending on the individual and
                                     the underlying
@@ -3806,13 +3612,11 @@
                                     it's advisable to consult with a healthcare professional, such as a gynecologist or
                                     endocrinologist, for
                                     a thorough evaluation and appropriate management.</span></p>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="37" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Male Hypogonadism:</span><span>
-                                    </span><span style="font-weight:normal">Male hypogonadism refers to a condition in
+                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <ol start="37">
+                                <span class="ListParagraph_heading">Male Hypogonadism</span>
+                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                    <span style="font-weight:normal">Male hypogonadism refers to a condition in
                                         which the
                                         male testes do not
                                         produce sufficient amounts of testosterone, the primary male sex hormone. It can
@@ -3823,12 +3627,10 @@
                                         adulthood.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">There are two main types of
+                            <p class="ListParagraph"><span style=" font-weight:bold">There are two main types of
                                     male
                                     hypogonadism:</span></p>
-                            <p class="ListParagraph"
-                                style="margin-left: 2rem;">
+                            <p class="ListParagraph" style="margin-left: 2rem;">
                                 <span style=" font-weight:bold">1. Primary
                                     Hypogonadism
                                     (Testicular Hypogonadism): </span><span>This
@@ -3836,12 +3638,11 @@
                                     occurs when there is a problem with the testes, leading to insufficient testosterone
                                     production.</span>
                             </p>
-                            <p class="ListParagraph" style="margin-left: 3rem;"><span
-                                    style=" font-weight:bold">Causes of Primary
+                            <p class="ListParagraph" style="margin-left: 3rem;"><span style=" font-weight:bold">Causes
+                                    of Primary
                                     Hypogonadism: </span></p>
                             <ul>
-                                <li class="ListParagraph"
-                                    style="margin-left: 4rem;">
+                                <li class="ListParagraph" style="margin-left: 4rem;">
                                     <span style=" font-weight:bold">Pituitary or
                                         hypothalamic tumors:
                                     </span><span>Tumors in the pituitary gland or
@@ -3849,23 +3650,20 @@
                                         disrupt the production and release of hormones that stimulate testosterone
                                         production.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 4rem;">
+                                <li class="ListParagraph" style="margin-left: 4rem;">
                                     <span style=" font-weight:bold">Radiation or surgery in
                                         the brain region:
                                     </span><span>Treatments involving the brain,
                                         such as radiation
                                         therapy or surgical interventions, can affect hormone production.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 4rem;">
+                                <li class="ListParagraph" style="margin-left: 4rem;">
                                     <span style=" font-weight:bold">Certain
                                         medications</span><span>: Some medications,
                                         such as opioids, corticosteroids, or
                                         certain hormone therapies, can suppress testosterone production.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 4rem;">
+                                <li class="ListParagraph" style="margin-left: 4rem;">
                                     <span style=" font-weight:bold">Inflammatory or
                                         autoimmune
                                         diseases</span><span>: Conditions that
@@ -3876,8 +3674,7 @@
                             </ul>
                             <p style="margin-left:54pt; line-height:115%; font-size:14pt"><span
                                     style=" -aw-import:ignore">&#xa0;</span></p>
-                            <p class="ListParagraph"
-                                style="margin-left: 2rem;">
+                            <p class="ListParagraph" style="margin-left: 2rem;">
                                 <span style="-aw-import:ignore">
                                     <span
                                         style="width:8.25pt; font:7pt 'DM Sans'; display:inline-block; -aw-import:spaces">
@@ -3888,11 +3685,10 @@
                                     which are
                                     responsible for signaling the testes to produce testosterone.</span>
                             </p>
-                            <p class="ListParagraph" style="margin-left: 3rem;"><span
-                                    style=" font-weight:bold">Causes include:</span></p>
+                            <p class="ListParagraph" style="margin-left: 3rem;"><span style=" font-weight:bold">Causes
+                                    include:</span></p>
                             <ul>
-                                <li class="ListParagraph"
-                                    style="margin-left: 4rem;">
+                                <li class="ListParagraph" style="margin-left: 4rem;">
                                     <span style=" font-weight:bold">Pituitary or
                                         hypothalamic
                                         tumors</span><span>: Tumors in the pituitary
@@ -3901,23 +3697,20 @@
                                         testosterone
                                         production.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 4rem;">
+                                <li class="ListParagraph" style="margin-left: 4rem;">
                                     <span style=" font-weight:bold">Radiation or surgery in
                                         the brain
                                         region</span><span>: Treatments involving
                                         the brain, such as
                                         radiation therapy or surgical interventions, can affect hormone production.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 4rem;">
+                                <li class="ListParagraph" style="margin-left: 4rem;">
                                     <span style=" font-weight:bold">Certain
                                         medications:</span><span> Some medications,
                                         such as opioids, corticosteroids, or
                                         certain hormone therapies, can suppress testosterone production.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 4rem;">
+                                <li class="ListParagraph" style="margin-left: 4rem;">
                                     <span style=" font-weight:bold">Inflammatory or
                                         autoimmune
                                         diseases:</span><span> Conditions that
@@ -3926,8 +3719,7 @@
                                         hypogonadism.</span>
                                 </li>
                             </ul>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Symptoms of male hypogonadism
+                            <p class="ListParagraph"><span style=" font-weight:bold">Symptoms of male hypogonadism
                                     can include:</span></p>
                             <ul>
                                 <li class="ListParagraph"
@@ -3973,9 +3765,8 @@
                                     <span>8. Infertility or reduced fertility.</span>
                                 </li>
                             </ul>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <p class="ListParagraph" ><span>Diagnosis of male
+                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <p class="ListParagraph"><span>Diagnosis of male
                                     hypogonadism involves a combination of medical history evaluation, physical examination,
                                     and blood tests
                                     to measure testosterone levels. Treatment options may include testosterone replacement
@@ -3983,12 +3774,11 @@
                                     through various forms like gels, patches, injections, or pellets. The appropriate
                                     treatment approach
                                     depends on the underlying cause, age, overall health, and desired fertility.</span></p>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="38" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Infertility:</span><span> </span><span
+                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <ol start="38">
+                                <span class="ListParagraph_heading">Infertility</span>
+                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                    <span
                                         style="font-weight:normal">Infertility refers to the inability of a couple to
                                         conceive a pregnancy
                                         after one year of regular unprotected intercourse (or six months if the woman is
@@ -4000,96 +3790,84 @@
                                         has previously conceived but is having difficulty conceiving again.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Causes</span><span> of infertility can
+                            <p class="ListParagraph"><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <p class="ListParagraph"><span style=" font-weight:bold">Causes</span><span> of infertility
+                                    can
                                     vary and may involve one or
                                     both partners.
                                     Some common causes include:</span></p>
-                            <ol >
-                                <p ><span style=" -aw-import:ignore">&#xa0;</span></p>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                            <ol>
+                                <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style="font-weight:bold">Male Factors: </span><span>issues related to male
                                         fertility can
                                         include:</span>
                                 </li>
                             </ol>
                             <ul>
-                                <li class="ListParagraph"
-                                    style="margin-left: 4rem;">
+                                <li class="ListParagraph" style="margin-left: 4rem;">
                                     <span style=" font-weight:bold">1. Low sperm count or poor
                                         sperm
                                         quality:</span><span> Reduced sperm count or
                                         abnormal sperm
                                         morphology can affect the chances of successful fertilization.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 4rem;">
+                                <li class="ListParagraph" style="margin-left: 4rem;">
                                     <span style=" font-weight:bold">2. Varicocele:</span><span> A
                                         varicocele is a swelling of the veins
                                         that drain the
                                         testicle, which can lead to reduced sperm production or quality.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 4rem;">
+                                <li class="ListParagraph" style="margin-left: 4rem;">
                                     <span style=" font-weight:bold">3. Obstruction:
                                     </span><span>Blockages or structural
                                         abnormalities in the reproductive
                                         tract can impede the movement of sperm.</span>
                                 </li>
                             </ul>
-                            <ol  >
-                                <p ><span style=" -aw-import:ignore">&#xa0;</span></p>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                            <ol>
+                                <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style="font-weight:bold">Female factors:</span><span> Factors related to female
                                         fertility can
                                         include:</span>
                                 </li>
                             </ol>
                             <ul>
-                                <li class="ListParagraph"
-                                    style="margin-left: 4rem;">
+                                <li class="ListParagraph" style="margin-left: 4rem;">
                                     <span style=" font-weight:bold">1. Ovulation
                                         disorders:</span><span> Conditions such as
                                         polycystic ovary syndrome (PCOS) or
                                         hormonal imbalances can disrupt regular ovulation.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 4rem;">
+                                <li class="ListParagraph" style="margin-left: 4rem;">
                                     <span style=" font-weight:bold">2. Fallopian tube
                                         abnormalitie</span><span>s: Blockages or
                                         damage to the fallopian tubes can prevent the
                                         egg from meeting the sperm for fertilization.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 4rem;">
+                                <li class="ListParagraph" style="margin-left: 4rem;">
                                     <span style=" font-weight:bold">3. Uterine
                                         abnormalities:</span><span> Structural
                                         abnormalities in the uterus can affect
                                         implantation or the ability to carry a pregnancy to term.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 4rem;">
+                                <li class="ListParagraph" style="margin-left: 4rem;">
                                     <span style=" font-weight:bold">4. Endometriosis</span><span>: This
                                         condition occurs when tissue similar
                                         to the uterine
                                         lining grows outside the uterus, leading to inflammation, scarring, and fertility
                                         problems.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 4rem;">
+                                <li class="ListParagraph" style="margin-left: 4rem;">
                                     <span style=" font-weight:bold">5. Age-related
                                         factors</span><span>: As women age, their
                                         fertility naturally declines, primarily
                                         due to a decrease in the number and quality of eggs.</span>
                                 </li>
                             </ul>
-                            <ol start="3" >
-                                <li class="ListParagraph"
-                                    style="margin-left: 4rem;">
+                            <ol start="3">
+                                <li class="ListParagraph" style="margin-left: 4rem;">
                                     <span style="font-weight:bold">6. Combined factors:</span><span> In some cases,
                                         infertility may be due to a
                                         combination of male and female factors, or the cause may be unexplained, where no
@@ -4097,7 +3875,7 @@
                                         identified despite thorough evaluation.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span>It's
+                            <p class="ListParagraph"><span>It's
                                     important to note
                                     that infertility can be emotionally challenging for individuals and couples. Seeking
                                     medical evaluation
@@ -4108,9 +3886,8 @@
                                     modifications, fertility medications, surgical interventions, assisted reproductive
                                     technologies (e.g.,
                                     in vitro fertilization), or donor gametes (sperm or eggs) if necessary.</span></p>
-                            <p ><span style=" -aw-import:ignore">&#xa0;</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Symptoms of Infertility:
+                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <p class="ListParagraph"><span style=" font-weight:bold">Symptoms of Infertility:
                                 </span><span>The symptoms of infertility can vary
                                     depending on the underlying
                                     cause and whether it affects the male or female partner. In many cases, infertility does
@@ -4118,7 +3895,7 @@
                                     with obvious symptoms, and couples may not be aware of the issue until they try to
                                     conceive. However,
                                     some common signs and symptoms associated with infertility include:</span></p>
-                            <ol >
+                            <ol>
                                 <li class="ListParagraph"
                                     style="margin-left:50.75pt; line-height:115%; padding-left:3.25pt;  font-size:14pt">
                                     <span style="font-weight:bold">1. Irregular menstrual cycles</span><span>: Women may
@@ -4127,7 +3904,8 @@
                                 </li>
                                 <li class="ListParagraph"
                                     style="margin-left:50.75pt; line-height:115%; padding-left:3.25pt;  font-size:14pt">
-                                    <span style="font-weight:bold">2. Painful periods:</span><span> Severe menstrual cramps
+                                    <span style="font-weight:bold">2. Painful periods:</span><span> Severe menstrual
+                                        cramps
                                         or pelvic pain
                                         during menstruation can be a symptom of conditions such as endometriosis, which can
                                         contribute to
@@ -4152,7 +3930,8 @@
                                 </li>
                                 <li class="ListParagraph"
                                     style="margin-left:50.75pt; line-height:115%; padding-left:3.25pt;  font-size:14pt">
-                                    <span style="font-weight:bold">5. Changes in male sexual function:</span><span> Men may
+                                    <span style="font-weight:bold">5. Changes in male sexual function:</span><span> Men
+                                        may
                                         experience erectile
                                         dysfunction, difficulty ejaculating, or reduced libido, which can indicate
                                         underlying issues
@@ -4160,7 +3939,8 @@
                                 </li>
                                 <li class="ListParagraph"
                                     style="margin-left:50.75pt; line-height:115%; padding-left:3.25pt;  font-size:14pt">
-                                    <span style="font-weight:bold">6. Changes in sexual desire or arousal:</span><span> Both
+                                    <span style="font-weight:bold">6. Changes in sexual desire or arousal:</span><span>
+                                        Both
                                         men and women may
                                         experience changes in sexual desire or arousal, which could be associated with
                                         hormonal imbalances
@@ -4168,7 +3948,8 @@
                                 </li>
                                 <li class="ListParagraph"
                                     style="margin-left:50.75pt; line-height:115%; padding-left:3.25pt;  font-size:14pt">
-                                    <span style="font-weight:bold">7. Testicular abnormalities: </span><span>Men may notice
+                                    <span style="font-weight:bold">7. Testicular abnormalities: </span><span>Men may
+                                        notice
                                         swelling, lumps, or
                                         pain in the testicles, which may indicate conditions such as varicocele or
                                         infections that can
@@ -4184,7 +3965,7 @@
                                         imbalances.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span>It's
+                            <p class="ListParagraph"><span>It's
                                     important to note
                                     that the absence of these symptoms does not necessarily mean there are no fertility
                                     issues. Many causes
@@ -4197,13 +3978,11 @@
                                     examination, and appropriate tests to identify the underlying causes and guide
                                     appropriate treatment
                                     options.</span></p>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="39" >
-                                <li class="ListParagraph"
-                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="color:#2A82F8; font-size:17pt;">Gynaecomastia</span><span
-                                        style="font-weight:normal; color:#2A82F8; font-size:17pt;">:</span><span
+                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <ol start="39">
+                                <span class="ListParagraph_heading">Gynaecomastia</span>
+                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                    <span
                                         style="font-weight:normal">
                                         Gynaecomastia refers to the enlargement of breast tissue in males. It is a common
                                         condition that can
@@ -4214,15 +3993,15 @@
                                         hormone) relative to testosterone (male hormone).</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">Cause of Gynaecomastia:
+                            <p class="ListParagraph"><span style=" font-weight:bold">Cause of Gynaecomastia:
                                 </span><span>The exact cause of gynaecomastia may
                                     vary and can include:</span>
                             </p>
-                            <ol >
+                            <ol>
                                 <li class="ListParagraph"
                                     style="margin-left:50.75pt; line-height:115%; padding-left:3.25pt;  font-size:14pt; font-weight:bold">
-                                    <span>1. Hormonal imbalances</span><span style="font-weight:normal">: Gynaecomastia often
+                                    <span>1. Hormonal imbalances</span><span style="font-weight:normal">: Gynaecomastia
+                                        often
                                         occurs during
                                         certain periods of hormonal changes, such as during infancy, puberty, and aging.
                                         Hormonal
@@ -4232,7 +4011,8 @@
                                 </li>
                                 <li class="ListParagraph"
                                     style="margin-left:50.75pt; line-height:115%; padding-left:3.25pt;  font-size:14pt; font-weight:bold">
-                                    <span>2. Pubertal gynaecomastia:</span><span style="font-weight:normal"> It is relatively
+                                    <span>2. Pubertal gynaecomastia:</span><span style="font-weight:normal"> It is
+                                        relatively
                                         common for boys
                                         to develop temporary gynaecomastia during puberty. Hormonal changes during this time
                                         can cause
@@ -4248,8 +4028,7 @@
                                 </li>
                             </ol>
                             <ul>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style=" font-weight:bold">Hormonal
                                         disorders</span><span>: Conditions such as
                                         hypogonadism, hyperthyroidism, or certain
@@ -4257,32 +4036,28 @@
                                         contribute to
                                         gynaecomastia.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style=" font-weight:bold">Liver or kidney
                                         disease</span><span>: Dysfunction of the
                                         liver or kidneys can impair hormone
                                         metabolism and lead to hormonal imbalances associated with gynaecomastia.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left: 2rem;">
+                                <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style=" font-weight:bold">Obesity</span><span>: Excess
                                         body weight and obesity can result
                                         in increased
                                         conversion of testosterone to estrogen, contributing to gynaecomastia.</span>
                                 </li>
                             </ul>
-                            <p class="ListParagraph" ><span>In
+                            <p class="ListParagraph"><span>In
                                     most cases,
                                     gynaecomastia does not cause significant physical health problems and may resolve on its
                                     own without
                                     treatment. However, if gynaecomastia persists, causes pain or discomfort, or is
                                     associated with
                                     underlying health conditions, medical evaluation may be necessary.</span></p>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <p class="ListParagraph" ><span
-                                    style=" font-weight:bold">symptoms of Gynaecomastia:
+                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <p class="ListParagraph"><span style=" font-weight:bold">symptoms of Gynaecomastia:
                                 </span><span>Gynaecomastia itself is characterized
                                     by the enlargement of breast
                                     tissue in males. However, it is important to note that gynaecomastia is generally a
@@ -4290,24 +4065,22 @@
                                     often does not cause any additional symptoms. The primary symptom is the presence of
                                     breast tissue that
                                     feels rubbery or firm to the touch and is located behind the nipple area.</span></p>
-                            <p class="ListParagraph" ><span>In
+                            <p class="ListParagraph"><span>In
                                     some cases,
                                     gynaecomastia may be associated with tenderness or sensitivity in the breast tissue.
                                     However, this is
                                     not always present and varies from person to person. Other symptoms are typically
                                     related to the
                                     underlying cause of gynaecomastia, rather than the condition itself.</span></p>
-                            <p class="ListParagraph" ><span>For
+                            <p class="ListParagraph"><span>For
                                     example, if
                                     gynaecomastia is caused by hormonal imbalances during puberty, other symptoms of puberty
                                     may be present,
                                     such as growth spurts, changes in body shape, voice changes, or the development of pubic
                                     hair.</span>
                             </p>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <p ><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
+                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                         </div>
 
 

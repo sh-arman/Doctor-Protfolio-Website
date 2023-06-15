@@ -2,7 +2,7 @@
 
 @section('title','Home | Dr. M A Halim Khan')
 <style>
-    .collapsible {
+    .collapsiblebox {
         background-color: #0463FA;
       color: white;
       cursor: pointer;
@@ -15,18 +15,17 @@
       border: 1px solid white;
     }
 
-    .active, .collapsible:hover {
+    /* .active, .collapsible:hover {
         background-color: #0463FA;
         color: white;
-    }
+    } */
 
-    .content {
-      padding: 0 18px;
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.2s ease-out;
-      /* background-color: #f1f1f1; */
-      width: 100%;
+    .conbox {
+    padding: 0 18px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-out;
+    width: 100%;
     background-image: url(../img/home3/service-bg.png);
     background-repeat: no-repeat;
     background-size: cover;
@@ -34,7 +33,7 @@
     background-color: #0463FA;
     background-attachment: fixed;
     }
-    </style>
+</style>
 
 @section('content')
 
@@ -87,7 +86,7 @@
 
 </section>
 
-<section class="our-service-v3-sec px-120">
+{{-- <section class="our-service-v3-sec px-120">
         <div class="container">
             <div class="row">
                 <div class="col-12">
@@ -96,9 +95,9 @@
                         <h2 class="text-white">Special Treatments</h2>
                     </div>
                 </div>
-
                 <div class="col-12">
                     <ul class="nav custom-tabs" role="tablist">
+
                         <li class="nav-item" role="presentation">
                             <a class="nav-link active" href="{{ route('diabetes') }}" >
                                 <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Diabetes
@@ -220,11 +219,298 @@
                             </li>
 
                         </ul>
-                        {{-- <button class="btn collapsible">See More</button> --}}
                     </ul>
                 </div>
             </div>
         </div>
+</section> --}}
+
+<section class="our-service-v3-sec px-120">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <div class="sec-title text-center mb-50">
+                    <h3 class="d-flex align-items-center justify-content-center text-white"><span class="tb clr3 d-flex"><span data-aos="fade-left" ></span><span data-aos="fade-right" ></span></span> Dr M A Halim Khan</h3>
+                    <h2 class="text-white">Special Treatments</h2>
+                </div>
+            </div>
+            <div class="col-12">
+                <div class="row g-4">
+
+                    <div class="col-md-3">
+                        <a href=" {{ route('diabetes') }}" >
+                        <div class="service-inner-v2" data-aos="zoom-in">
+                            <div class="imgs">
+                                <img src="{{ asset('img/ser/diabetics.jpeg') }}" alt="">
+                            </div>
+                            <h3>Diabetes</h3>
+                        </div>
+                        </a>
+                    </div>
+
+                    <div class="col-md-3">
+                        <a href=" {{ route('thyroidHormoneProblems') }} " >
+                        <div class="service-inner-v2" data-aos="zoom-in">
+                            <div class="imgs">
+                                <img src="{{ asset('img/ser/Thyroid-Problems.jpeg') }}" alt="">
+                            </div>
+                            <h3>Thyroid hormone problems</h3>
+                        </div>
+                        </a>
+                    </div>
+
+                    <div class="col-md-3">
+                        <a href=" {{ route('hormonalProblems') }} " >
+                        <div class="service-inner-v2" data-aos="zoom-in">
+                            <div class="imgs">
+                                <img src="{{ asset('img/ser/hormon imbalance.jpeg') }}" alt="">
+                            </div>
+                            <h3>Hormonal problems</h3>
+                        </div>
+                        </a>
+                    </div>
+
+                    <div class="col-md-3">
+                        <a href=" {{ route('menstrualAndBreastProblems') }} " >
+                        <div class="service-inner-v2" data-aos="zoom-in">
+                            <div class="imgs">
+                                <img src="{{ asset('img/ser/menstrual and breast problem.png') }}" alt="">
+                            </div>
+                            <h3> Menstrual and breast problems </h3>
+                        </div>
+                        </a>
+                    </div>
+
+                    <div class="col-md-3">
+                        <a href=" {{ route('infertilityDueToHormonalProblems') }} " >
+                        <div class="service-inner-v2" data-aos="zoom-in">
+                            <div class="imgs">
+                                <img src="{{ asset('img/ser/infertility problem.jpeg') }}" alt="">
+                            </div>
+                            <h3> Infertility due to hormonal problems </h3>
+                        </div>
+                        </a>
+                    </div>
+
+                    <div class="col-md-3">
+                        <a href=" {{ route('overweightAndObese') }} " >
+                        <div class="service-inner-v2" data-aos="zoom-in">
+                            <div class="imgs">
+                                <img src="{{ asset('img/ser/obesity.jpeg') }}" alt="">
+                            </div>
+                            <h3>Overweight and obese</h3>
+                        </div>
+                        </a>
+                    </div>
+
+                    <div class="col-md-3">
+                        <a href=" {{ route('cholesterolAndFatProblems') }} " >
+                        <div class="service-inner-v2" data-aos="zoom-in">
+                            <div class="imgs">
+                                <img src="{{ asset('img/ser/Cholesterol and fat problems-pic.jpg') }}" alt="">
+                            </div>
+                            <h3>Cholesterol and fat problems</h3>
+                        </div>
+                        </a>
+                    </div>
+
+                    <div class="col-md-3">
+                        <a href=" {{ route('extraShortForAge') }} " >
+                        <div class="service-inner-v2" data-aos="zoom-in">
+                            <div class="imgs">
+                                <img src="{{ asset('img/ser/extra short.jpeg') }}" alt="">
+                            </div>
+                            <h3>Extra short for age</h3>
+                        </div>
+                        </a>
+                    </div>
+
+                    <button class="btn border border-white rounded collapsiblebox">See More</button>
+
+
+                    <div class="conbox">
+                        <div class="col-12">
+                            <div class="row g-4">
+
+                                <div class="col-md-3">
+                                    <a href=" {{ route('largeMaleBreasts') }} " >
+                                    <div class="service-inner-v2" data-aos="zoom-in">
+                                        <div class="imgs">
+                                            <img src="{{ asset('img/ser/large breast for man.jpeg') }}" alt="">
+                                        </div>
+                                        <h3>Large male breasts</h3>
+                                    </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-md-3">
+                                    <a href=" {{ route('excessivePhysicalWeakness') }} " >
+                                    <div class="service-inner-v2" data-aos="zoom-in">
+                                        <div class="imgs">
+                                            <img src="{{ asset('img/ser/physical and mental restlessness.jpeg') }}" alt="">
+                                        </div>
+                                        <h3>Excessive physical weakness</h3>
+                                    </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-md-3">
+                                    <a href=" {{ route('calciumProblemInTheBody') }} " >
+                                    <div class="service-inner-v2" data-aos="zoom-in">
+                                        <div class="imgs">
+                                            <img src="{{ asset('img/ser/calcium problem.jpeg') }}" alt="">
+                                        </div>
+                                        <h3>Calcium problem in the body</h3>
+                                    </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-md-3">
+                                    <a href=" {{ route('lossOfMemory') }} " >
+                                    <div class="service-inner-v2" data-aos="zoom-in">
+                                        <div class="imgs">
+                                            <img src="{{ asset('img/ser/memori loss.jpeg') }}" alt="">
+                                        </div>
+                                        <h3>Loss of memory</h3>
+                                    </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-md-3">
+                                    <a href=" {{ route('highBloodPressure') }} " >
+                                    <div class="service-inner-v2" data-aos="zoom-in">
+                                        <div class="imgs">
+                                            <img src="{{ asset('img/ser/high blood pressure.jpeg') }}" alt="">
+                                        </div>
+                                        <h3>High blood pressure</h3>
+                                    </div>
+                                    </a>
+                                </div>
+
+
+                                <div class="col-md-3">
+                                    <a href=" {{ route('adolescentProblems') }} " >
+                                    <div class="service-inner-v2" data-aos="zoom-in">
+                                        <div class="imgs">
+                                            <img src="{{ asset('img/ser/adolescent problem.jpeg') }}" alt="">
+                                        </div>
+                                        <h3>Adolescent problems</h3>
+                                    </div>
+                                    </a>
+                                </div>
+
+
+                                <div class="col-md-3">
+                                    <a href=" {{ route('maleTesticularProblems') }} " >
+                                    <div class="service-inner-v2" data-aos="zoom-in">
+                                        <div class="imgs">
+                                            <img src="{{ asset('img/ser/male testicular problem.webp') }}" alt="">
+                                        </div>
+                                        <h3>Male testicular problems</h3>
+                                    </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-md-3">
+                                    <a href=" {{ route('maleAndFemaleSexIssues') }} " >
+                                    <div class="service-inner-v2" data-aos="zoom-in">
+                                        <div class="imgs">
+                                            <img src="{{ asset('img/ser/male and female sex issue.jpeg') }}" alt="">
+                                        </div>
+                                        <h3>Male and female sex issues</h3>
+                                    </div>
+                                    </a>
+                                </div>
+
+
+                                <div class="col-md-3">
+                                    <a href=" {{ route('preventionOfBoneLoss') }} " >
+                                    <div class="service-inner-v2" data-aos="zoom-in">
+                                        <div class="imgs">
+                                            <img src="{{ asset('img/ser/bone loss_back pain.jpeg') }}" alt="">
+                                        </div>
+                                        <h3>Prevention of bone loss / back pain / body pain</h3>
+                                    </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-md-3">
+                                    <a href=" {{ route('hormonalPsychologicalProblems') }} " >
+                                    <div class="service-inner-v2" data-aos="zoom-in">
+                                        <div class="imgs">
+                                            <img src="{{ asset('img/ser/hormonal psychological problem.jpeg') }}" alt="">
+                                        </div>
+                                        <h3>Hormonal psychological problems</h3>
+                                    </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-md-3">
+                                    <a href=" {{ route('adrenalProblems') }} " >
+                                    <div class="service-inner-v2" data-aos="zoom-in">
+                                        <div class="imgs">
+                                            <img src="{{ asset('img/ser/pituinary brain problem.jpeg') }}" alt="">
+                                        </div>
+                                        <h3>Adrenal/pituitary/brain problems</h3>
+                                    </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-md-3">
+                                    <a href=" {{ route('suddenWeightGainLoss') }} " >
+                                    <div class="service-inner-v2" data-aos="zoom-in">
+                                        <div class="imgs">
+                                            <img src="{{ asset('img/ser/sudden weighr loss.webp') }}" alt="">
+                                        </div>
+                                        <h3>Sudden weight gain/loss</h3>
+                                    </div>
+                                    </a>
+                                </div>
+
+
+                                <div class="col-md-3">
+                                    <a href=" {{ route('physicalAndMentalRestlessness') }} " >
+                                    <div class="service-inner-v2" data-aos="zoom-in">
+                                        <div class="imgs">
+                                            <img src="{{ asset('img/ser/exxecisve weekness.jpeg') }}" alt="">
+                                        </div>
+                                        <h3>Physical and mental restlessness</h3>
+                                    </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-md-3">
+                                    <a href=" {{ route('deficiencyAndExcessOfSaltInTheBody') }} " >
+                                    <div class="service-inner-v2" data-aos="zoom-in">
+                                        <div class="imgs">
+                                            <img src="{{ asset('img/ser/obisity and colestralar.jpeg') }}" alt="">
+                                        </div>
+                                        <h3>Deficiency and excess of salt in the body</h3>
+                                    </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-md-3">
+                                    <a href=" {{ route('burningHandsFeet') }} " >
+                                    <div class="service-inner-v2" data-aos="zoom-in">
+                                        <div class="imgs">
+                                            <img src="{{ asset('img/ser/burning hand feet.jpeg') }}" alt="">
+                                        </div>
+                                        <h3>Burning hands/feet</h3>
+                                    </div>
+                                    </a>
+                                </div>
+
+
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
 </section>
 
 <div class="appointment-sec-v2 px-120 overflow-hidden" id="appointment">
@@ -597,17 +883,17 @@
 </section>
 
 <script>
-    var coll = document.getElementsByClassName("collapsible");
+    var coll = document.getElementsByClassName("collapsiblebox");
     var i;
 
     for (i = 0; i < coll.length; i++) {
       coll[i].addEventListener("click", function() {
         this.classList.toggle("active");
-        var content = this.nextElementSibling;
-        if (content.style.maxHeight){
-          content.style.maxHeight = null;
+        var conbox = this.nextElementSibling;
+        if (conbox.style.maxHeight){
+          conbox.style.maxHeight = null;
         } else {
-          content.style.maxHeight = content.scrollHeight + "px";
+          conbox.style.maxHeight = conbox.scrollHeight + "px";
         }
       });
     }
