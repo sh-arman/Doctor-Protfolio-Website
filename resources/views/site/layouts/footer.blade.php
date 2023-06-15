@@ -91,7 +91,7 @@ margin-bottom: 5.5rem;
                     <div class="row g-4 gy-5">
                         <div class="col-sm-6 col-lg-2">
                             <div class="ftr-widget about">
-                                <img style="border-radius: 100%; width: 10rem; height: 10rem;" src="{{ asset('img/doc/pic1.jpeg') }}" alt="">
+                                <img style="border-radius: 100%; width: 10rem; height: 10rem;" src="{{ asset('img/doc/logo.jpeg') }}" alt="">
                                 <ul class="socials">
                                     <li><a href="https://www.facebook.com/drhalimkhan?mibextid=ZbWKwL"><i class="fa-brands fa-facebook-f"></i></a></li>
                                     <li><a href="https://www.facebook.com/profile.php?id=100063774326038&mibextid=ZbWKwL"><i class="fa-brands fa-facebook-f"></i></a></li>
