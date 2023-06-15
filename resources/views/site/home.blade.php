@@ -1,39 +1,7 @@
 @extends('site.layouts.layout')
 
 @section('title','Home | Dr. M A Halim Khan')
-<style>
-    .collapsiblebox {
-        background-color: #0463FA;
-      color: white;
-      cursor: pointer;
-      padding: 18px;
-      width: 100%;
-      border: none;
-      text-align: left;
-      outline: none;
-      font-size: 15px;
-      border: 1px solid white;
-    }
 
-    /* .active, .collapsible:hover {
-        background-color: #0463FA;
-        color: white;
-    } */
-
-    .conbox {
-    padding: 0 18px;
-    max-height: 0;
-    overflow: hidden;
-    transition: max-height 0.2s ease-out;
-    width: 100%;
-    background-image: url(../img/home3/service-bg.png);
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    background-color: #0463FA;
-    background-attachment: fixed;
-    }
-</style>
 
 @section('content')
 
@@ -85,149 +53,6 @@
     </div>
 
 </section>
-
-{{-- <section class="our-service-v3-sec px-120">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="sec-title text-center mb-50">
-                        <h3 class="d-flex align-items-center justify-content-center text-white"><span class="tb clr3 d-flex"><span data-aos="fade-left" ></span><span data-aos="fade-right" ></span></span> Dr M A Halim Khan</h3>
-                        <h2 class="text-white">Special Treatments</h2>
-                    </div>
-                </div>
-                <div class="col-12">
-
-                    <ul class="nav custom-tabs" role="tablist">
-
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('diabetes') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Diabetes
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('thyroidHormoneProblems') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Thyroid hormone problems
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('hormonalProblems') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Hormonal problems
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('menstrualAndBreastProblems') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Menstrual and breast problems
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('infertilityDueToHormonalProblems') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Infertility due to hormonal problems
-                            </a>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('overweightAndObese') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Overweight and obese
-                            </a>
-                        </li>
-                         <li class="nav-item" role="presentation">
-                            <a class="nav-link active" href="{{ route('cholesterolAndFatProblems') }}" >
-                                <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Cholesterol and fat problems
-                            </a>
-                        </li>
-                    </ul>
-
-                    <button class="btn border border-white rounded collapsible">See More</button>
-
-                    <ul class="nav custom-tabs con" role="tablist">
-                            <li class="nav-item" role="presentation">
-                                <a class="nav-link active" href="{{ route('extraShortForAge') }}" >
-                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Extra short for age
-                                </a>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <a class="nav-link active" href="{{ route('largeMaleBreasts') }}" >
-                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Large male breasts
-                                </a>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <a class="nav-link active" href="{{ route('excessivePhysicalWeakness') }}" >
-                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Excessive physical weakness
-                                </a>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <a class="nav-link active" href="{{ route('calciumProblemInTheBody') }}" >
-                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span>Calcium problem in the body
-                                </a>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <a class="nav-link active" href="{{ route('lossOfMemory') }}" >
-                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Loss of memory
-                                </a>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <a class="nav-link active" href="{{ route('highBloodPressure') }}" >
-                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> High blood pressure
-                                </a>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <a class="nav-link active" href="{{ route('adolescentProblems') }}" >
-                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Adolescent problems
-                                </a>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <a class="nav-link active" href="{{ route('maleTesticularProblems') }}" >
-                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Male testicular problems
-                                </a>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <a class="nav-link active" href="{{ route('maleAndFemaleSexIssues') }}" >
-                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Male and female sex issues
-                                </a>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <a class="nav-link active" href="{{ route('preventionOfBoneLoss') }}" >
-                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Prevention of bone loss / back pain / body pain
-                                </a>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <a class="nav-link active" href="{{ route('hormonalPsychologicalProblems') }}" >
-                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Hormonal psychological problems
-                                </a>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <a class="nav-link active" href="{{ route('adrenalProblems') }}" >
-                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Adrenal/pituitary/brain problems
-                                </a>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <a class="nav-link active" href="{{ route('suddenWeightGainLoss') }}" >
-                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Sudden weight gain/loss
-                                </a>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <a class="nav-link active" href="{{ route('physicalAndMentalRestlessness') }}" >
-                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Physical and mental restlessness
-                                </a>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <a class="nav-link active" href="{{ route('deficiencyAndExcessOfSaltInTheBody') }}" >
-                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Deficiency and excess of salt in the body
-                                </a>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <a class="nav-link active" href="{{ route('burningHandsFeet') }}" >
-                                    <span><img src="{{ asset('img/icon/doctor.png') }}" alt=""></span> Burning hands/feet
-                                </a>
-                            </li>
-
-                        </ul>
-                    </ul>
-
-
-                </div>
-            </div>
-        </div>
-</section> --}}
 
 <section class="our-service-v3-sec px-120">
     <div class="container">
@@ -329,12 +154,14 @@
                         </a>
                     </div>
 
-                    <button class="btn border border-white rounded collapsiblebox">See More</button>
 
+                </div>
+            </div>
 
-                    <div class="conbox">
-                        <div class="col-12">
-                            <div class="row g-4">
+            <div class="collapsiblebox">See More</div>
+
+            <div class="col-12 conbox">
+                <div class="row g-4">
 
                                 <div class="col-md-3">
                                     <a href=" {{ route('largeMaleBreasts') }} " >
@@ -506,11 +333,6 @@
                                 </div>
 
 
-                            </div>
-                        </div>
-                    </div>
-
-
                 </div>
             </div>
         </div>
@@ -586,7 +408,7 @@
                     <div class="video">
                         <div class="video-box">
                             <a href="https://www.youtube.com/watch?v=sCma3bSqlvY" >
-                            <img class="video-img" src="{{ asset("img/doc/pic12.jpeg") }}" alt="">
+                            <img class="video-img" src="{{ asset("img/doc/pic15.jpeg") }}" alt="">
                                 <span class="video-play d-inline-flex  justify-content-center align-items-center">
                                     <i class="fa fa-play"></i>
                                 </span>
