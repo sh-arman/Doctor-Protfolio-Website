@@ -32,8 +32,9 @@ class Controller extends BaseController
             'location' => $req->location,
             'msg' => $req->msg,
         ]);
+        Mail::to('dr.mahalimkhan@gmail.com')->send(new SendEmail($data));
         // Mail::to('armanhassan504@gmail.com')->send(new SendEmail($data));
-        Mail::to('mdsoumikaswad@gmail.com')->send(new SendEmail($data));
+        // Mail::to('mdsoumikaswad@gmail.com')->send(new SendEmail($data));
         return back()->with('success','Appointment Request Sent.');
 
 

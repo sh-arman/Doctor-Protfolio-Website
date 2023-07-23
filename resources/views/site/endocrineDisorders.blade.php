@@ -63,11 +63,11 @@
         <div class="container">
             <div class="row gy-5">
                 <div class="col px-5">
-                    <div class="right-details-srv">
+                    {{-- <div class="mn-title"> --}}
+                        {{-- </div> --}}
+                        <div class="right-details-srv">
+                        <h1 class="text-left">Endocrine Disorders</h1>
 
-                        <div class="mn-title">
-                            <h1 class="text-center">Endocrine Disorders</h1>
-                        </div>
 
                         <div>
                             <ol>

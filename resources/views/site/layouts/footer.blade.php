@@ -183,7 +183,7 @@ margin-bottom: 5.5rem;
     <div class="container">
         <div class="row gy-3">
             <div class="col-md-12">
-                <p class="text-center">2023 © All rights reserved by Panacea Live</p>
+                <p class="text-center">Created by Panacea Live</p>
             </div>
         </div>
     </div>
