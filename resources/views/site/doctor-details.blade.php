@@ -1,6 +1,6 @@
 @extends('site.layouts.layout')
 
-@section('title','About | Dr. M A Halim Khan')
+@section('title', 'About | Dr. M A Halim Khan')
 
 @section('content')
 
@@ -22,7 +22,8 @@
                     </div>
                 </div>
             </div>
-        </div><!--/.container-->
+        </div>
+        <!--/.container-->
     </div>
     <!--header breadcrumb end-->
 
@@ -37,12 +38,13 @@
                         </div>
                         <div class="d-nm">
                             <h3>Dr. M A Halim Khan</h3>
-                            <h5>Assistant Professor of Endocrinology Shaheed Suhrawardy Medical College & Hospital <br> Diabetes, Thyroid & Hormone Specialist</h5>
-                            <p>MBBS, BCS (Health)  <br>
-                                MD - Endocrinology & Metabolism  <br>
+                            <h5>Assistant Professor of Endocrinology Shaheed Suhrawardy Medical College & Hospital <br>
+                                Diabetes, Thyroid & Hormone Specialist</h5>
+                            <p>MBBS, BCS (Health) <br>
+                                MD - Endocrinology & Metabolism <br>
                                 Trained on Advanced Endocrinology (Singapore) <br>
                                 Trained on Advanced Diabetology (Boston, USA) <br>
-                                </p>
+                            </p>
                         </div>
                         <div class="d-nm">
                             <h3>Personal Info</h3>
@@ -52,11 +54,15 @@
                         <div class="d-social">
                             <h3>Follow Me Social</h3>
                             <ul class="social">
-                                <li><a title="Facebook ID" href="https://www.facebook.com/drhalimkhan?mibextid=ZbWKwL"><i class="fa-brands fa-facebook-f"></i></a></li>
-                                <li><a title="Facebook Page" href="https://www.facebook.com/profile.php?id=100063774326038&mibextid=ZbWKwL"><i class="fa-brands fa-facebook-f"></i></a></li>
+                                <li><a title="Facebook ID" href="https://www.facebook.com/drhalimkhan?mibextid=ZbWKwL"><i
+                                            class="fa-brands fa-facebook-f"></i></a></li>
+                                <li><a title="Facebook Page"
+                                        href="https://www.facebook.com/profile.php?id=100063774326038&mibextid=ZbWKwL"><i
+                                            class="fa-brands fa-facebook-f"></i></a></li>
                                 {{-- <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
                                 <li><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li> --}}
-                                <li><a title="Youtube" href="https://youtube.com/@dr.m.ahalimkhan2992"><i class="fa-brands fa-youtube"></i></a></li>
+                                <li><a title="Youtube" href="https://youtube.com/@dr.m.ahalimkhan2992"><i
+                                            class="fa-brands fa-youtube"></i></a></li>
                                 {{-- <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li> --}}
                             </ul>
                         </div>
@@ -68,18 +74,32 @@
                                     </div>
                                 </div>
                                 <div class="flex-grow-1">
-                                    <h3>+880 1766111137 , +880 1712560552</h3>
+                                    <h3>+880 1884693642 , +880 1712560552</h3>
                                     <p>Emergency Cases</p>
                                 </div>
                             </div>
                         </div>
-                    </div><!--/.left-sidebar-doc-dt-->
+                    </div>
+                    <!--/.left-sidebar-doc-dt-->
                 </div>
                 <div class="col-md-7 col-lg-8">
                     <div class="right-content-dDetails">
                         <h2>About Dr. M A Halim Khan</h2>
-                        <p>An esteemed and highly experienced endocrinologist with a vast wealth of knowledge in the field of endocrinology. With extensive expertise in the management and treatment of various endocrine disorders, including diabetes, thyroid disorders, and hormone-related conditions, Dr. Khan stands out as a leading authority in his field. His particular focus lies in the diagnosis and management of thyroid diseases, encompassing thyroid nodules, goiters, and thyroid cancer. Additionally, he possesses comprehensive proficiency in the treatment of diabetes, offering tailored care to patients that encompasses insulin therapy, lifestyle modifications, and nutritional counseling. Dr. Khan's patient-centered approach is renowned for its compassion and dedication. </p>
-                        <p>He takes the time to actively listen to his patients' concerns, ensuring a thorough understanding of their condition and presenting them with clear explanations of their treatment options. Collaborating closely with his patients, he develops personalized treatment plans that best align with their unique needs and supports them in attaining their health goals. As a result, Dr. Khan has earned a stellar reputation as one of the foremost endocrinologists in his field, recognized for his unwavering commitment to his patients' well-being.</p>
+                        <p>An esteemed and highly experienced endocrinologist with a vast wealth of knowledge in the field
+                            of endocrinology. With extensive expertise in the management and treatment of various endocrine
+                            disorders, including diabetes, thyroid disorders, and hormone-related conditions, Dr. Khan
+                            stands out as a leading authority in his field. His particular focus lies in the diagnosis and
+                            management of thyroid diseases, encompassing thyroid nodules, goiters, and thyroid cancer.
+                            Additionally, he possesses comprehensive proficiency in the treatment of diabetes, offering
+                            tailored care to patients that encompasses insulin therapy, lifestyle modifications, and
+                            nutritional counseling. Dr. Khan's patient-centered approach is renowned for its compassion and
+                            dedication. </p>
+                        <p>He takes the time to actively listen to his patients' concerns, ensuring a thorough understanding
+                            of their condition and presenting them with clear explanations of their treatment options.
+                            Collaborating closely with his patients, he develops personalized treatment plans that best
+                            align with their unique needs and supports them in attaining their health goals. As a result,
+                            Dr. Khan has earned a stellar reputation as one of the foremost endocrinologists in his field,
+                            recognized for his unwavering commitment to his patients' well-being.</p>
                         <hr>
                         <div class="row">
                             <div class="col-md-12">
@@ -156,7 +176,8 @@
                                 <ul class="list-bullet-icon">
                                     <li>Member of American Diabetes Association (ADA)</li>
                                     <li>Member of American Association of Clinical Endocrinology (AACE)</li>
-                                    <li>Executive Committee member of Association of Clinical Endocrinologist & Diabetologist of Bangladesh (ACEDB)</li>
+                                    <li>Executive Committee member of Association of Clinical Endocrinologist &
+                                        Diabetologist of Bangladesh (ACEDB)</li>
                                     <li>Information, communication & Public Relations Secretary of ACEDB</li>
                                     <li>Member of Bangladesh Endocrine Society (BES)</li>
                                 </ul>
@@ -167,15 +188,17 @@
                                 <ul class="list-bullet-icon">
                                     <li>Speaker of govt. NCD programme of Bangladesh at tertiary care hospitals</li>
                                     <li>Used to speak at national & international seminars</li>
-                                    <p>Media link: Regular @ National Electronic & print medias as a guest to talk about health-related issues</p>
+                                    <p>Media link: Regular @ National Electronic & print medias as a guest to talk about
+                                        health-related issues</p>
                                 </ul>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </div><!--/.container-->
+        </div>
+        <!--/.container-->
     </section>
     <!--doctor details pg end-->
 
-  @endsection
+@endsection
