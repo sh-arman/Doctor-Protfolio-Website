@@ -30,6 +30,7 @@ class SendEmail extends Mailable
     {
         return new Envelope(
             subject: 'Appointment schedule for Dr MA Halim Khan',
+            // subject: 'Appointment Request of ' .$this->name;
         );
     }
 
