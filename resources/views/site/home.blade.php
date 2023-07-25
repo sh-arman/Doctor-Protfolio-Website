@@ -764,8 +764,7 @@
                                 <div class="cont">
 
                                     <h5>
-                                        FREQUENCY OF THYROID DYSFUNCTION IN NEWLY DETECTED ADULT PATIENTS WITH TYPE W
-                                        DIABETES MELLITUS ATTENDING A TERTIARY CARE HOSPITAL OF BANGLADESH.
+                                        Frequency of Thyroid Dysfunction In Newly Detected Adult Patients With Type W Diabetes Mellitus Attending A Tertiary Care Hospital of Bangladesh.
                                     </h5>
                                     <ul class="meta">
                                         <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>

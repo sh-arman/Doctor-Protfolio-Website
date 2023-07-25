@@ -2202,7 +2202,7 @@ Start Footer style
 .ftr-info-wrap .icon {
   width: 80px;
   height: 80px;
-  background: var(--clr-theme-secondary);
+  /* background: var(--clr-theme-secondary); */
   text-align: center;
   border-radius: 50%;
   line-height: 80px;
@@ -2212,7 +2212,7 @@ Start Footer style
 }
 .ftr-info-wrap .icon img {
   vertical-align: middle;
-  background: red;
+  /* background: red; */
 }
 .ftr-info-wrap h4 {
   color: var(--clr-theme-primary);

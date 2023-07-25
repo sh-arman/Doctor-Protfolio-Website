@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-    {{-------------------------------------------------------------------------
+{{-- -----------------------------------------------------------------------
     --------------------------------------------------------------------------
        Author: Shajedul Hasan Arman - armanhassan504@gmail.com
     --------------------------------------------------------------------------
@@ -20,9 +20,11 @@
     {{-- <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> --}}
 
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0" />
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0" />
     <meta name="description" content="Dr MA Halim ">
-    <meta name="author" content="Shajedul Hasan Arman | armanhassan504@gmail.com | https://github.com/sh-arman | https://www.linkedin.com/in/armanhassan504">
+    <meta name="author"
+        content="Shajedul Hasan Arman | armanhassan504@gmail.com | https://github.com/sh-arman | https://www.linkedin.com/in/armanhassan504">
 
     <title>@yield('title')</title>
     <!-- Standard Favicon -->
@@ -54,6 +56,10 @@
     <!--main style-->
     <link rel="stylesheet" type="text/css" href="{{ asset('front/style.css') }}">
 
+
+
+    <script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_GB/sdk.js#xfbml=1&version=v17.0"
+        nonce="QDRMpsCu"></script>
     <!--modernizr-->
     <script src="{{ asset('front/js/vendor/modernizr.js') }}"></script>
 
@@ -67,7 +73,7 @@
 
     @include('site.layouts.header')
     <!-- /.navbar -->
-     <!--popup search box-->
+    <!--popup search box-->
     {{-- <div id="search">
         <button type="button" class="close">×</button>
         <form>
@@ -86,7 +92,7 @@
 
 
 
-    <a href="javascript:" id="return-to-top" ><i class="fa-solid fa-arrow-up"></i></a>
+    <a href="javascript:" id="return-to-top"><i class="fa-solid fa-arrow-up"></i></a>
 
     <!--jquery-->
     <script src="{{ asset('front/js/jquery.js') }}"></script>
@@ -112,4 +118,5 @@
     <script src="{{ asset('front/js/main.js') }}"></script>
 
 </body>
+
 </html>

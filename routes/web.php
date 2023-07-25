@@ -132,7 +132,22 @@ Route::get('/service/endocrineDisorders', function () {
 Route::get('/gallary', function () {
     return view('site.gallary');
 })->name('gallary');
+
+Route::get('/service/recitation', function () {
+    return view('site.recitation');
+})->name('recitation');
+
+Route::get('/service/song', function () {
+    return view('site.song');
+})->name('song');
+
+Route::get('/service/seminar', function () {
+    return view('site.seminar');
+})->name('seminar');
+
+
 Route::get('/service/appointment', function () {
     return view('site.appointment');
 })->name('appointment');
+
 Route::get('/sendAppointmentToMail', [Controller::class, 'sendAppointmentToMail'])->name('sendAppointmentToMail');

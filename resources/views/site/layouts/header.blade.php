@@ -114,12 +114,33 @@
                                         <a href="{{ route('achievements') }}" class="nav-link">Achievements/rewords</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a href="{{ route('extraCurricularActivity') }}"
-                                            class="nav-link">Extra-curricular Activity</a>
-                                    </li>
-                                    <li class="nav-item">
                                         <a href="{{ route('extraCurricularActivity') }}" class="nav-link">International
                                             Activities</a>
+                                    </li>
+
+                                </ul>
+                            </li>
+
+
+                            <li class="nav-item">
+                                <a href="{{ route('extraCurricularActivity') }}" class="nav-link">Extra-curricular
+                                    Activity
+                                    <i class="fa-solid fa-chevron-down"></i>
+                                </a>
+
+
+                                <ul class="dropdown-menu">
+                                    <li class="nav-item">
+                                        <a href="{{ route('extraCurricularActivity') }}" class="nav-link">Write-Up</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="{{ route('recitation') }}" class="nav-link">Recitation</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="{{ route('song') }}" class="nav-link">Song</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="{{ route('seminar') }}" class="nav-link">Seminar</a>
                                     </li>
                                 </ul>
                             </li>
@@ -127,6 +148,9 @@
                             <li class="nav-item">
                                 <a href="{{ route('home') }}" class="nav-link ">Lecture</a>
                             </li>
+
+
+
 
                         </ul>
                         <div class="others-options d-flex align-items-center">
