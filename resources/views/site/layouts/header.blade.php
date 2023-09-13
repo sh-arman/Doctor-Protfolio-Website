@@ -44,12 +44,19 @@
                                 <a title="Youtube" href="https://youtube.com/@dr.m.ahalimkhan2992"><i
                                         class='fa-brands fa-youtube'></i></a>
                             </li>
-                            <!-- <li>
+
+                            <li>
+                                {{-- <div class="option-item  d-xl-inline-block"> --}}
+                                    <a href="{{ route('appointment') }}" class="" style="background: white; padding: .5rem 1rem; border-radius: 5px; color: #0463FA; font-weight: bold;">Appointment</a>
+                                {{-- </div> --}}
+                            </li>
+
+                            {{-- <li>
                                 <div id="options"
                                      data-input-name="country2"
                                      data-selected-country="US">
                                 </div>
-                            </li> -->
+                            </li> --}}
                         </ul>
                     </div>
                     <!--/.right-content-top-->
@@ -111,7 +118,7 @@
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li class="nav-item">
-                                        <a href="{{ route('achievements') }}" class="nav-link">Achievements/rewords</a>
+                                        <a href="{{ route('achievements') }}" class="nav-link">Achievements/Rewards</a>
                                     </li>
                                     <li class="nav-item">
                                         <a href="{{ route('extraCurricularActivity') }}" class="nav-link">International
@@ -140,7 +147,7 @@
                                         <a href="{{ route('song') }}" class="nav-link">Song</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a href="{{ route('seminar') }}" class="nav-link">Seminar</a>
+                                        <a href="{{ route('seminar') }}" class="nav-link">Interviews</a>
                                     </li>
                                 </ul>
                             </li>
@@ -148,16 +155,19 @@
                             <li class="nav-item">
                                 <a href="{{ route('home') }}" class="nav-link ">Lecture</a>
                             </li>
+                            <li class="nav-item">
+                                <a href="{{ route('seminar') }}" class="nav-link ">Seminar</a>
+                            </li>
 
 
 
 
                         </ul>
-                        <div class="others-options d-flex align-items-center">
+                        {{-- <div class="others-options d-flex align-items-center">
                             <div class="option-item  d-xl-inline-block">
-                                <a href="{{ route('appointment') }}" class="btn">Appointment</a>
+                                <a href="{{ route('appointment') }}" class="btn btn-sm">Appointment</a>
                             </div>
-                        </div>
+                        </div> --}}
                     </div>
                 </nav>
             </div>
