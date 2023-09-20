@@ -681,6 +681,44 @@
                                 </div>
                             </div>
                         </div>
+
+                        <div class="col-md-3">
+                            <div class="single-blog-inner" data-aos="fade-in" data-aos-delay="300">
+                                <div class="imgs">
+                                    <img src="{{ asset('img/publication/ছন্দময়-ডায়াবেটিস.webp') }}" alt="">
+                                    {{-- <a href="blog-details.html" class="hidden-link">go there</a> --}}
+                                </div>
+                                <div class="cont">
+
+                                    <h5>
+                                        ছন্দময় ডায়াবেটিস - ডা. এম. এ হালিম খান
+                                    </h5>
+                                    <ul class="meta">
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-3">
+                            <div class="single-blog-inner" data-aos="fade-in" data-aos-delay="300">
+                                <div class="imgs">
+                                    <img src="{{ asset('img/publication/ছন্দে-ছন্দে-পুষ্টি-জ্ঞান.png') }}" alt="">
+                                    {{-- <a href="blog-details.html" class="hidden-link">go there</a> --}}
+                                </div>
+                                <div class="cont">
+
+                                    <h5>
+                                        ছন্দে ছন্দে পুষ্টি জ্ঞান
+                                    </h5>
+                                    <ul class="meta">
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+
                         <div class="col-md-3">
                             <div class="single-blog-inner" data-aos="fade-in" data-aos-delay="300">
                                 <div class="imgs">
