@@ -34,7 +34,7 @@
                 <div class="col-md-5 col-lg-4">
                     <div class="left-sidebar-doc-dt">
                         <div class="imgs">
-                            <img src="{{ asset('img/doc/pic11.jpeg') }}" alt="">
+                            <img src="{{ asset('img/doc/pic1.jpeg') }}" alt="">
                         </div>
                         <div class="d-nm">
                             <h3>Dr. M A Halim Khan</h3>
