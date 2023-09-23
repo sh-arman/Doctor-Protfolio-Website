@@ -121,7 +121,7 @@
                                         <a href="{{ route('achievements') }}" class="nav-link">Achievements/Rewards</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a href="{{ route('extraCurricularActivity') }}" class="nav-link">International
+                                        <a href="{{ route('international') }}" class="nav-link">International
                                             Activities</a>
                                     </li>
 
@@ -147,13 +147,13 @@
                                         <a href="{{ route('song') }}" class="nav-link">Song</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a href="{{ route('seminar') }}" class="nav-link">Interviews</a>
+                                        <a href="{{ route('interview') }}" class="nav-link">Interviews</a>
                                     </li>
                                 </ul>
                             </li>
 
                             <li class="nav-item">
-                                <a href="{{ route('home') }}" class="nav-link ">Lecture</a>
+                                <a href="{{ route('lecture') }}" class="nav-link ">Lecture</a>
                             </li>
                             <li class="nav-item">
                                 <a href="{{ route('seminar') }}" class="nav-link ">Seminar</a>

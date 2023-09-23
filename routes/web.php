@@ -150,4 +150,19 @@ Route::get('/service/appointment', function () {
     return view('site.appointment');
 })->name('appointment');
 
+
+Route::get('/international-activities', function () {
+    return view('site.international');
+})->name('international');
+
+Route::get('/interview', function () {
+    return view('site.interview');
+})->name('interview');
+
+Route::get('/lecture', function () {
+    return view('site.lecture');
+})->name('lecture');
+
+
+
 Route::get('/sendAppointmentToMail', [Controller::class, 'sendAppointmentToMail'])->name('sendAppointmentToMail');

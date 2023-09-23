@@ -106,9 +106,10 @@
                         <div class="col-md-3">
                             <div class="service-inner-v2" data-aos="zoom-in">
                                 <div class="imgs">
-                                    <img src="{{ asset('img/reward/10.jpeg') }}" alt="">
+                                    <img src="{{ asset('img/reward/15.jpeg') }}" alt="">
                                 </div>
-                                <h3>Cardiac Care</h3>
+                                <h3>ACEDB CON 2023 <br>
+                                    Association of Cinical Endocrinologist & Diabetologist of Bangladesh ( ACEBD)</h3>
                             </div>
                         </div>
 
