@@ -204,6 +204,53 @@
                     </div>
                 </div>
             </div>
+
+
+                        {{-- ============================================ --}}
+                        <div class="row align-items-center mt-4 mb-4">
+                            <div class="col-md-6 mt-4">
+                                <div class="video">
+                                    <div class="video-box">
+                                        <div class="fb-video">
+                                            <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fdrhalimkhan%2Fvideos%2F1004427594041827%2F&width=500&show_text=false&appId=298818465547794&height=281" width="500" height="281" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="sec-title appt-title">
+                                    <h2>
+                                        শশব্যস্ত টাইম স্কোয়ার, নিউইয়র্ক ,ইউএসএ
+                                    </h2>
+                                    <a href="https://www.facebook.com/drhalimkhan/videos/1004427594041827" class="btn">See More</a>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        {{-- ============================================ --}}
+                        <div class="row align-items-center mt-4 mb-4">
+                            <div class="col-md-6 mt-4">
+                                <div class="video">
+                                    <div class="video-box">
+                                        <a href="https://www.facebook.com/drhalimkhan/videos/1528457611293337" target="_blank">
+                                        {{-- <img class="video-img" src="{{ asset("img/video/1.png") }}" alt=""> --}}
+                                            <span class="video-play d-inline-flex  justify-content-center align-items-center">
+                                                <i class="fa fa-play"></i>
+                                            </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="sec-title appt-title">
+                                    <h4>চাকচিক্যময় রাতের লাস ভেগাস </h4>
+                                    <a href="https://www.facebook.com/drhalimkhan/videos/1528457611293337" target="_blank" class="btn">See More</a>
+                                </div>
+                            </div>
+                        </div>
+
+
         </div>
     </section>
 

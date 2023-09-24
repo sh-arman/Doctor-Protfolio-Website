@@ -30,9 +30,9 @@ Route::get('/about-bn', function () {
 Route::get('/achievements', function () {
     return view('site.achievements');
 })->name('achievements');
-Route::get('/extraCurricularActivity', function () {
-    return view('site.extraCurricularActivity');
-})->name('extraCurricularActivity');
+Route::get('/writeup', function () {
+    return view('site.writeup');
+})->name('writeup');
 Route::get('/lecture', function () {
     return view('site.lecture');
 })->name('lecture');

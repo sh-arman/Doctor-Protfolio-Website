@@ -130,7 +130,7 @@
 
 
                             <li class="nav-item">
-                                <a href="{{ route('extraCurricularActivity') }}" class="nav-link">Extra-curricular
+                                <a href="#" class="nav-link">Extra-curricular
                                     Activity
                                     <i class="fa-solid fa-chevron-down"></i>
                                 </a>
@@ -138,7 +138,7 @@
 
                                 <ul class="dropdown-menu">
                                     <li class="nav-item">
-                                        <a href="{{ route('extraCurricularActivity') }}" class="nav-link">Write-Up</a>
+                                        <a href="{{ route('writeup') }}" class="nav-link">Write-Up</a>
                                     </li>
                                     <li class="nav-item">
                                         <a href="{{ route('recitation') }}" class="nav-link">Recitation</a>

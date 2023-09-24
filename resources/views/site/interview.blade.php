@@ -190,7 +190,7 @@
                 <div class="col-md-6">
                     <div class="sec-title appt-title">
                         <h3>Dr. M A Halim Khan</h3>
-                        <h2>ঘরে বসেই ডায়াবেটিসের চিকিৎসা -ডায়াবেটোলজিস্ট ডাঃ এম এ হালিম খান Control Diabetes Naturally</h2>
+                        <h2>ঘরে বসেই ডায়াবেটিসের চিকিৎসা -ডায়াবেটোলজিস্ট ডা. এম এ হালিম খান Control Diabetes Naturally</h2>
                     </div>
                 </div>
             </div>

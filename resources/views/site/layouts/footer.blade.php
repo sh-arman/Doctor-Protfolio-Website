@@ -90,7 +90,8 @@ margin-bottom: 5.5rem;
             <div class="col-12">
                 <div class="footer-widgets-wrap">
                     <div class="row g-4 gy-5">
-                        <div class="col-sm-6 col-lg-2">
+
+                        <div class="col-sm-4 col-lg-4">
                             <div class="ftr-widget about">
                                 <img style="border-radius: 100%; width: 10rem; height: 10rem;"
                                     src="{{ asset('img/doc/logo.jpeg') }}" alt="">
@@ -104,10 +105,7 @@ margin-bottom: 5.5rem;
                                                 class="fa-brands fa-youtube"></i></a></li>
                                 </ul>
                             </div>
-                        </div>
-
-                        <div class="col-sm-6 col-lg-4">
-                            <div class="ftr-widget about text-light">
+                            <div class="ftr-widget about text-light mt-4">
                                 <h2>Dr. M A Halim Khan </h2>
                                 MBBS, BCS (Health) <br>
                                 MD - Endocrinology & Metabolism <br>
@@ -119,7 +117,7 @@ margin-bottom: 5.5rem;
                             </div>
                         </div>
 
-                        <div class="col-sm-6 col-lg-6">
+                        <div class="col-sm-4 col-lg-4">
                             <div class="ftr-widget">
                                 <h2>Treatments </h2>
                                 <ul class="navs">
@@ -146,6 +144,16 @@ margin-bottom: 5.5rem;
                                             body</a></li>
                                     <li><a href="{{ route('lossOfMemory') }}">Loss of memory</a></li>
                                     <li><a href="{{ route('highBloodPressure') }}">High blood pressure</a></li>
+
+                                </ul>
+                            </div>
+                            <!--/.ftr-widget-->
+                        </div>
+
+                        <div class="col-sm-4 col-lg-4">
+                            <div class="ftr-widget">
+                                <h2>  </h2> <br>
+                                <ul class="navs">
                                     <li><a href="{{ route('adolescentProblems') }}">Adolescent problems</a></li>
                                     <li><a href="{{ route('maleTesticularProblems') }}">Male testicular problems</a>
                                     </li>
