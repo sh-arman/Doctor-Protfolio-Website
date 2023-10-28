@@ -83,6 +83,7 @@
                         <div>
                             <ol>
                                 <span class="ListParagraph_heading">Diabetes</span>
+                                <img src="{{ asset('img/disorder/diabetis.webp') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph">
 
                                     Diabetes is a
@@ -131,6 +132,7 @@
 
                             <ol start="3">
                                 <span class="ListParagraph_heading">Diabetes &amp; Pregnancy</span>
+                                <img src="{{ asset('img/disorder/Diabetes & Pregnancy .jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph">
                                     Diabetes and pregnancy is a topic that relates
                                     to the management of
@@ -223,6 +225,7 @@
                             <ol start="5">
                                 <li class="ListParagraph">
                                     <span class="ListParagraph_heading">Hirsutism</span>
+                                    <img src="{{ asset('img/disorder/Hirsutism.jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                     <span >Hirsutism
                                         refers to the excessive growth of dark, coarse hair in areas where hair growth is
                                         typically more
@@ -255,7 +258,7 @@
                             <p><span tyle=" -aw-import:ignore">&#xa0;</span></p>
                             <ol>
                                 <span class="ListParagraph_heading">Hypothyroidism</span>
-                                <img src="{{ asset('img/doc/pic4.jpeg') }}" alt="" style="width: 200px; height: 250px; display:flex; float:right;">
+                                <img src="{{ asset('img/disorder/Hypothyroidism.jpeg') }}" alt="" style="width: 200px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph">
                                     Hypothyroidism is a medical condition characterized by an underactive thyroid gland, which is a small, butterfly-shaped gland located in the front of the neck. The thyroid gland plays a crucial role in regulating various metabolic processes in the body by producing thyroid hormones, primarily thyroxine (T4) and triiodothyronine (T3). These hormones are essential for maintaining the body's overall energy production and usage, as well as the proper functioning of organs and tissues.
                                 </li>
@@ -305,7 +308,7 @@
                             <p><span tyle=" -aw-import:ignore">&#xa0;</span></p>
                             <ol>
                                 <span class="ListParagraph_heading">Hyperthyroidism</span>
-                                <img src="{{ asset('img/doc/pic2.jpeg') }}" alt="" style="width: 100px;">
+                                <img src="{{ asset('img/disorder/Hypoparathyroidism.jpeg') }}" alt="" style="width: 320px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph">
                                     Hyperthyroidism is a medical condition characterized by an overactive thyroid gland, which results in an excessive production of thyroid hormones. The thyroid gland, located in the front of the neck, plays a crucial role in regulating various metabolic processes in the body. Thyroid hormones, primarily thyroxine (T4) and triiodothyronine (T3), influence the body's energy production and usage, as well as the proper functioning of organs and tissues. In hyperthyroidism, the thyroid gland releases an excessive amount of thyroid hormones, leading to an increase in the body's metabolic rate and various symptoms. Common causes of hyperthyroidism include:
                                 </li>
@@ -347,6 +350,7 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="11">
                                 <span class="ListParagraph_heading">Thyroid Cancers</span>
+                                <img src="{{ asset('img/disorder/Thyroid Cancers .jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" style="; font-weight:bold">
                                     <span >Thyroid cancer refers to the abnormal growth of cells
                                         in
@@ -406,6 +410,7 @@
                             <p><span tyle=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="4">
                                 <span class="ListParagraph_heading">Polycystic ovary syndrome</span>
+                                <img src="{{ asset('img/disorder/Polycystic ovary syndrome .webp') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph">
                                     <span >Polycystic
                                         ovary syndrome
@@ -508,6 +513,7 @@
                             <ol start="6">
                                 <li class="ListParagraph">
                                     <span class="ListParagraph_heading">Postmenopausal Syndrome</span>
+                                    <img src="{{ asset('img/disorder/Postmenopausal Syndrome .jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                     <span >Postmenopausal syndrome, also known as
                                         postmenopause, refers to a range
                                         of symptoms experienced by women after they have gone through menopause. During
@@ -535,6 +541,7 @@
                             </p>
                             <ol start="7">
                                 <span class="ListParagraph_heading">Hormone &amp; Bodyache:</span>
+                                <img src="{{ asset('img/disorder/Hormone & Bodyache.webp') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph">
                                     <span >Hormones play a significant role in regulating
                                         various bodily functions,
@@ -597,6 +604,7 @@
                             <ol start="8">
                                 <li class="ListParagraph">
                                     <span class="ListParagraph_heading">Burning Sensation of Limbs</span>
+                                    <img src="{{ asset('img/disorder/Burning Sensation of Limbs.jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                     <span >A burning sensation in the limbs, also known as
                                         paresthesia, refers to an
                                         abnormal sensation of heat, tingling, or discomfort in the arms, legs, hands, or
@@ -669,6 +677,7 @@
                             <p><span tyle=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="9">
                                 <span class="ListParagraph_heading">Polyuria</span>
+                                <img src="{{ asset('img/disorder/Polyuria.jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph">
                                     <span >Polyuria, which
                                         refers to excessive urination or increased urine output, is a symptom that can
@@ -695,6 +704,7 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="10">
                                 <span class="ListParagraph_heading">Obesity</span>
+                                <img src="{{ asset('img/disorder/Obesity.webp') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <span >Obesity is a medical condition characterized by an
                                     excess accumulation of
                                     body fat that has negative effects on health. It is typically determined by
@@ -743,6 +753,7 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="12">
                                 <span class="ListParagraph_heading">Cholesterol disorders</span>
+                                <img src="{{ asset('img/disorder/Cholesterol disorders .jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" style="; font-weight:bold">
                                     <span >Cholesterol disorders refer to abnormal levels
                                         of
@@ -798,6 +809,7 @@
                             </p>
                             <ol start="13">
                                 <span class="ListParagraph_heading">Fatty liver</span>
+                                <img src="{{ asset('img/disorder/Fatty liver .jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" style="; font-weight:bold">
                                     <span >Fatty liver, also known as hepatic steatosis, is a
                                         condition
@@ -841,6 +853,7 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="14">
                                 <span class="ListParagraph_heading">Metabolic disorders</span>
+                                <img src="{{ asset('img/disorder/Metabolic disorders .jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" style="; font-weight:bold">
                                     <span >Metabolic disorders, also known as metabolic
                                         diseases or
@@ -907,6 +920,7 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="15">
                                 <span class="ListParagraph_heading">Short Stature</span>
+                                <img src="{{ asset('img/disorder/Short Stature .jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" style="; font-weight:bold">
                                     <span >Short
                                         stature, also known as dwarfism or growth retardation, refers to a condition in
@@ -962,6 +976,7 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="16">
                                 <span class="ListParagraph_heading">Tall Stature</span>
+                                <img src="{{ asset('img/disorder/Tall Stature .webp') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" style="; font-weight:bold">
                                     <span >Tall stature refers to a condition in which an
                                         individual's height is
@@ -1011,6 +1026,7 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="17">
                                 <span class="ListParagraph_heading">Adrenal insufficiency</span>
+                                <img src="{{ asset('img/disorder/Adrenal insufficiency .avif') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" >
                                     <span >Adrenal insufficiency, also known as Addison's
                                         disease,
@@ -1117,6 +1133,7 @@
                                                                     style=" -aw-import:ignore">&#xa0;</span></p>
                                                             <ol start="18" >
                                                                 <span class="ListParagraph_heading">Incidental adrenal</span>
+                                                                <img src="{{ asset('img/disorder/Incidental adrenal .jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                                                 <li class="ListParagraph" >
                                                                     <span
                                                                         >
@@ -1137,11 +1154,8 @@
                                                                     (MRI). These imaging modalities can reveal adrenal masses or lesions, such as adrenal
                                                                     adenomas, cysts,
                                                                     or even tumors.</span></p>
-                                                            <p class="ListParagraph" ><span
-                                                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                                                            <p class="ListParagraph" ><span
-                                                                    style=" font-weight:bold">Causes
-                                                                    of Incidental adrenals: </span><span>The causes
+                                                                    <br>
+                                                                    <span>The causes
                                                                     of incidental
                                                                     adrenal findings can vary and may include:</span></p>
                                                             <ol type="I" >
@@ -1193,8 +1207,6 @@
                                                                         sites, such as the lungs, breasts, or kidneys.</span>
                                                                 </li>
                                                             </ol>
-                                                            <p ><span
-                                                                    style=" -aw-import:ignore">&#xa0;</span></p>
                                                             <p class="ListParagraph" ><span
                                                                     style=" font-weight:bold">Symptoms of Incidental
                                                                     adrenals: </span><span>Most incidental adrenal
@@ -1236,6 +1248,7 @@
                                                                     style=" -aw-import:spaces">&#xa0;</span></p>
                                                             <ol start="19" >
                                                                 <span class="ListParagraph_heading">Primary hyperaldosteronism</span>
+                                                                <img src="{{ asset('img/disorder/Primary hyperaldosteronism .jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                                                 <li class="ListParagraph" >
                                                                     <span >Primary hyperaldosteronism, also known as
                                                                         Conn's syndrome, is a medical
@@ -1402,6 +1415,7 @@
                                                             <p "><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="20">
                                 <span class="ListParagraph_heading">Phaeochromocytoma and Paraganglioma</span>
+                                <img src="{{ asset('img/disorder/Phaeochromocytoma and Paraganglioma .jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" >
                                     <span > Phaeochromocytoma and
                                         paraganglioma are both rare
@@ -1498,7 +1512,6 @@
                                     </ol>
                                 </li>
                             </ol>
-                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol>
                                 <li class="ListParagraph">
                                     <span style=" font-weight:bold">Sporadic
@@ -1528,6 +1541,7 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="21">
                                 <span class="ListParagraph_heading">Congenital adrenal hyperplasia</span>
+                                <img src="{{ asset('img/disorder/Congenital adrenal hyperplasia .jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" >
                                     <span >Congenital adrenal hyperplasia (CAH) refers to
                                         a group of genetic
@@ -1631,6 +1645,7 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="22">
                                 <span class="ListParagraph_heading">Spontaneous hypoglycaemia</span>
+                                <img src="{{ asset('img/disorder/Spontaneous hypoglycaemia .jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" >
                                     <span >pontaneous hypoglycemia refers to low
                                         blood sugar levels that occur
@@ -1802,6 +1817,7 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="23">
                                 <span class="ListParagraph_heading">Hypopituitarism</span>
+                                <img src="{{ asset('img/disorder/Hypopituitarism .jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" >
                                     <span >Hypopituitarism, also known as pituitary
                                         insufficiency,
@@ -1957,6 +1973,7 @@
                             <p><span style="font-family:'Times New Roman'; -aw-import:ignore">&#xa0;</span></p>
                             <ol start="24">
                                 <span class="ListParagraph_heading">Pituitary tumor</span>
+                                <img src="{{ asset('img/disorder/pituitary tumor.webp') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" >
                                     <span >
                                         A pituitary tumor, also known as a pituitary adenoma, is a noncancerous
@@ -2055,9 +2072,6 @@
                                                                     (noncancerous) and do
                                                                     not spread to other parts of the body.</span>
                                                             </p>
-                                                            <p >
-                                                                <span style=" -aw-import:ignore">&#xa0;</span>
-                                                            </p>
                                                             <p "><span style=" font-weight:bold">Symptoms of Pituitary
                                     Tumour:
                                 </span><span>The symptoms of pituitary tumors can
@@ -2137,6 +2151,7 @@
                             <p class="ListParagraph"><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="25">
                                 <span class="ListParagraph_heading">Hyperprolactinaemia</span>
+                                <img src="{{ asset('img/disorder/Hyperprolactinaemia .jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" >
                                     <span >Hyperprolactinemia is a medical condition
                                         characterized
@@ -2210,8 +2225,6 @@
                                         dysfunction.</span>
                                 </li>
                             </ul>
-                            <p class="ListParagraph" style="margin-left:72pt; "><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
                             <p class="ListParagraph"><span>In
                                     men, the symptoms of hyperprolactinemia may include:</span></p>
                             <ul type="square">
@@ -2229,7 +2242,7 @@
                                     <span>4. Infertility. </span>
                                 </li>
                             </ul>
-                            <p class="ListParagraph"><span>it's
+                            <p class="ListParagraph"><span>It's
                                     important to note that some individuals with hyperprolactinemia may not experience any
                                     noticeable
                                     symptoms, especially if the prolactin levels are only slightly elevated.</span></p>
@@ -2237,6 +2250,7 @@
                             <p class="ListParagraph"><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="26">
                                 <span class="ListParagraph_heading">Prolactinoma</span>
+                                <img src="{{ asset('img/disorder/Prolactinoma .webp') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" >
                                     <span >A
                                         prolactinoma is a benign (noncancerous) tumor of the pituitary gland that results in
@@ -2329,6 +2343,7 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="27">
                                 <span class="ListParagraph_heading">Acromegaly</span>
+                                <img src="{{ asset('img/disorder/Acromegaly.jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" >
                                     <span >Acromegaly is a
                                         rare hormonal disorder that occurs when the pituitary gland produces excessive
@@ -2477,6 +2492,7 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="28">
                                 <span class="ListParagraph_heading">Cranipharyngioma</span>
+                                <img src="{{ asset('img/disorder/Cranipharyngioma.jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" >
                                     <span >Craniopharyngioma is a rare type of benign
                                         (noncancerous) brain tumor
@@ -2539,10 +2555,7 @@
                                     factors or identifiable causes. They are considered sporadic, occurring by chance
                                     without a known
                                     underlying cause.</span>
-                            <p style="margin-left:54pt; "><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                            <p ><span
-                                    style=" font-weight:bold">Symptoms of Cranipharyngioma:
+                            <p ><span style=" font-weight:bold">Symptoms of Cranipharyngioma:
                                 </span><span>The symptoms of craniopharyngioma can
                                     vary depending on the size
                                     and location of the tumor. Common signs and symptoms include:</span></p>
@@ -2593,7 +2606,7 @@
                                         tumor on the hypothalamus and pituitary gland.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" style="margin-left:1rem;">
+                            <p class="ListParagraph">
                                 <span>The treatment of craniopharyngioma typically
                                     involves a
                                     combination of surgical removal, radiation therapy, and hormone replacement therapy to
@@ -2609,6 +2622,7 @@
                             </p>
                             <ol start="29">
                                 <span class="ListParagraph_heading">Diabetes Insipidus</span>
+                                <img src="{{ asset('img/disorder/Diabetes Insipidus .png') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" >
                                     <span >Diabetes insipidus
                                         (DI) is a rare
@@ -2772,6 +2786,7 @@
                             <p class="ListParagraph"><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="30">
                                 <span class="ListParagraph_heading">Cushing’s syndrome</span>
+                                <img src="{{ asset('img/disorder/CushingΓÇÖs syndrome .webp') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" >
                                     <span >Cushing's syndrome, also known as
                                         hypercortisolism, is
@@ -2785,21 +2800,22 @@
                                         response, and stress management.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph"><span style=" font-weight:bold">Causes of Cushing’s
-                                    syndrome:</span><span> Cushing's syndrome can be
+                            <p class="ListParagraph">
+                                <span style=" font-weight:bold">Causes of Cushing’s syndrome:</span>
+                                    <span> Cushing's syndrome can be
                                     caused by various factors,
                                     including:</span></p>
                             <ol>
-                                <li class="ListParagraph" style="margin-left: 1rem; font-weight:bold">
-                                    <span>Excessive cortisol production:</span><span > This can
+                                <li class="ListParagraph">
+                                    <span style=" font-weight:bold">Excessive cortisol production:</span><span > This can
                                         occur due to a
                                         tumor in the adrenal glands (called adrenal Cushing's syndrome) or a tumor in the
                                         pituitary gland
                                         (called Cushing's disease). These tumors can be benign or, in some cases,
                                         cancerous.</span>
                                 </li>
-                                <li class="ListParagraph" style="margin-left: 1rem; font-weight:bold">
-                                    <span>Prolonged use of glucocorticoid medications:</span><span
+                                <li class="ListParagraph">
+                                    <span style=" font-weight:bold">Prolonged use of glucocorticoid medications:</span><span
                                         > Taking high
                                         doses of corticosteroid medications, such as prednisone, for an extended period can
                                         lead to
@@ -2859,6 +2875,7 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="31">
                                 <span class="ListParagraph_heading">Hypercalcemia</span>
+                                <img src="{{ asset('img/disorder/Hypercalcemia.webp') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" >
                                     <span >Hypercalcemia refers to a higher-than-normal level of
                                         calcium in the
@@ -2952,6 +2969,7 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="32">
                                 <span class="ListParagraph_heading">Primary Hyperparathyroidism</span>
+                                <img src="{{ asset('img/disorder/Primary Hyperparathyroidism .jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" >
                                     <span >Primary hyperparathyroidism is a disorder
                                         characterized by the
@@ -3030,10 +3048,7 @@
                                     will develop primary hyperparathyroidism, and the condition can also occur in
                                     individuals without any
                                     known risk factors.</span></p>
-                            <p "><span
-                                                                    style=" -aw-import:ignore">&#xa0;</span></p>
-                                                            <p class="ListParagraph"><span
-                                                                    style=" font-weight:bold">Symptoms of Primary
+                                    <span style=" font-weight:bold">Symptoms of Primary
                                                                     Hyperparathyroidism:
                                                                 </span><span>The symptoms of primary
                                                                     hyperparathyroidism can vary and
@@ -3090,6 +3105,7 @@
                                                                     style=" -aw-import:ignore">&#xa0;</span></p>
                                                             <ol start="33" >
                                                                 <span class="ListParagraph_heading">Familial hypocalciuric hypercalcaemi</span>
+                                                                <img src="{{ asset('img/disorder/Familial hypocalciuric hypercalcaemi .jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                                                 <li class="ListParagraph" >
                                                                     <span >Familial hypocalciuric
                                                                         hypercalcemia (FHH), also known as familial
@@ -3187,6 +3203,7 @@
                                                                     style=" -aw-import:ignore">&#xa0;</span></p>
                                                             <ol start="34" >
                                                                 <span class="ListParagraph_heading">Hypoparathyroidism</span>
+                                                                <img src="{{ asset('img/disorder/Hyperthyreoidism.jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                                                 <li class="ListParagraph" >
                                                                     <span >Hypoparathyroidism is a condition
                                                                         characterized by
@@ -3295,6 +3312,7 @@
                                                                     style=" -aw-import:ignore">&#xa0;</span></p>
                                                             <ol start="35" >
                                                                 <span class="ListParagraph_heading">Delayed puberty</span>
+                                                                <img src="{{ asset('img/disorder/Delayed puberty .jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                                                 <li class="ListParagraph" >
                                                                     <span >Delayed puberty, also known as delayed sexual
                                                                         maturation, refers to a
@@ -3382,6 +3400,7 @@
                                                                     style=" -aw-import:ignore">&#xa0;</span></p>
                                                             <ol start="36" >
                                                                 <span class="ListParagraph_heading">Amenorrhea</span>
+                                                                <img src="{{ asset('img/disorder/Amenorrhea.jpg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                                                 <li class="ListParagraph"
                                                                     >
                                                                     <span
@@ -3672,6 +3691,7 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="37">
                                 <span class="ListParagraph_heading">Male Hypogonadism</span>
+                                <img src="{{ asset('img/disorder/Male Hypogonadism .jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" >
                                     <span >Male hypogonadism refers to a condition in
                                         which the
@@ -3828,6 +3848,7 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="38">
                                 <span class="ListParagraph_heading">Infertility</span>
+                                <img src="{{ asset('img/disorder/Infertility.jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" >
                                     <span >Infertility refers to the inability of a couple to
                                         conceive a pregnancy
@@ -4028,6 +4049,7 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="39">
                                 <span class="ListParagraph_heading">Gynaecomastia</span>
+                                <img src="{{ asset('img/disorder/Gynaecomastia.jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" >
                                     <span >
                                         Gynaecomastia refers to the enlargement of breast tissue in males. It is a common
@@ -4044,9 +4066,8 @@
                                     vary and can include:</span>
                             </p>
                             <ol>
-                                <li class="ListParagraph"
-                                    style="margin-left:50.75pt;  padding-left:3.25pt; ; font-weight:bold">
-                                    <span>1. Hormonal imbalances</span><span >: Gynaecomastia
+                                <li class="ListParagraph" >
+                                    <span style="font-weight:bold">1. Hormonal imbalances</span><span >: Gynaecomastia
                                         often
                                         occurs during
                                         certain periods of hormonal changes, such as during infancy, puberty, and aging.
@@ -4055,9 +4076,8 @@
                                         breast tissue
                                         enlargement.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left:50.75pt;  padding-left:3.25pt; ; font-weight:bold">
-                                    <span>2. Pubertal gynaecomastia:</span><span > It is
+                                <li class="ListParagraph">
+                                    <span style="font-weight:bold">2. Pubertal gynaecomastia:</span><span > It is
                                         relatively
                                         common for boys
                                         to develop temporary gynaecomastia during puberty. Hormonal changes during this time
@@ -4066,15 +4086,14 @@
                                         couple of
                                         years.</span>
                                 </li>
-                                <li class="ListParagraph"
-                                    style="margin-left:50.75pt;  padding-left:3.25pt; ; font-weight:bold">
-                                    <span>3. Medications</span><span >: Certain medications can
+                                <li class="ListParagraph">
+                                    <span style="font-weight:bold">3. Medications</span><span >: Certain medications can
                                         contribute to
                                         gynaecomastia as a side effect. These may include:</span>
                                 </li>
                             </ol>
                             <ul>
-                                <li class="ListParagraph" style="margin-left: 2rem;">
+                                <li class="ListParagraph">
                                     <span style=" font-weight:bold">Hormonal
                                         disorders</span><span>: Conditions such as
                                         hypogonadism, hyperthyroidism, or certain
@@ -4082,13 +4101,13 @@
                                         contribute to
                                         gynaecomastia.</span>
                                 </li>
-                                <li class="ListParagraph" style="margin-left: 2rem;">
+                                <li class="ListParagraph">
                                     <span style=" font-weight:bold">Liver or kidney
                                         disease</span><span>: Dysfunction of the
                                         liver or kidneys can impair hormone
                                         metabolism and lead to hormonal imbalances associated with gynaecomastia.</span>
                                 </li>
-                                <li class="ListParagraph" style="margin-left: 2rem;">
+                                <li class="ListParagraph">
                                     <span style=" font-weight:bold">Obesity</span><span>: Excess
                                         body weight and obesity can result
                                         in increased
