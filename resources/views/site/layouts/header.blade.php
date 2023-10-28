@@ -131,7 +131,7 @@
 
                             <li class="nav-item">
                                 <a href="#" class="nav-link">Extra-curricular
-                                    Activity
+                                    Activities
                                     <i class="fa-solid fa-chevron-down"></i>
                                 </a>
 
@@ -141,7 +141,7 @@
                                         <a href="{{ route('writeup') }}" class="nav-link">Write-Up</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a href="{{ route('recitation') }}" class="nav-link">Recitation</a>
+                                        <a href="{{ route('recitation') }}" class="nav-link">Recitations</a>
                                     </li>
                                     <li class="nav-item">
                                         <a href="{{ route('song') }}" class="nav-link">Song</a>
@@ -153,10 +153,10 @@
                             </li>
 
                             <li class="nav-item">
-                                <a href="{{ route('lecture') }}" class="nav-link ">Lecture</a>
+                                <a href="{{ route('lecture') }}" class="nav-link ">Lectures</a>
                             </li>
                             <li class="nav-item">
-                                <a href="{{ route('seminar') }}" class="nav-link ">Seminar</a>
+                                <a href="{{ route('seminar') }}" class="nav-link ">Seminars</a>
                             </li>
 
 

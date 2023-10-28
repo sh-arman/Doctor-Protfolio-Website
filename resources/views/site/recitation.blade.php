@@ -1,6 +1,6 @@
 @extends('site.layouts.layout')
 
-@section('title', 'Recitation | Dr. M A Halim Khan')
+@section('title', 'Recitations | Dr. M A Halim Khan')
 
 @section('content')
 
@@ -11,7 +11,7 @@
                     <div class="sec-title text-center mb-50">
                         <h3 class="d-flex align-items-center justify-content-center "><span class="tb d-flex"><span
                                     data-aos="fade-left"></span><span data-aos="fade-right"></span></span> Our Portfolio</h3>
-                        <h2>Recitation of Dr. M A Halim Khan</h2>
+                        <h2>Recitations of Dr. M A Halim Khan</h2>
                     </div>
                 </div>
 

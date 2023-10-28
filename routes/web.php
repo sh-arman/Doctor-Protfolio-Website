@@ -14,6 +14,10 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
+
+// Route::get('/test', [Controller::class, 'test']);
+
+
 // Route::get('/', function () {
 //     return view('welcome');
 // });

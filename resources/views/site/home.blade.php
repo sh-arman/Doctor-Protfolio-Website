@@ -17,7 +17,7 @@
                             MD - Endocrinology & Metabolism <br>
                             Trained on Advanced Endocrinology (Singapore) <br>
                             Trained on Advanced Diabetology (Boston, USA) <br>
-                            Assistant Professor of Endocrinology Shaheed Suhrawardy Medical College & Hospital <br>
+                            Associate Professor & Head of the Department of Endocrinology Shaheed Suhrawardy Medical College & Hospital <br>
                             Diabetes, Thyroid & Hormone Specialist
                         </p>
                         <a href="{{ route('about') }}" class="btn v2">Read More</a>
@@ -44,7 +44,8 @@
                             <h3 class="d-flex align-items-center"><span class="tb d-flex"><span
                                         data-aos="fade-left"></span><span data-aos="fade-right"></span></span> About Dr. M A
                                 Halim Khan </h3>
-                            <h2>Assistant Professor of Endocrinology Shaheed Suhrawardy Medical College & Hospital <br>
+                            <h2>Associate Professor & Head of the Department of Endocrinology <br>
+                                Shaheed Suhrawardy Medical College & Hospital <br>
                                 Diabetes, Thyroid & Hormone Specialist</h2>
                             <p>
                                 Dr. M A Halim Khan is an esteemed and highly experienced Endocrinologist with a vast wealth
@@ -68,7 +69,7 @@
                     <div class="sec-title text-center mb-50">
                         <h3 class="d-flex align-items-center justify-content-center text-white"><span
                                 class="tb clr3 d-flex"><span data-aos="fade-left"></span><span
-                                    data-aos="fade-right"></span></span> Dr M A Halim Khan</h3>
+                                    data-aos="fade-right"></span></span> Dr. M A Halim Khan</h3>
                         <h2 class="text-white">Special Treatments</h2>
                     </div>
                 </div>
@@ -658,7 +659,7 @@
                         <h3 class="d-flex align-items-center justify-content-center "><span class="tb d-flex"><span
                                     data-aos="fade-left"></span><span data-aos="fade-right"></span></span> Dr. M A Halim
                         </h3>
-                        <h2>Publication & Journal</h2>
+                        <h2>Publications & Journals</h2>
                     </div>
                 </div>
                 <div class="col-12">

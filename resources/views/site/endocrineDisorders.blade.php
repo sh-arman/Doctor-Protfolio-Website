@@ -24,10 +24,10 @@
     </div>
 
     <style type="text/css">
-        @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Quicksand:wght@300;400;500;600;700&display=swap');
+        /* @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Quicksand:wght@300;400;500;600;700&display=swap'); */
 
         body {
-            font-family: 'DM Sans', sans-serif;
+            font-family: Arial, Helvetica, sans-serif !important;
             font-weight: 400;
             font-size: 16px;
             line-height: 28px;
@@ -36,14 +36,17 @@
         }
 
         .ListParagraph {
+            font-family: Arial, Helvetica, sans-serif !important;
             /* margin-left: 36pt; */
-            font-size: 14pt;
+            /* font-size: 14pt; */
+            line-height: 28px;
         }
 
         .ListParagraph_heading {
+            font-family: Arial, Helvetica, sans-serif !important;
             background: #0463FA;
             color: white;
-            font: bold;
+            font-weight: bold;
             border-radius: 10px;
             margin-top: 1rem;
             margin-bottom: 10px;
@@ -53,10 +56,18 @@
         }
 
         .ListParagraph_sub_heading {
+            font-family: Arial, Helvetica, sans-serif !important;
             /* color: #0463FA; */
             font-weight: bold;
+            line-height: 28px;
             /* font-size: 17pt; */
         }
+        /* .heading_image_one {
+            width: 200px;
+            height: 250px;
+            display:flex;
+            float:right;
+        } */
     </style>
 
     <section class="service-details-pg ">
@@ -180,8 +191,8 @@
                                         other health concerns that may impact pregnancy.</span>
                                 </li>
                                 <li class="ListParagraph">
-                                    <span style="font-family:DM Sans; font-weight:bold">Blood sugar management:
-                                    </span><span>Managing blood sugar levels is
+                                    <span style=" font-weight:bold">Blood sugar management:</span>
+                                    <span>Managing blood sugar levels is
                                         crucial during pregnancy. It
                                         involves monitoring blood glucose regularly, following a healthy and balanced meal
                                         plan, engaging in
@@ -191,7 +202,7 @@
                                         needed.</span>
 
                                 </li>
-                                <p class="ListParagraph"><span style="font-family:DM Sans">Overall, managing diabetes
+                                <p class="ListParagraph"><span >Overall, managing diabetes
                                         during
                                         pregnancy requires a comprehensive approach that includes proper planning, close
                                         monitoring, and ongoing
@@ -203,7 +214,7 @@
                                         for both
                                         themselves and their babies.</span>
                                 </p>
-                                <ol><span style="font-family:DM Sans; ">
+                                <ol><span style=" ">
                                 </ol>
 
                             </ul>
@@ -212,7 +223,7 @@
                             <ol start="5">
                                 <li class="ListParagraph">
                                     <span class="ListParagraph_heading">Hirsutism</span>
-                                    <span style="font-weight:normal">Hirsutism
+                                    <span >Hirsutism
                                         refers to the excessive growth of dark, coarse hair in areas where hair growth is
                                         typically more
                                         prominent in males. In women, hirsutism usually occurs in a pattern similar to that
@@ -239,47 +250,164 @@
                                     help determine
                                     the most appropriate treatment plan.</span></p>
 
+
+
                             <p><span tyle=" -aw-import:ignore">&#xa0;</span></p>
-
-
                             <ol>
                                 <span class="ListParagraph_heading">Hypothyroidism</span>
+                                <img src="{{ asset('img/doc/pic4.jpeg') }}" alt="" style="width: 200px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph">
-                                    Hypothyroidism refers to an underactive thyroid gland,
-                                    which means the
-                                    thyroid does not produce enough thyroid hormones to meet the body's needs. The
-                                    thyroid gland plays a
-                                    crucial role in regulating metabolism and various bodily functions. When
-                                    hypothyroidism occurs
-                                    during pregnancy, it can have significant effects on both the mother and the
-                                    developing baby.
+                                    Hypothyroidism is a medical condition characterized by an underactive thyroid gland, which is a small, butterfly-shaped gland located in the front of the neck. The thyroid gland plays a crucial role in regulating various metabolic processes in the body by producing thyroid hormones, primarily thyroxine (T4) and triiodothyronine (T3). These hormones are essential for maintaining the body's overall energy production and usage, as well as the proper functioning of organs and tissues.
                                 </li>
+
                             </ol>
-                            <p class="ListParagraph">During pregnancy,
-                                hormonal changes can impact thyroid function. The thyroid hormone is essential for the
-                                baby's brain
-                                development, particularly during the first trimester. Therefore, it is crucial to
-                                maintain adequate
-                                thyroid hormone levels throughout pregnancy.
+                            <li>
+                                <span style=" font-weight:bold">1.	Autoimmune thyroiditis (Hashimoto's thyroiditis): </span>
+                                This is the most common cause of hypothyroidism and occurs when the body's immune system mistakenly attacks and damages the thyroid gland.
+                            </li>
+                            <li>
+                                <span style=" font-weight:bold">2.	Surgical removal of the thyroid gland: </span>
+                                If the thyroid gland is partially or completely removed due to conditions like thyroid cancer or severe hyperthyroidism, hypothyroidism can result.
+                            </li>
+                            <li>
+                                <span style=" font-weight:bold">3.	Radiation therapy:  </span>
+                                Radiation treatment for head or neck cancers can affect the thyroid gland's function.
+                            </li>
+                            <li>
+                                <span style=" font-weight:bold">4.	Medications: </span>
+                                Some medications, such as lithium and amiodarone, can interfere with thyroid hormone production.
+                            </li>
+                            <li>
+                                <span style=" font-weight:bold">5.	Iodine deficiency:  </span>
+                                A lack of iodine in the diet can lead to an underactive thyroid because iodine is a crucial component of thyroid hormones.
+                            </li>
+                            <p>
+                                The symptoms of hypothyroidism can vary but often include:
                             </p>
-                            <p class="ListParagraph">It
-                                is important for
-                                pregnant women with hypothyroidism to work closely with their healthcare providers to
-                                ensure proper
-                                monitoring and management of their thyroid function. By maintaining adequate thyroid
-                                hormone levels, the
-                                risks associated with hypothyroidism during pregnancy can be minimized, promoting a
-                                healthy pregnancy
-                                and optimal development for the baby.
+                                <li>
+                                    <span style="font-weight:bold"> •	Fatigue and weakness</span> <br>
+                                    <span style="font-weight:bold"> •	Weight gain</span> <br>
+                                    <span style="font-weight:bold"> •	Cold intolerance</span> <br>
+                                    <span style="font-weight:bold"> •	Dry skin and hair</span> <br>
+                                    <span style="font-weight:bold"> •	Constipation</span> <br>
+                                    <span style="font-weight:bold"> •	Muscle and joint pain</span> <br>
+                                    <span style="font-weight:bold"> •	Depression</span> <br>
+                                    <span style="font-weight:bold"> •	Cognitive impairment</span> <br>
+                                    <span style="font-weight:bold"> •	Slow heart rate</span> <br>
+                                    <span style="font-weight:bold"> •	Irregular menstrual periods (in women)</span> <br>
+                                </li>
+                            <p>
+                                Diagnosis typically involves blood tests to measure the levels of thyroid hormones (T4 and T3) and thyroid-stimulating hormone (TSH). Treatment for hypothyroidism usually involves taking synthetic thyroid hormones (levothyroxine) to replace the deficient hormones and restore normal thyroid function. Once treatment begins, most people with hypothyroidism can lead normal, healthy lives, provided they regularly take their prescribed medication and have their thyroid function monitored by a healthcare professional.
                             </p>
                             {{-- <p class="ListParagraph"><span style=" -aw-import:ignore">&#xa0;</span></p> --}}
+
+
+                            <p><span tyle=" -aw-import:ignore">&#xa0;</span></p>
+                            <ol>
+                                <span class="ListParagraph_heading">Hyperthyroidism</span>
+                                <img src="{{ asset('img/doc/pic2.jpeg') }}" alt="" style="width: 100px;">
+                                <li class="ListParagraph">
+                                    Hyperthyroidism is a medical condition characterized by an overactive thyroid gland, which results in an excessive production of thyroid hormones. The thyroid gland, located in the front of the neck, plays a crucial role in regulating various metabolic processes in the body. Thyroid hormones, primarily thyroxine (T4) and triiodothyronine (T3), influence the body's energy production and usage, as well as the proper functioning of organs and tissues. In hyperthyroidism, the thyroid gland releases an excessive amount of thyroid hormones, leading to an increase in the body's metabolic rate and various symptoms. Common causes of hyperthyroidism include:
+                                </li>
+
+                            </ol>
+                            <li>
+                                <span style=" font-weight:bold">1. Graves' disease: </span>
+                                This autoimmune disorder is the most common cause of hyperthyroidism. It occurs when the immune system produces antibodies that stimulate the thyroid gland to overproduce hormones.
+                            </li>
+                            <li>
+                                <span style=" font-weight:bold">2.	Thyroid nodules or goiter:  </span>
+                                Abnormal growths on the thyroid gland or an enlarged thyroid can lead to excess hormone production.
+                            </li>
+                            <li>
+                                <span style=" font-weight:bold">3.	Thyroiditis:</span>
+                                Inflammation of the thyroid gland, which can be caused by various factors, may temporarily release stored hormones into the bloodstream, resulting in hyperthyroidism.
+                            </li>
+
+                            <p>
+                                The symptoms of hyperthyroidism can vary but often include:
+                            </p>
+                                <li>
+                                    <span style="font-weight:bold"> •	Rapid heart rate and palpitations</span> <br>
+                                    <span style="font-weight:bold"> •	Nervousness and anxiety</span> <br>
+                                    <span style="font-weight:bold"> •	Weight loss despite an increased appetite</span> <br>
+                                    <span style="font-weight:bold"> •	Heat intolerance and excessive sweating</span> <br>
+                                    <span style="font-weight:bold"> •	Tremors or shaky hands</span> <br>
+                                    <span style="font-weight:bold"> •	Muscle weakness</span> <br>
+                                    <span style="font-weight:bold"> •	Difficulty sleeping</span> <br>
+                                    <span style="font-weight:bold"> •	Frequent bowel movements or diarrhea</span> <br>
+                                    <span style="font-weight:bold"> •	Changes in menstrual patterns (in women)</span> <br>
+                                    <span style="font-weight:bold"> •	Bulging of the eyes (in Graves' disease)</span> <br>
+                                </li>
+                            <p>
+                                Diagnosis typically involves blood tests to measure the levels of thyroid hormones (T4 and T3) and thyroid-stimulating hormone (TSH). Additional tests, such as thyroid scans or ultrasounds, may be used to identify the underlying cause of hyperthyroidism.
+                            </p>
+
+
+                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+                            <ol start="11">
+                                <span class="ListParagraph_heading">Thyroid Cancers</span>
+                                <li class="ListParagraph" style="; font-weight:bold">
+                                    <span >Thyroid cancer refers to the abnormal growth of cells
+                                        in
+                                        the thyroid
+                                        gland, a butterfly-shaped gland located in the front of the neck. It is a relatively
+                                        rare form of
+                                        cancer, but its incidence has been increasing in recent years. There are several
+                                        types of thyroid
+                                        cancer, each with distinct characteristics and treatment approaches. Here are some
+                                        key points about
+                                        thyroid cancers:</span>
+                                </li>
+                            </ol>
+                            <ul>
+                                <li class="ListParagraph">
+                                    <span style=" font-weight:bold">Papillary
+                                        Carcinoma</span><span>: This is the most
+                                        common type, accounting for about 80% of
+                                        thyroid cancers. It typically has a good prognosis and can occur at any age.</span>
+                                </li>
+                                <li class="ListParagraph">
+                                    <span style=" font-weight:bold">Follicular
+                                        Carcinoma:</span><span> It is the second most
+                                        common type and tends to occur in older
+                                        individuals. It has a good prognosis if detected early.</span>
+                                </li>
+                                <li class="ListParagraph">
+                                    <span style=" font-weight:bold">Medullary
+                                        Carcinoma:</span><span> This type arises from
+                                        the C cells in the thyroid and accounts
+                                        for about 4% of thyroid cancers. It can be hereditary in some cases.</span>
+                                </li>
+                                <li class="ListParagraph">
+                                    <span style=" font-weight:bold">Anaplastic Carcinoma:
+                                    </span><span>This is a rare but aggressive form
+                                        of thyroid cancer that
+                                        tends to occur in older individuals. It has a poorer prognosis compared to other
+                                        types.</span>
+                                </li>
+                                <li class="ListParagraph">
+                                    <span style=" font-weight:bold">Thyroid
+                                        Lymphoma:</span><span> This is a rare form of
+                                        thyroid cancer that develops from
+                                        lymphocytes in the thyroid gland.</span>
+                                </li>
+                            </ul>
+                            <p class="ListParagraph"><span>Regular check-ups,
+                                    self-examination of the
+                                    neck, and prompt medical attention for any unusual symptoms or changes can help in the
+                                    early detection
+                                    and successful treatment of thyroid cancer. It's important to consult with healthcare
+                                    professionals for
+                                    proper evaluation, diagnosis, and personalized management strategies.</span>
+                            </p>
 
 
                             <p><span tyle=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="4">
                                 <span class="ListParagraph_heading">Polycystic ovary syndrome</span>
                                 <li class="ListParagraph">
-                                    <span style="font-weight:normal">Polycystic
+                                    <span >Polycystic
                                         ovary syndrome
                                         (PCOS) is a common hormonal disorder that affects women of reproductive age. It is
                                         characterized by
@@ -380,7 +508,7 @@
                             <ol start="6">
                                 <li class="ListParagraph">
                                     <span class="ListParagraph_heading">Postmenopausal Syndrome</span>
-                                    <span style="font-weight:normal">Postmenopausal syndrome, also known as
+                                    <span >Postmenopausal syndrome, also known as
                                         postmenopause, refers to a range
                                         of symptoms experienced by women after they have gone through menopause. During
                                         menopause, the
@@ -408,7 +536,7 @@
                             <ol start="7">
                                 <span class="ListParagraph_heading">Hormone &amp; Bodyache:</span>
                                 <li class="ListParagraph">
-                                    <span style="font-weight:normal">Hormones play a significant role in regulating
+                                    <span >Hormones play a significant role in regulating
                                         various bodily functions,
                                         including pain perception and the body's response to pain. Hormonal imbalances can
                                         sometimes
@@ -469,7 +597,7 @@
                             <ol start="8">
                                 <li class="ListParagraph">
                                     <span class="ListParagraph_heading">Burning Sensation of Limbs</span>
-                                    <span style="font-weight:normal">A burning sensation in the limbs, also known as
+                                    <span >A burning sensation in the limbs, also known as
                                         paresthesia, refers to an
                                         abnormal sensation of heat, tingling, or discomfort in the arms, legs, hands, or
                                         feet. This
@@ -542,7 +670,7 @@
                             <ol start="9">
                                 <span class="ListParagraph_heading">Polyuria</span>
                                 <li class="ListParagraph">
-                                    <span style="font-weight:normal">Polyuria, which
+                                    <span >Polyuria, which
                                         refers to excessive urination or increased urine output, is a symptom that can
                                         indicate an
                                         underlying health issue. It is characterized by the production and passage of larger
@@ -567,7 +695,7 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="10">
                                 <span class="ListParagraph_heading">Obesity</span>
-                                <span style="font-weight:normal">Obesity is a medical condition characterized by an
+                                <span >Obesity is a medical condition characterized by an
                                     excess accumulation of
                                     body fat that has negative effects on health. It is typically determined by
                                     measuring body mass
@@ -608,68 +736,15 @@
                                     person's health or
                                     worth. The focus should be on promoting overall health, well-being, and body positivity,
                                     rather than
-                                    solely on weight or appearance.</span></p>
-                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
-                            <ol start="11">
-                                <span class="ListParagraph_heading">Thyroid Cancers</span>
-                                <li class="ListParagraph" style=" font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">Thyroid cancer refers to the abnormal growth of cells
-                                        in
-                                        the thyroid
-                                        gland, a butterfly-shaped gland located in the front of the neck. It is a relatively
-                                        rare form of
-                                        cancer, but its incidence has been increasing in recent years. There are several
-                                        types of thyroid
-                                        cancer, each with distinct characteristics and treatment approaches. Here are some
-                                        key points about
-                                        thyroid cancers:</span>
-                                </li>
-                            </ol>
-                            <ul>
-                                <li class="ListParagraph">
-                                    <span style=" font-weight:bold">Papillary
-                                        Carcinoma</span><span>: This is the most
-                                        common type, accounting for about 80% of
-                                        thyroid cancers. It typically has a good prognosis and can occur at any age.</span>
-                                </li>
-                                <li class="ListParagraph">
-                                    <span style=" font-weight:bold">Follicular
-                                        Carcinoma:</span><span> It is the second most
-                                        common type and tends to occur in older
-                                        individuals. It has a good prognosis if detected early.</span>
-                                </li>
-                                <li class="ListParagraph">
-                                    <span style=" font-weight:bold">Medullary
-                                        Carcinoma:</span><span> This type arises from
-                                        the C cells in the thyroid and accounts
-                                        for about 4% of thyroid cancers. It can be hereditary in some cases.</span>
-                                </li>
-                                <li class="ListParagraph">
-                                    <span style=" font-weight:bold">Anaplastic Carcinoma:
-                                    </span><span>This is a rare but aggressive form
-                                        of thyroid cancer that
-                                        tends to occur in older individuals. It has a poorer prognosis compared to other
-                                        types.</span>
-                                </li>
-                                <li class="ListParagraph">
-                                    <span style=" font-weight:bold">Thyroid
-                                        Lymphoma:</span><span> This is a rare form of
-                                        thyroid cancer that develops from
-                                        lymphocytes in the thyroid gland.</span>
-                                </li>
-                            </ul>
-                            <p class="ListParagraph"><span>Regular check-ups,
-                                    self-examination of the
-                                    neck, and prompt medical attention for any unusual symptoms or changes can help in the
-                                    early detection
-                                    and successful treatment of thyroid cancer. It's important to consult with healthcare
-                                    professionals for
-                                    proper evaluation, diagnosis, and personalized management strategies.</span></p>
+                                    solely on weight or appearance.</span>
+                            </p>
+
+
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="12">
                                 <span class="ListParagraph_heading">Cholesterol disorders</span>
-                                <li class="ListParagraph" style=" font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">Cholesterol disorders refer to abnormal levels
+                                <li class="ListParagraph" style="; font-weight:bold">
+                                    <span >Cholesterol disorders refer to abnormal levels
                                         of
                                         cholesterol in the
                                         blood, which can have implications for cardiovascular health. Cholesterol is a waxy,
@@ -723,8 +798,8 @@
                             </p>
                             <ol start="13">
                                 <span class="ListParagraph_heading">Fatty liver</span>
-                                <li class="ListParagraph" style=" font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">Fatty liver, also known as hepatic steatosis, is a
+                                <li class="ListParagraph" style="; font-weight:bold">
+                                    <span >Fatty liver, also known as hepatic steatosis, is a
                                         condition
                                         characterized by the accumulation of excess fat in the liver cells. This build-up of
                                         fat can occur
@@ -766,8 +841,8 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="14">
                                 <span class="ListParagraph_heading">Metabolic disorders</span>
-                                <li class="ListParagraph" style=" font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">Metabolic disorders, also known as metabolic
+                                <li class="ListParagraph" style="; font-weight:bold">
+                                    <span >Metabolic disorders, also known as metabolic
                                         diseases or
                                         metabolic
                                         syndromes, refer to a group of medical conditions characterized by abnormalities in
@@ -832,8 +907,8 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="15">
                                 <span class="ListParagraph_heading">Short Stature</span>
-                                <li class="ListParagraph" style=" font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">Short
+                                <li class="ListParagraph" style="; font-weight:bold">
+                                    <span >Short
                                         stature, also known as dwarfism or growth retardation, refers to a condition in
                                         which an
                                         individual's height is significantly below the average height for their age and sex.
@@ -887,8 +962,8 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="16">
                                 <span class="ListParagraph_heading">Tall Stature</span>
-                                <li class="ListParagraph" style=" font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">Tall stature refers to a condition in which an
+                                <li class="ListParagraph" style="; font-weight:bold">
+                                    <span >Tall stature refers to a condition in which an
                                         individual's height is
                                         significantly above the average height for their age and sex. It is determined by
                                         comparing the
@@ -936,8 +1011,8 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="17">
                                 <span class="ListParagraph_heading">Adrenal insufficiency</span>
-                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">Adrenal insufficiency, also known as Addison's
+                                <li class="ListParagraph" >
+                                    <span >Adrenal insufficiency, also known as Addison's
                                         disease,
                                         is a rare
                                         disorder characterized by the inadequate production of hormones by the adrenal
@@ -975,7 +1050,7 @@
                                                                         glands.</span>
                                                                 </li>
                                                             </ol>
-                                                            <p class="ListParagraph" style="margin-left:108pt; line-height:115%; font-size:14pt"><span
+                                                            <p class="ListParagraph" style="margin-left:108pt; "><span
                                                                     style=" -aw-import:ignore">&#xa0;</span></p>
                                                             <ol  >
                                                                 <li class="ListParagraph">
@@ -1042,9 +1117,9 @@
                                                                     style=" -aw-import:ignore">&#xa0;</span></p>
                                                             <ol start="18" >
                                                                 <span class="ListParagraph_heading">Incidental adrenal</span>
-                                                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                                                <li class="ListParagraph" >
                                                                     <span
-                                                                        style="font-weight:normal">
+                                                                        >
                                                                         Incidental adrenal refers to the discovery or detection of an adrenal gland
                                                                         abnormality or finding
                                                                         that is unrelated to the reason for medical evaluation. It means that an abnormality
@@ -1157,12 +1232,12 @@
                                                                     </span>
                                                                 </li>
                                                             </ol>
-                                                            <p class="ListParagraph" style="margin-left:108pt; line-height:115%; font-size:14pt"><span
+                                                            <p class="ListParagraph" style="margin-left:108pt; "><span
                                                                     style=" -aw-import:spaces">&#xa0;</span></p>
                                                             <ol start="19" >
                                                                 <span class="ListParagraph_heading">Primary hyperaldosteronism</span>
-                                                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                                                    <span style="font-weight:normal">Primary hyperaldosteronism, also known as
+                                                                <li class="ListParagraph" >
+                                                                    <span >Primary hyperaldosteronism, also known as
                                                                         Conn's syndrome, is a medical
                                                                         condition characterized by the excessive production of aldosterone hormone by the
                                                                         adrenal glands.
@@ -1327,8 +1402,8 @@
                                                             <p "><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="20">
                                 <span class="ListParagraph_heading">Phaeochromocytoma and Paraganglioma</span>
-                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal"> Phaeochromocytoma and
+                                <li class="ListParagraph" >
+                                    <span > Phaeochromocytoma and
                                         paraganglioma are both rare
                                         tumors that arise from
                                         specialized cells called chromaffin cells. These tumors can develop in various
@@ -1453,8 +1528,8 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="21">
                                 <span class="ListParagraph_heading">Congenital adrenal hyperplasia</span>
-                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">Congenital adrenal hyperplasia (CAH) refers to
+                                <li class="ListParagraph" >
+                                    <span >Congenital adrenal hyperplasia (CAH) refers to
                                         a group of genetic
                                         disorders that affect the adrenal glands, which are small glands located on top of
                                         the kidneys.
@@ -1556,8 +1631,8 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="22">
                                 <span class="ListParagraph_heading">Spontaneous hypoglycaemia</span>
-                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">pontaneous hypoglycemia refers to low
+                                <li class="ListParagraph" >
+                                    <span >pontaneous hypoglycemia refers to low
                                         blood sugar levels that occur
                                         without any apparent external cause or trigger. Hypoglycemia is defined as a blood
                                         glucose level
@@ -1654,8 +1729,7 @@
                                     involves addressing the underlying condition while ensuring adequate blood glucose
                                     levels to prevent
                                     complications and alleviate symptoms.</span></p>
-                            <p class="ListParagraph"><span style=" -aw-import:ignore">&#xa0;</span></p>
-                            <p class="ListParagraph"><span style=" font-weight:bold">symptoms of Spontaneous
+                            <p class="ListParagraph"><span style=" font-weight:bold">Symptoms of Spontaneous
                                     hypoglycaemia:
                                 </span><span>The symptoms of spontaneous
                                     hypoglycemia, which refers to
@@ -1728,8 +1802,8 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="23">
                                 <span class="ListParagraph_heading">Hypopituitarism</span>
-                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">Hypopituitarism, also known as pituitary
+                                <li class="ListParagraph" >
+                                    <span >Hypopituitarism, also known as pituitary
                                         insufficiency,
                                         is a condition
                                         characterized by inadequate functioning of the pituitary gland, a small gland
@@ -1740,8 +1814,6 @@
                                         body.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph"><span style=" font-weight:bold; -aw-import:ignore">&#xa0;</span>
-                            </p>
                             <p class="ListParagraph"><span style=" font-weight:bold">Causes
                                     of Hypopituitarism:</span><span> Hypopituitarism
                                     can result from
@@ -1801,8 +1873,6 @@
                                         insufficiency.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" style="margin-left:108pt; line-height:115%; font-size:14pt"><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
                             <p class="ListParagraph"><span style=" font-weight:bold">Symptoms of
                                     Hypopituitarism:</span><span> Hypopituitarism
                                     refers to inadequate functioning of the pituitary
@@ -1812,7 +1882,6 @@
                                     are deficient and
                                     to what extent. Here are some common symptoms associated with hypopituitarism:</span>
                             </p>
-                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol type="I">
                                 <li class="ListParagraph">
                                     <span style="font-weight:bold">Fatigue and Weakness: </span>Individuals with
@@ -1887,9 +1956,9 @@
                             </ol>
                             <p><span style="font-family:'Times New Roman'; -aw-import:ignore">&#xa0;</span></p>
                             <ol start="24">
-                                <span class="ListParagraph_heading">Hypopituitarism</span>
-                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">
+                                <span class="ListParagraph_heading">Pituitary tumor</span>
+                                <li class="ListParagraph" >
+                                    <span >
                                         A pituitary tumor, also known as a pituitary adenoma, is a noncancerous
                                         (benign) or, less commonly, cancerous (malignant) growth that develops in the
                                         pituitary gland. The
@@ -2068,8 +2137,8 @@
                             <p class="ListParagraph"><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="25">
                                 <span class="ListParagraph_heading">Hyperprolactinaemia</span>
-                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">Hyperprolactinemia is a medical condition
+                                <li class="ListParagraph" >
+                                    <span >Hyperprolactinemia is a medical condition
                                         characterized
                                         by
                                         higher-than-normal levels of prolactin, a hormone produced by the pituitary gland.
@@ -2141,7 +2210,7 @@
                                         dysfunction.</span>
                                 </li>
                             </ul>
-                            <p class="ListParagraph" style="margin-left:72pt; line-height:115%; font-size:14pt"><span
+                            <p class="ListParagraph" style="margin-left:72pt; "><span
                                     style=" -aw-import:ignore">&#xa0;</span></p>
                             <p class="ListParagraph"><span>In
                                     men, the symptoms of hyperprolactinemia may include:</span></p>
@@ -2168,8 +2237,8 @@
                             <p class="ListParagraph"><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="26">
                                 <span class="ListParagraph_heading">Prolactinoma</span>
-                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">A
+                                <li class="ListParagraph" >
+                                    <span >A
                                         prolactinoma is a benign (noncancerous) tumor of the pituitary gland that results in
                                         the excessive
                                         production of prolactin, a hormone responsible for stimulating breast milk
@@ -2260,8 +2329,8 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="27">
                                 <span class="ListParagraph_heading">Acromegaly</span>
-                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">Acromegaly is a
+                                <li class="ListParagraph" >
+                                    <span >Acromegaly is a
                                         rare hormonal disorder that occurs when the pituitary gland produces excessive
                                         amounts of growth
                                         hormone (GH) in adulthood. This excess GH causes the bones, tissues, and organs in
@@ -2277,7 +2346,6 @@
                                     responsible for regulating growth and metabolism. The tumor leads to uncontrolled
                                     production of growth
                                     hormone, resulting in elevated levels in the bloodstream.</span></p>
-                            <p class="ListParagraph"><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <p class="ListParagraph"><span style=" font-weight:bold">Causes of Acromegaly:
                                 </span><span>The primary cause of acromegaly is the
                                     presence of a noncancerous
@@ -2338,7 +2406,7 @@
 
                             <ol type="I">
                                 <li class="ListParagraph"
-                                    style="margin-left:23pt; line-height:115%; padding-left:13pt;  font-size:14pt">
+                                    style="margin-left:23pt;  padding-left:13pt; ">
                                     <span style="font-weight:bold">Enlargement of the Hands and Feet</span><span>: The
                                         bones and soft
                                         tissues in the hands and feet gradually enlarge, causing them to become larger and
@@ -2347,7 +2415,7 @@
                                         shoes.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:23pt; line-height:115%; padding-left:13pt;  font-size:14pt">
+                                    style="margin-left:23pt;  padding-left:13pt; ">
                                     <span style="font-weight:bold">Facial Changes:</span><span> The facial features
                                         gradually change due to
                                         the growth of bones and soft tissues. Common changes include a protruding jaw
@@ -2355,7 +2423,7 @@
                                         enlarged nose, thickened lips, and a protruding brow.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:23pt; line-height:115%; padding-left:13pt;  font-size:14pt">
+                                    style="margin-left:23pt;  padding-left:13pt; ">
                                     <span style="font-weight:bold">Enlarged Organs:</span><span> Internal organs, such as
                                         the heart, liver,
                                         and kidneys, can also enlarge, leading to complications such as heart disease, high
@@ -2363,19 +2431,19 @@
                                         and kidney problems.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:23pt; line-height:115%; padding-left:13pt;  font-size:14pt">
+                                    style="margin-left:23pt;  padding-left:13pt; ">
                                     <span style="font-weight:bold">Soft Tissue Swelling</span><span>: The soft tissues of
                                         the body,
                                         including the tongue, lips, and nose, can become swollen and thicker.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:23pt; line-height:115%; padding-left:13pt;  font-size:14pt">
+                                    style="margin-left:23pt;  padding-left:13pt; ">
                                     <span style="font-weight:bold">Joint Pain and Limited Mobility:</span><span>
                                         Enlargement of the bones
                                         and tissues can lead to joint pain, stiffness, and reduced mobility.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:23pt; line-height:115%; padding-left:13pt;  font-size:14pt">
+                                    style="margin-left:23pt;  padding-left:13pt; ">
                                     <span style="font-weight:bold">Carpal Tunnel Syndrome:</span><span> Increased pressure
                                         on the nerves can
                                         cause carpal tunnel syndrome, resulting in numbness, tingling, and weakness in the
@@ -2383,7 +2451,7 @@
                                         fingers.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:23pt; line-height:115%; padding-left:13pt;  font-size:14pt">
+                                    style="margin-left:23pt;  padding-left:13pt; ">
                                     <span style="font-weight:bold">Changes in Facial Appearance:</span><span> Over time,
                                         acromegaly can
                                         alter the appearance of the face, resulting in a more coarse, rough, or "square"
@@ -2391,7 +2459,7 @@
                                         appearance.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:23pt; line-height:115%; padding-left:13pt;  font-size:14pt">
+                                    style="margin-left:23pt;  padding-left:13pt; ">
                                     <span style="font-weight:bold">Sleep Apnea:</span><span> The enlargement of tissues in
                                         the throat and
                                         airway can lead to sleep apnea, a condition characterized by interrupted breathing
@@ -2409,8 +2477,8 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="28">
                                 <span class="ListParagraph_heading">Cranipharyngioma</span>
-                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">Craniopharyngioma is a rare type of benign
+                                <li class="ListParagraph" >
+                                    <span >Craniopharyngioma is a rare type of benign
                                         (noncancerous) brain tumor
                                         that develops near the pituitary gland, a small gland located at the base of the
                                         brain.
@@ -2465,16 +2533,15 @@
                                         meaning they develop without any known genetic predisposition or family
                                         history.</span>
                                 </li>
-                            </ol>
-                            <p style="margin-left:54pt; line-height:115%; font-size:14pt"><span>It's
+                            </ol><span>It's
                                     important to note that the majority of craniopharyngiomas are not associated with any
                                     specific risk
                                     factors or identifiable causes. They are considered sporadic, occurring by chance
                                     without a known
-                                    underlying cause.</span></p>
-                            <p style="margin-left:54pt; line-height:115%; font-size:14pt"><span
+                                    underlying cause.</span>
+                            <p style="margin-left:54pt; "><span
                                     style=" -aw-import:ignore">&#xa0;</span></p>
-                            <p style="margin-left:54pt; line-height:115%; font-size:14pt"><span
+                            <p ><span
                                     style=" font-weight:bold">Symptoms of Cranipharyngioma:
                                 </span><span>The symptoms of craniopharyngioma can
                                     vary depending on the size
@@ -2523,7 +2590,7 @@
                                         individuals may
                                         experience increased thirst (polydipsia) and increased urination (polyuria) due to
                                         the impact of the
-                                        tumor on the hypothalamus and pituitary gland.</span><span>              </span>
+                                        tumor on the hypothalamus and pituitary gland.</span>
                                 </li>
                             </ol>
                             <p class="ListParagraph" style="margin-left:1rem;">
@@ -2542,8 +2609,8 @@
                             </p>
                             <ol start="29">
                                 <span class="ListParagraph_heading">Diabetes Insipidus</span>
-                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">Diabetes insipidus
+                                <li class="ListParagraph" >
+                                    <span >Diabetes insipidus
                                         (DI) is a rare
                                         disorder that affects the regulation of water balance in the body. It is
                                         characterized by excessive
@@ -2579,8 +2646,6 @@
                                         life.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph" style="margin-left:72pt; line-height:115%; font-size:14pt"><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
 
                             <p class="ListParagraph"><span style=" font-weight:bold">Causes of Diabetes
                                     Insipidus:</span><span> Diabetes insipidus is a
@@ -2657,7 +2722,6 @@
                                     severity of the condition. The main symptom is excessive thirst and excessive urination,
                                     but here are
                                     some common signs and symptoms:</span></p>
-                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol type="I">
                                 <li class="ListParagraph">
                                     <span style="font-weight:bold">Polydipsia (excessive thirst):</span><span> People with
@@ -2699,8 +2763,6 @@
                                         muscle cramps, weakness, and abnormal heart rhythms</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph"><span style=" font-weight:bold; -aw-import:ignore">&#xa0;</span>
-                            </p>
                             <p class="ListParagraph"><span>It's important to
                                     note that these symptoms may
                                     also be present in
@@ -2710,8 +2772,8 @@
                             <p class="ListParagraph"><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="30">
                                 <span class="ListParagraph_heading">Cushing’s syndrome</span>
-                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">Cushing's syndrome, also known as
+                                <li class="ListParagraph" >
+                                    <span >Cushing's syndrome, also known as
                                         hypercortisolism, is
                                         a rare hormonal
                                         disorder characterized by an excessive and prolonged exposure to high levels of the
@@ -2729,7 +2791,7 @@
                                     including:</span></p>
                             <ol>
                                 <li class="ListParagraph" style="margin-left: 1rem; font-weight:bold">
-                                    <span>Excessive cortisol production:</span><span style="font-weight:normal"> This can
+                                    <span>Excessive cortisol production:</span><span > This can
                                         occur due to a
                                         tumor in the adrenal glands (called adrenal Cushing's syndrome) or a tumor in the
                                         pituitary gland
@@ -2738,7 +2800,7 @@
                                 </li>
                                 <li class="ListParagraph" style="margin-left: 1rem; font-weight:bold">
                                     <span>Prolonged use of glucocorticoid medications:</span><span
-                                        style="font-weight:normal"> Taking high
+                                        > Taking high
                                         doses of corticosteroid medications, such as prednisone, for an extended period can
                                         lead to
                                         Cushing's syndrome. This is known as exogenous or iatrogenic Cushing's
@@ -2797,8 +2859,8 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="31">
                                 <span class="ListParagraph_heading">Hypercalcemia</span>
-                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">Hypercalcemia refers to a higher-than-normal level of
+                                <li class="ListParagraph" >
+                                    <span >Hypercalcemia refers to a higher-than-normal level of
                                         calcium in the
                                         blood. Calcium is an essential mineral that plays a vital role in various bodily
                                         functions,
@@ -2890,8 +2952,8 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="32">
                                 <span class="ListParagraph_heading">Primary Hyperparathyroidism</span>
-                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">Primary hyperparathyroidism is a disorder
+                                <li class="ListParagraph" >
+                                    <span >Primary hyperparathyroidism is a disorder
                                         characterized by the
                                         overactivity of one or more of the parathyroid glands, resulting in excessive
                                         production of
@@ -3028,8 +3090,8 @@
                                                                     style=" -aw-import:ignore">&#xa0;</span></p>
                                                             <ol start="33" >
                                                                 <span class="ListParagraph_heading">Familial hypocalciuric hypercalcaemi</span>
-                                                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                                                    <span style="font-weight:normal">: Familial hypocalciuric
+                                                                <li class="ListParagraph" >
+                                                                    <span >Familial hypocalciuric
                                                                         hypercalcemia (FHH), also known as familial
                                                                         benign hypercalcemia, is a rare genetic disorder that affects the regulation of
                                                                         calcium levels in
@@ -3045,9 +3107,6 @@
                                                                     levels of calcium
                                                                     in their blood, but they do not typically experience the symptoms associated with
                                                                     hypercalcemia.</span>
-                                                            </p>
-                                                            <p class="ListParagraph" ><span
-                                                                    style=" font-weight:bold; -aw-import:ignore">&#xa0;</span>
                                                             </p>
                                                             <p class="ListParagraph" ><span
                                                                     style=" font-weight:bold">Causes of Familial
@@ -3117,8 +3176,6 @@
                                                                         present.</span>
                                                                 </li>
                                                             </ol>
-                                                            <p class="ListParagraph" style="margin-left:72pt; line-height:115%; font-size:14pt"><span
-                                                                    style=" -aw-import:ignore">&#xa0;</span></p>
                                                             <p class="ListParagraph" ><span>It's
                                                                     important to note
                                                                     that the symptoms of FHH are usually mild and non-specific, and they can vary from
@@ -3130,8 +3187,8 @@
                                                                     style=" -aw-import:ignore">&#xa0;</span></p>
                                                             <ol start="34" >
                                                                 <span class="ListParagraph_heading">Hypoparathyroidism</span>
-                                                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                                                    <span style="font-weight:normal">Hypoparathyroidism is a condition
+                                                                <li class="ListParagraph" >
+                                                                    <span >Hypoparathyroidism is a condition
                                                                         characterized by
                                                                         insufficient
                                                                         production or inadequate function of parathyroid hormone (PTH). PTH is a hormone
@@ -3238,8 +3295,8 @@
                                                                     style=" -aw-import:ignore">&#xa0;</span></p>
                                                             <ol start="35" >
                                                                 <span class="ListParagraph_heading">Delayed puberty</span>
-                                                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                                                    <span style="font-weight:normal">Delayed puberty, also known as delayed sexual
+                                                                <li class="ListParagraph" >
+                                                                    <span >Delayed puberty, also known as delayed sexual
                                                                         maturation, refers to a
                                                                         condition in which the physical and sexual development of an individual is
                                                                         significantly slower than
@@ -3248,8 +3305,6 @@
                                                                         begin by the expected age.</span>
                                                                 </li>
                                                             </ol>
-                                                            <p class="ListParagraph" ><span
-                                                                    style=" -aw-import:ignore">&#xa0;</span></p>
                                                             <p class="ListParagraph" ><span>Puberty is a complex
                                                                     process that involves the
                                                                     maturation of the
@@ -3260,8 +3315,6 @@
                                                                     from the hypothalamus and pituitary gland, which stimulate the production of sex
                                                                     hormones, such as
                                                                     estrogen and testosterone.</span></p>
-                                                            <p class="ListParagraph" ><span
-                                                                    style=" -aw-import:ignore">&#xa0;</span></p>
                                                             <p class="ListParagraph" ><span
                                                                     style=" font-weight:bold">Causes of Delayed puberty:
                                                                 </span><span>Delayed puberty can have various
@@ -3330,9 +3383,9 @@
                                                             <ol start="36" >
                                                                 <span class="ListParagraph_heading">Amenorrhea</span>
                                                                 <li class="ListParagraph"
-                                                                    style="line-height:115%;  font-size:14pt; font-weight:bold">
+                                                                    >
                                                                     <span
-                                                                        style="font-weight:normal">Amenorrhea is a medical term used to describe the
+                                                                        >Amenorrhea is a medical term used to describe the
                                                                         absence or cessation of
                                                                         menstrual periods in females of reproductive age. It is not a disease itself but
                                                                         rather a symptom or
@@ -3384,7 +3437,7 @@
                                                             <ol type="I" >
                                                                 <li class="ListParagraph"
                                                                     style="font-weight:bold">
-                                                                    <span>Pregnancy:</span><span style="font-weight:normal"> The most common cause of
+                                                                    <span>Pregnancy:</span><span > The most common cause of
                                                                         amenorrhea is
                                                                         pregnancy. Once a woman becomes pregnant, her menstrual cycles cease until after
                                                                         childbirth and the
@@ -3619,8 +3672,8 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="37">
                                 <span class="ListParagraph_heading">Male Hypogonadism</span>
-                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">Male hypogonadism refers to a condition in
+                                <li class="ListParagraph" >
+                                    <span >Male hypogonadism refers to a condition in
                                         which the
                                         male testes do not
                                         produce sufficient amounts of testosterone, the primary male sex hormone. It can
@@ -3676,13 +3729,8 @@
                                         hypogonadism.</span>
                                 </li>
                             </ul>
-                            <p style="margin-left:54pt; line-height:115%; font-size:14pt"><span
-                                    style=" -aw-import:ignore">&#xa0;</span></p>
                             <p class="ListParagraph" style="margin-left: 2rem;">
-                                <span style="-aw-import:ignore">
-                                    <span
-                                        style="width:8.25pt; font:7pt 'DM Sans'; display:inline-block; -aw-import:spaces">
-                                    </span></span><span style=" font-weight:bold">2. Secondary
+                                <span style=" font-weight:bold">2. Secondary
                                     Hypogonadism
                                     (Hypothalamic-Pituitary Hypogonadism): </span><span>This type of
                                     hypogonadism occurs when there is a problem with the hypothalamus or pituitary gland,
@@ -3727,49 +3775,48 @@
                                     can include:</span></p>
                             <ul>
                                 <li class="ListParagraph"
-                                    style="margin-left:28.98pt; line-height:115%; padding-left:7.02pt; font-family:serif; font-size:14pt; -aw-font-family:'Symbol'; -aw-font-weight:normal; -aw-number-format:''">
+                                    style="margin-left:28.98pt;  padding-left:7.02pt; ; -aw-font-family:'Symbol'; -aw-font-weight:normal; -aw-number-format:''">
                                     <span>1. Delayed or incomplete sexual development,
                                         including reduced
                                         penis and testes size, lack of facial or body hair growth, and delayed voice
                                         deepening.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:28.98pt; line-height:115%; padding-left:7.02pt; font-family:serif; font-size:14pt; -aw-font-family:'Symbol'; -aw-font-weight:normal; -aw-number-format:''">
+                                    style="margin-left:28.98pt;  padding-left:7.02pt; ; -aw-font-family:'Symbol'; -aw-font-weight:normal; -aw-number-format:''">
                                     <span>2. Erectile dysfunction or reduced libido
                                         (sex drive).</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:28.98pt; line-height:115%; padding-left:7.02pt; font-family:serif; font-size:14pt; -aw-font-family:'Symbol'; -aw-font-weight:normal; -aw-number-format:''">
+                                    style="margin-left:28.98pt;  padding-left:7.02pt; ; -aw-font-family:'Symbol'; -aw-font-weight:normal; -aw-number-format:''">
                                     <span>3. Fatigue, decreased energy levels, or lack
                                         of
                                         motivation.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:28.98pt; line-height:115%; padding-left:7.02pt; font-family:serif; font-size:14pt; -aw-font-family:'Symbol'; -aw-font-weight:normal; -aw-number-format:''">
+                                    style="margin-left:28.98pt;  padding-left:7.02pt; ; -aw-font-family:'Symbol'; -aw-font-weight:normal; -aw-number-format:''">
                                     <span>4. Mood changes, such as depression,
                                         irritability, or decreased
                                         concentration.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:28.98pt; line-height:115%; padding-left:7.02pt; font-family:serif; font-size:14pt; -aw-font-family:'Symbol'; -aw-font-weight:normal; -aw-number-format:''">
+                                    style="margin-left:28.98pt;  padding-left:7.02pt; ; -aw-font-family:'Symbol'; -aw-font-weight:normal; -aw-number-format:''">
                                     <span>5. Decreased muscle mass and strength.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:28.98pt; line-height:115%; padding-left:7.02pt; font-family:serif; font-size:14pt; -aw-font-family:'Symbol'; -aw-font-weight:normal; -aw-number-format:''">
+                                    style="margin-left:28.98pt;  padding-left:7.02pt; ; -aw-font-family:'Symbol'; -aw-font-weight:normal; -aw-number-format:''">
                                     <span>6. Increased body fat, particularly around
                                         the abdomen.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:28.98pt; line-height:115%; padding-left:7.02pt; font-family:serif; font-size:14pt; -aw-font-family:'Symbol'; -aw-font-weight:normal; -aw-number-format:''">
+                                    style="margin-left:28.98pt;  padding-left:7.02pt; ; -aw-font-family:'Symbol'; -aw-font-weight:normal; -aw-number-format:''">
                                     <span>7. Osteoporosis or decreased bone
                                         density.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:28.98pt; line-height:115%; padding-left:7.02pt; font-family:serif; font-size:14pt; -aw-font-family:'Symbol'; -aw-font-weight:normal; -aw-number-format:''">
+                                    style="margin-left:28.98pt;  padding-left:7.02pt; ; -aw-font-family:'Symbol'; -aw-font-weight:normal; -aw-number-format:''">
                                     <span>8. Infertility or reduced fertility.</span>
                                 </li>
                             </ul>
-                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <p class="ListParagraph"><span>Diagnosis of male
                                     hypogonadism involves a combination of medical history evaluation, physical examination,
                                     and blood tests
@@ -3781,8 +3828,8 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="38">
                                 <span class="ListParagraph_heading">Infertility</span>
-                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">Infertility refers to the inability of a couple to
+                                <li class="ListParagraph" >
+                                    <span >Infertility refers to the inability of a couple to
                                         conceive a pregnancy
                                         after one year of regular unprotected intercourse (or six months if the woman is
                                         over the age of
@@ -3793,14 +3840,12 @@
                                         has previously conceived but is having difficulty conceiving again.</span>
                                 </li>
                             </ol>
-                            <p class="ListParagraph"><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <p class="ListParagraph"><span style=" font-weight:bold">Causes</span><span> of infertility
                                     can
                                     vary and may involve one or
                                     both partners.
                                     Some common causes include:</span></p>
                             <ol>
-                                <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                                 <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style="font-weight:bold">Male Factors: </span><span>issues related to male
                                         fertility can
@@ -3829,7 +3874,6 @@
                                 </li>
                             </ul>
                             <ol>
-                                <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                                 <li class="ListParagraph" style="margin-left: 2rem;">
                                     <span style="font-weight:bold">Female factors:</span><span> Factors related to female
                                         fertility can
@@ -3889,7 +3933,7 @@
                                     modifications, fertility medications, surgical interventions, assisted reproductive
                                     technologies (e.g.,
                                     in vitro fertilization), or donor gametes (sperm or eggs) if necessary.</span></p>
-                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+
                             <p class="ListParagraph"><span style=" font-weight:bold">Symptoms of Infertility:
                                 </span><span>The symptoms of infertility can vary
                                     depending on the underlying
@@ -3900,13 +3944,13 @@
                                     some common signs and symptoms associated with infertility include:</span></p>
                             <ol>
                                 <li class="ListParagraph"
-                                    style="margin-left:50.75pt; line-height:115%; padding-left:3.25pt;  font-size:14pt">
+                                    style="margin-left:50.75pt;  padding-left:3.25pt; ">
                                     <span style="font-weight:bold">1. Irregular menstrual cycles</span><span>: Women may
                                         experience irregular
                                         or absent menstrual periods, which could indicate problems with ovulation.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:50.75pt; line-height:115%; padding-left:3.25pt;  font-size:14pt">
+                                    style="margin-left:50.75pt;  padding-left:3.25pt; ">
                                     <span style="font-weight:bold">2. Painful periods:</span><span> Severe menstrual
                                         cramps
                                         or pelvic pain
@@ -3915,7 +3959,7 @@
                                         infertility.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:50.75pt; line-height:115%; padding-left:3.25pt;  font-size:14pt">
+                                    style="margin-left:50.75pt;  padding-left:3.25pt; ">
                                     <span style="font-weight:bold">3. Abnormal bleeding:</span><span> Unusual bleeding
                                         patterns, such as heavy
                                         or prolonged periods or spotting between periods, may suggest hormonal imbalances or
@@ -3923,7 +3967,7 @@
                                         issues.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:50.75pt; line-height:115%; padding-left:3.25pt;  font-size:14pt">
+                                    style="margin-left:50.75pt;  padding-left:3.25pt; ">
                                     <span style="font-weight:bold">4. Pain or discomfort during intercourse:</span><span>
                                         Pain or discomfort
                                         during sexual intercourse (dyspareunia) can be a sign of conditions like
@@ -3932,7 +3976,7 @@
                                         fertility.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:50.75pt; line-height:115%; padding-left:3.25pt;  font-size:14pt">
+                                    style="margin-left:50.75pt;  padding-left:3.25pt; ">
                                     <span style="font-weight:bold">5. Changes in male sexual function:</span><span> Men
                                         may
                                         experience erectile
@@ -3941,7 +3985,7 @@
                                         affecting fertility.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:50.75pt; line-height:115%; padding-left:3.25pt;  font-size:14pt">
+                                    style="margin-left:50.75pt;  padding-left:3.25pt; ">
                                     <span style="font-weight:bold">6. Changes in sexual desire or arousal:</span><span>
                                         Both
                                         men and women may
@@ -3950,7 +3994,7 @@
                                         or psychological factors affecting fertility.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:50.75pt; line-height:115%; padding-left:3.25pt;  font-size:14pt">
+                                    style="margin-left:50.75pt;  padding-left:3.25pt; ">
                                     <span style="font-weight:bold">7. Testicular abnormalities: </span><span>Men may
                                         notice
                                         swelling, lumps, or
@@ -3959,7 +4003,7 @@
                                         affect fertility.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:50.75pt; line-height:115%; padding-left:3.25pt;  font-size:14pt">
+                                    style="margin-left:50.75pt;  padding-left:3.25pt; ">
                                     <span style="font-weight:bold">8. Recurrent miscarriages:</span><span> If a woman has
                                         experienced multiple
                                         miscarriages, it could indicate underlying issues that are interfering with
@@ -3984,8 +4028,8 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="39">
                                 <span class="ListParagraph_heading">Gynaecomastia</span>
-                                <li class="ListParagraph" style="line-height:115%;  font-size:14pt; font-weight:bold">
-                                    <span style="font-weight:normal">
+                                <li class="ListParagraph" >
+                                    <span >
                                         Gynaecomastia refers to the enlargement of breast tissue in males. It is a common
                                         condition that can
                                         occur at any age, from infancy to adulthood. Gynaecomastia can affect one or both
@@ -4001,8 +4045,8 @@
                             </p>
                             <ol>
                                 <li class="ListParagraph"
-                                    style="margin-left:50.75pt; line-height:115%; padding-left:3.25pt;  font-size:14pt; font-weight:bold">
-                                    <span>1. Hormonal imbalances</span><span style="font-weight:normal">: Gynaecomastia
+                                    style="margin-left:50.75pt;  padding-left:3.25pt; ; font-weight:bold">
+                                    <span>1. Hormonal imbalances</span><span >: Gynaecomastia
                                         often
                                         occurs during
                                         certain periods of hormonal changes, such as during infancy, puberty, and aging.
@@ -4012,8 +4056,8 @@
                                         enlargement.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:50.75pt; line-height:115%; padding-left:3.25pt;  font-size:14pt; font-weight:bold">
-                                    <span>2. Pubertal gynaecomastia:</span><span style="font-weight:normal"> It is
+                                    style="margin-left:50.75pt;  padding-left:3.25pt; ; font-weight:bold">
+                                    <span>2. Pubertal gynaecomastia:</span><span > It is
                                         relatively
                                         common for boys
                                         to develop temporary gynaecomastia during puberty. Hormonal changes during this time
@@ -4023,8 +4067,8 @@
                                         years.</span>
                                 </li>
                                 <li class="ListParagraph"
-                                    style="margin-left:50.75pt; line-height:115%; padding-left:3.25pt;  font-size:14pt; font-weight:bold">
-                                    <span>3. Medications</span><span style="font-weight:normal">: Certain medications can
+                                    style="margin-left:50.75pt;  padding-left:3.25pt; ; font-weight:bold">
+                                    <span>3. Medications</span><span >: Certain medications can
                                         contribute to
                                         gynaecomastia as a side effect. These may include:</span>
                                 </li>
@@ -4058,7 +4102,7 @@
                                     treatment. However, if gynaecomastia persists, causes pain or discomfort, or is
                                     associated with
                                     underlying health conditions, medical evaluation may be necessary.</span></p>
-                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
+
                             <p class="ListParagraph"><span style=" font-weight:bold">symptoms of Gynaecomastia:
                                 </span><span>Gynaecomastia itself is characterized
                                     by the enlargement of breast
@@ -4081,7 +4125,6 @@
                                     such as growth spurts, changes in body shape, voice changes, or the development of pubic
                                     hair.</span>
                             </p>
-                            <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                         </div>
 

@@ -19,6 +19,28 @@
 
             </div>
 
+
+
+            <div class="row align-items-center mt-4 mb-4">
+
+                <div class="col-md-6 mt-4">
+                    <div class="video">
+
+                        <iframe src="https://www.facebook.com/plugins/video.php?height=316&href=https%3A%2F%2Fwww.facebook.com%2Fdrhalimkhan%2Fvideos%2F319279903978616%2F&show_text=false&width=560&t=0" width="560" height="316" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
+
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="sec-title appt-title">
+                        <h3>Dr. M A Halim Khan</h3>
+                        <h2>
+                            এসেডবির আন্তর্জাতিক সম্মেলনের কালচারাল প্রোগ্রামে হাওয়া ছবির "আটটা বাজে দেরী করিস না" গানটি গেয়েছিলাম।
+                        </h2>
+                        {{-- <a href="doctor-appointment.html" class="btn">See More</a> --}}
+                    </div>
+                </div>
+            </div>
+
             {{-- ============================================ --}}
 
             <div class="row align-items-center mt-4 mb-4">

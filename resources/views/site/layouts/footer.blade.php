@@ -111,7 +111,8 @@ margin-bottom: 5.5rem;
                                 MD - Endocrinology & Metabolism <br>
                                 Trained on Advanced Endocrinology (Singapore) <br>
                                 Trained on Advanced Diabetology (Boston, USA) <br>
-                                Assistant Professor of Endocrinology Shaheed Suhrawardy Medical College & Hospital <br>
+                                Associate Professor & Head of the Department of Endocrinology <br>
+                                Shaheed Suhrawardy Medical College & Hospital <br>
                                 Diabetes, Thyroid & Hormone Specialist
 
                             </div>

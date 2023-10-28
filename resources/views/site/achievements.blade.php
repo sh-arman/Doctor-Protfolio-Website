@@ -1,6 +1,6 @@
 @extends('site.layouts.layout')
 
-@section('title', 'Achievements / Rewords | Dr. M A Halim Khan')
+@section('title', 'Achievements / Rewards | Dr. M A Halim Khan')
 
 
 @section('content')
@@ -15,8 +15,8 @@
                     <div class="sec-title text-center mb-50">
                         <h3 class="d-flex align-items-center justify-content-center text-white"><span
                                 class="tb clr3 d-flex"><span data-aos="fade-left"></span><span
-                                    data-aos="fade-right"></span></span> Dr M A Halim Khan</h3>
-                        <h2 class="text-white">Achievements / Rewords</h2>
+                                    data-aos="fade-right"></span></span> Dr. M A Halim Khan</h3>
+                        <h2 class="text-white">Achievements / Rewards</h2>
                     </div>
                 </div>
                 <div class="col-12">
@@ -110,6 +110,26 @@
                                 </div>
                                 <h3>ACEDB CON 2023 <br>
                                     Association of Cinical Endocrinologist & Diabetologist of Bangladesh ( ACEBD)</h3>
+                            </div>
+                        </div>
+
+                        <div class="col-md-3">
+
+                            <div class="service-inner-v2" data-aos="zoom-in">
+                                <div class="imgs">
+                                    <img src="{{ asset('img/seminer/1.jpeg') }}" alt="">
+                                </div>
+                                <h4 style="margin-top: 1.2rem;">এসেডবি'র আন্তর্জাতিক সেমিনারে</h4>
+                            </div>
+                        </div>
+
+
+                        <div class="col-md-3">
+                            <div class="service-inner-v2" data-aos="zoom-in">
+                                <div class="imgs">
+                                    <img src="{{ asset('img/seminer/9.jpeg') }}" alt="">
+                                </div>
+                                <h3>ঢাকাস্থ অফিসার্স ক্লাব ডায়াবেটিস ও রমজান বিষয়ক একটি সেমিনারের</h3>
                             </div>
                         </div>
 
