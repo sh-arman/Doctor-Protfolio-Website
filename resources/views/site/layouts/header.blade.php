@@ -88,7 +88,7 @@
                     </a>
                     <a class="nav-link" href="{{ route('home') }}">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dr. M A Halim Khan</a>
                     <div class="collapse navbar-collapse mean-menu" id="navbarSupportedContent">
-                        <ul class="navbar-nav ms-auto">
+                         <ul class="navbar-nav ms-auto">
 
 
 
