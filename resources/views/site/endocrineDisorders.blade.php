@@ -2343,7 +2343,7 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="27">
                                 <span class="ListParagraph_heading">Acromegaly</span>
-                                <img src="{{ asset('img/disorder/Acromegaly.jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
+                                <img src="{{ asset('img/disorder/newpic.jpeg') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" >
                                     <span >Acromegaly is a
                                         rare hormonal disorder that occurs when the pituitary gland produces excessive

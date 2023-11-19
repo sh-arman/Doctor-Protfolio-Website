@@ -149,7 +149,7 @@
                         <h3 class="d-flex align-items-center justify-content-center "><span class="tb d-flex"><span
                                     data-aos="fade-left"></span><span data-aos="fade-right"></span></span> Dr. M A Halim
                         </h3>
-                        <h2>Publication & Journal</h2>
+                        <h2>Publications & Journals</h2>
                     </div>
                 </div>
                 <div class="col-12">

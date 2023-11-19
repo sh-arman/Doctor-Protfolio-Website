@@ -144,7 +144,7 @@
                                         <a href="{{ route('recitation') }}" class="nav-link">Recitations</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a href="{{ route('song') }}" class="nav-link">Song</a>
+                                        <a href="{{ route('song') }}" class="nav-link">Songs</a>
                                     </li>
                                     <li class="nav-item">
                                         <a href="{{ route('interview') }}" class="nav-link">Interviews</a>

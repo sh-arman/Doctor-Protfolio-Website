@@ -38,13 +38,14 @@
                         </div>
                         <div class="d-nm">
                             <h3>Dr. M A Halim Khan</h3>
-                            <h5>Associate Professor & Head of the Department of Endocrinology <br> Shaheed Suhrawardy Medical College & Hospital <br>
-                                Diabetes, Thyroid & Hormone Specialist</h5>
+
                             <p>MBBS, BCS (Health) <br>
                                 MD - Endocrinology & Metabolism <br>
                                 Trained on Advanced Endocrinology (Singapore) <br>
                                 Trained on Advanced Diabetology (Boston, USA) <br>
                             </p>
+                            <h5> Diabetes, Thyroid & Hormone Specialist <br> Associate Professor & Head of the Department of Endocrinology <br> Shaheed Suhrawardy Medical College & Hospital <br>
+                                </h5>
                         </div>
                         <div class="d-nm">
                             <h3>Personal Info</h3>
@@ -134,7 +135,7 @@
                                 </div>
                             </div>
                             <div class="col-md-12 mt-2">
-                                <h2>Experienced / Training</h2>
+                                <h2>Experience / Training</h2>
                                 <div class="table-responsive">
                                     <table>
                                         <thead>

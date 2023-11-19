@@ -17,8 +17,9 @@
                             MD - Endocrinology & Metabolism <br>
                             Trained on Advanced Endocrinology (Singapore) <br>
                             Trained on Advanced Diabetology (Boston, USA) <br>
-                            Associate Professor & Head of the Department of Endocrinology Shaheed Suhrawardy Medical College & Hospital <br>
-                            Diabetes, Thyroid & Hormone Specialist
+                            Diabetes, Thyroid & Hormone Specialist <br>
+                            Associate Professor & Head of the Department of Endocrinology <br> Shaheed Suhrawardy Medical College & Hospital <br>
+
                         </p>
                         <a href="{{ route('about') }}" class="btn v2">Read More</a>
                     </div>
@@ -44,9 +45,9 @@
                             <h3 class="d-flex align-items-center"><span class="tb d-flex"><span
                                         data-aos="fade-left"></span><span data-aos="fade-right"></span></span> About Dr. M A
                                 Halim Khan </h3>
-                            <h2>Associate Professor & Head of the Department of Endocrinology <br>
+                            <h2>Diabetes, Thyroid & Hormone Specialist <br> Associate Professor & Head of the Department of Endocrinology <br>
                                 Shaheed Suhrawardy Medical College & Hospital <br>
-                                Diabetes, Thyroid & Hormone Specialist</h2>
+                                </h2>
                             <p>
                                 Dr. M A Halim Khan is an esteemed and highly experienced Endocrinologist with a vast wealth
                                 of knowledge in the field of Endocrinology. With extensive expertise in the management and
