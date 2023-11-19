@@ -9,7 +9,7 @@ margin-bottom: 5.5rem;
                 <div class="sec-title text-center mb-50">
                     <h3 class="d-flex align-items-center justify-content-center text-white"><span
                             class="tb clr3 d-flex"><span data-aos="fade-left"></span><span
-                                data-aos="fade-right"></span></span> Dr M A Halim Khan</h3>
+                                data-aos="fade-right"></span></span> Dr. M A Halim Khan</h3>
                     <h2 class="text-white">Chamber Locations</h2>
                 </div>
             </div>

@@ -468,7 +468,7 @@
             </div>
         </div>
         <div class="left-img-appt-dm d-none d-lg-inline-block">
-            <img src="img/doc/pic22.jpeg" data-aos="fade-up" data-aos-duration="3000" alt="">
+            <img src="{{ asset('img/doc/pic31.jpeg') }}" data-aos="fade-up" data-aos-duration="300" alt="">
         </div>
     </div>
 
