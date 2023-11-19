@@ -55,7 +55,7 @@ margin-bottom: 5.5rem;
                                 <a href="https://goo.gl/maps/vk8MkRpodJqF8WaDA" target="_blank">
                                     <h4>3. D Akbar Healthcare ltd </h4>
                                     <p>Address: Bashundhara RA, House no-50, Road no-2, Block-D, Dhaka.</p>
-                                    <p>Phone: <a href="tel:01300936013">+88 1300936013</a></p>
+                                    <p>Phone: <a href="tel:01300936013">+880 1300936013</a></p>
                                     <p>Visiting Hour: 8.30pm to 10.30pm </p>
                                     <p>Open Days: Sunday, Tuesday and Wednesday </p>
                                 </a>
@@ -70,9 +70,25 @@ margin-bottom: 5.5rem;
                                 <a href="https://goo.gl/maps/R43CRBT13JbTLJgVA" target="_blank">
                                     <h4>4. Sunetro Diagnostic Centre</h4>
                                     <p>Address: Chotobazar, Netrokona</p>
-                                    <p>Phone: <a href="tel:12356">+88 175603003</a></p>
+                                    <p>Phone: <a href="tel:12356">+880 175603003</a></p>
                                     <p>Visiting Hour: 7.30pm to 10.30pm </p>
                                     <p>Open Days: Friday </p>
+                                </a>
+                            </div>
+                        </div>
+
+
+                        <div class="col-md-6 col-xl-6 ">
+                            <div class="ftr-info-wrap">
+                                <div class="icon">
+                                    <img src="{{ asset('img/location/afroza.jpeg') }}" alt="">
+                                </div>
+                                <a href="https://goo.gl/maps/R43CRBT13JbTLJgVA" target="_blank">
+                                    <h4>5. Afroza Begum Diagnostic & Consultation Centre </h4>
+                                    <p>Address: Bashundhara RA, House no-50, Road no-2, Block-D</p>
+                                    <p>Phone: <a href="tel:12356">+880 1882130761</a></p>
+                                    <p>Visiting Hour: 8:30 to 10:00 pm </p>
+                                    <p>Open Days: Sunday, Tuesday, Thursday </p>
                                 </a>
                             </div>
                         </div>
