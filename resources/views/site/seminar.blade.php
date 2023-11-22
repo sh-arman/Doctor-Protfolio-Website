@@ -65,44 +65,6 @@
                         </div>
                     </div>
 
-                    {{-- <div class="col-md-6">
-                        <div class="row g-3">
-                            <div class="col-md-12">
-                                <div class="portfolio-inner-wrap">
-                                    <a href="{{ asset('img/seminer/1.jpeg') }}" title="এসেডবি'র আন্তর্জাতিক সেমিনারে" data-sub="Seminer" class="gl">
-                                        <img src="{{ asset('img/seminer/1.jpeg') }}" alt="">
-                                        <div class="inner-content">
-                                            <h4>এসেডবি'র আন্তর্জাতিক সেমিনারে</h4>
-                                        </div>
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div class="col-md-6">
-                                <div class="portfolio-inner-wrap">
-                                    <a href="{{ asset('img/seminer/3.jpeg') }}" title="এসেডবি'র আন্তর্জাতিক সেমিনারে" data-sub="Seminer" class="gl">
-                                        <img src="{{ asset('img/seminer/3.jpeg') }}" alt="">
-                                        <div class="inner-content">
-                                            <h4>এসেডবি'র আন্তর্জাতিক সেমিনারে</h4>
-                                        </div>
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <div class="portfolio-inner-wrap">
-                                    <a href="{{ asset('img/seminer/7.jpeg') }}" title="এসেডবি'র আন্তর্জাতিক সেমিনারে" data-sub="Seminer" class="gl">
-                                        <img src="{{ asset('img/seminer/7.jpeg') }}" alt="">
-                                        <div class="inner-content">
-                                            <h4>এসেডবি'র আন্তর্জাতিক সেমিনারে</h4>
-                                        </div>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div> --}}
-
-
-                    {{-- =========================================== --}}
                     <div class="col-md-12">
                         <div class="row g-3">
                             <div class="col-md-4">
@@ -155,67 +117,6 @@
 
                         </div>
                     </div>
-                    {{-- <div class="col-md-6">
-                        <div class="row g-3">
-                            <div class="col-md-12">
-                                    <h6 style="line-height: 1.9; margin-bottom: 1.2rem; margin-top: 25%;">
-                                        ডায়াবেটিস ,থাইরয়েড ও হরমোন রোগে আক্রান্ত রোগীদের জন্য সুখবর!  বাংলাদেশে ডায়াবেটিস ও হরমোন রোগীদের সুপারস্পেশালাইজড চিকিৎসার জন্য একটি সরকারি ন্যাশনাল ইন্সটিটিউট হতে যাচ্ছে। এই ন্যাশনাল ইন্সটিটিউট অফ এন্ডোক্রাইনোলজি নিয়ে আজ সংশ্লিষ্ট অথোরিটি এবং আর্কিটেক্টদের সাথে আলোচনা হয়েছে। উপস্থিত ছিলেন বাংলাদেশের প্রখ্যাত ডায়াবেটিস ,থাইরয়েড ও হরমোন বিশেষজ্ঞগণ।
-                                    </h6>
-                                    <a href="https://www.facebook.com/photo/?fbid=759651982837272&set=pcb.759652116170592" target="_blank" class="btn">See More</a>
-                            </div>
-                        </div>
-                    </div> --}}
-                    {{-- =========================================== --}}
-
-                    {{-- <div class="col-md-6">
-                        <div class="row g-3">
-                            <div class="col-md-12">
-                                <div class="portfolio-inner-wrap">
-                                    <a href="{{ asset('img/seminer/8.jpeg') }}" title="বাংলাদেশের সড়ক ও জনপথ বিভাগের ইঞ্জিনিয়ারগণ" data-sub="Seminer" class="gl">
-                                        <img src="{{ asset('img/seminer/8.jpeg') }}" alt="">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="row g-3">
-                            <div class="col-md-12">
-                                    <h6 style="line-height: 1.9; margin-bottom: 1.2rem; margin-top: 25%;">
-                                        ব্রিলিয়ান্টদের সাথে এক ঘন্টা! বাংলাদেশের সড়ক ও জনপথ বিভাগের ইঞ্জিনিয়ারগণ ডায়াবেটিস ও রমজান বিষয়ক একটি সেমিনারের আয়োজন করেন।  আমি ছিলাম কীনোট স্পীকার । চীফ ইঞ্জিনিয়ার স্যার সহ উচ্চপদস্থ ইঞ্জিনিয়ারগ্ণ সেমিনারে উপস্থিত ছিলেন ।
-                                    </h6>
-                                    <a href="https://www.facebook.com/photo?fbid=646949240774214&set=pcb.646949417440863" target="_blank" class="btn">See More</a>
-                            </div>
-                        </div>
-                    </div> --}}
-                    {{-- =========================================== --}}
-
-                    {{-- <div class="col-md-6">
-                        <div class="row g-3">
-                            <div class="col-md-12">
-                                <div class="portfolio-inner-wrap">
-                                    <a href="{{ asset('img/seminer/9.jpeg') }}" title="ঢাকাস্থ অফিসার্স ক্লাব ডায়াবেটিস ও রমজান বিষয়ক একটি সেমিনার " data-sub="Seminer" class="gl">
-                                        <img src="{{ asset('img/seminer/9.jpeg') }}" alt="">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="row g-3">
-                            <div class="col-md-12">
-                                    <h6 style="line-height: 1.9; margin-bottom: 1.2rem; margin-top: 25%;">
-                                        ঢাকাস্থ অফিসার্স ক্লাব ডায়াবেটিস ও রমজান বিষয়ক একটি সেমিনারের আয়োজন করে। স্পীকার হিসেবে ক্রেস্ট গ্রহণ করেছি মন্ত্রী পরিষদ সচিব মো: মাহাবুব হোসেন স্যারের কাছ থেকে । প্রিয় মাহাবুব হোসেন স্যার আমার বক্তৃতার ভূয়সী প্রশংসা করেছেন। উপস্থিত ছিলেন সাবেক সচিব মেজবাহ উদ্দিন স্যার , ঢাকা মেডিকেল কলেজ এর প্রিন্সিপাল স্যার, এন্ডোক্রাইনোলজিস্ট ইন্দ্রজিৎ প্রসাদ স্যারসহ আরো অনেকেই।
-                                    </h6>
-                                    <a href="https://www.facebook.com/photo/?fbid=644662504336221&set=pcb.644662561002882" target="_blank" class="btn">See More</a>
-                            </div>
-                        </div>
-                    </div> --}}
-                    {{-- =========================================== --}}
-
-
-
-
 
                     <div class="col-md-12">
                         <div class="row g-3">
@@ -270,76 +171,6 @@
                         </div>
                     </div>
 
-
-                    {{-- <div class="col-md-6">
-                        <div class="row g-3">
-                            <div class="col-md-12">
-                                <div class="portfolio-inner-wrap">
-                                    <a href="{{ asset('img/seminer/10.jpeg') }}" title="বিশ্ব ডায়াবেটিস দিবস উপলক্ষে ঢাকা উত্তর সিটি কর্পোরেশন ( DNCC) একটি বৈজ্ঞানিক কর্মশালার আয়োজন" data-sub="Seminer" class="gl">
-                                        <img src="{{ asset('img/seminer/10.jpeg') }}" alt="">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="row g-3">
-                            <div class="col-md-12">
-                                    <h6 style="line-height: 1.9; margin-bottom: 1.2rem; margin-top: 25%;">
-                                        বিশ্ব ডায়াবেটিস দিবস উপলক্ষে ঢাকা উত্তর সিটি কর্পোরেশন ( DNCC) একটি বৈজ্ঞানিক কর্মশালার আয়োজন করে । এতে প্রধান অতিথি হিসেবে উপস্থিত ছিলেন ডিএনসিসির প্রধান নির্বাহি কর্মকর্তা অতিরিক্ত সচিব জনাব সেলিম রেজা স্যার এবং সভাপতিত্ব করেন ডিএনসিসির প্রধান স্বাস্থ্য কর্মকর্তা ব্রিগেডিয়ার জেনারেল যোবাইদুর রহমান । কীনোট স্পিকার হিসাবে আমাকে আমন্ত্রণ জানানোর জন্য সংশ্লিষ্ট সবাইকে অনেক ধন্যবাদ জানাচ্ছি ।
-                                    </h6>
-                                    <a href="https://www.facebook.com/photo/?fbid=550741783728294&set=pcb.550741900394949" target="_blank" class="btn">See More</a>
-                            </div>
-                        </div>
-                    </div> --}}
-                    {{-- =========================================== --}}
-
-                    {{-- <div class="col-md-6">
-                        <div class="row g-3">
-                            <div class="col-md-12">
-                                <div class="portfolio-inner-wrap">
-                                    <a href="{{ asset('img/seminer/11.jpeg') }}" title="স্বাস্থ্য মন্ত্রণালয়ের স্বাস্থ্য শিক্ষা ও পরিবার কল্যাণ বিভাগ ডায়াবেটিস ও হরমোন বিষয়ক একটি বৈজ্ঞানিক কর্মশালার আয়োজন " data-sub="Seminer" class="gl">
-                                        <img src="{{ asset('img/seminer/11.jpeg') }}" alt="">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="row g-3">
-                            <div class="col-md-12">
-                                    <h6 style="line-height: 1.9; margin-bottom: 1.2rem; margin-top: 15%;">
-                                        আজ স্বাস্থ্য মন্ত্রণালয়ের স্বাস্থ্য শিক্ষা ও পরিবার কল্যাণ বিভাগ ডায়াবেটিস ও হরমোন বিষয়ক একটি বৈজ্ঞানিক কর্মশালার আয়োজন করে। এতে স্বাস্থ্য মন্ত্রণালয়ের সচিব স্যার ,অতিরক্তি সচিব, যুগ্ম সচিব , উপসচিবগণ সহ উর্ধতন কর্মকর্তাগণ উপস্থিত ছিলেন । মুখ্য আলোচক হিসেবে আমি বৈজ্ঞানিক প্রবন্ধ উপস্থাপন করি।
-                                    </h6>
-                                    <a href="https://www.facebook.com/photo?fbid=549318713870601&set=pcb.549319030537236" target="_blank" class="btn">See More</a>
-                            </div>
-                        </div>
-                    </div> --}}
-                    {{-- =========================================== --}}
-
-                    {{-- <div class="col-md-6">
-                        <div class="row g-3">
-                            <div class="col-md-12">
-                                <div class="portfolio-inner-wrap">
-                                    <a href="{{ asset('img/seminer/13.jpeg') }}" title="ডায়াবেটিস দিবসে শহীদ সোহরাওয়ার্দী মেডিকেল কলেজ হাসপাতালে দুটি ফ্রী ডায়াবেটিস ক্যাম্প বুথ করা হয়।  " data-sub="Seminer" class="gl">
-                                        <img src="{{ asset('img/seminer/13.jpeg') }}" alt="">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="row g-3">
-                            <div class="col-md-12">
-                                    <h6 style="line-height: 1.9; margin-bottom: 1.2rem; margin-top: 20%;">
-                                        ডায়াবেটিস দিবসে শহীদ সোহরাওয়ার্দী মেডিকেল কলেজ হাসপাতালে দুটি ফ্রী ডায়াবেটিস ক্যাম্প বুথ করা হয়। উদ্বোধন করেন প্রিন্সিপাল স্যার, ভাইস-প্রিন্সিপাল স্যার এবং হাসপাতালের পরিচালক ডা.  খলিলুর রহমান স্যার সহ আরও অনেকে।
-                                    </h6>
-                                    <a href="https://www.facebook.com/photo/?fbid=542135874588885&set=pcb.542135887922217" target="_blank" class="btn">See More</a>
-                            </div>
-                        </div>
-                    </div> --}}
-                    {{-- =========================================== --}}
-
                     <div class="col-md-6">
                         <div class="row g-3">
                             <div class="col-md-12">
@@ -351,6 +182,7 @@
                             </div>
                         </div>
                     </div>
+
                     <div class="col-md-6">
                         <div class="row g-3">
                             <div class="col-md-12">
@@ -361,86 +193,210 @@
                             </div>
                         </div>
                     </div>
-                    {{-- =========================================== --}}
-
 
                 </div>
+
+                <div class="row align-items-center mt-4 mb-4">
+                    <div class="col-md-6 mt-4">
+                        <div class="video">
+                            <div class="video-box">
+                                <div class="fb-video">
+                                    <iframe
+                                        src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2FCordcellBangladesh%2Fvideos%2F4524219157703377&width=600&show_text=false&height=338&appId"
+                                        width="600" height="338" style="border:none;overflow:hidden" scrolling="no"
+                                        frameborder="0" allowfullscreen="true"
+                                        allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                                        allowFullScreen="true"></iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="sec-title appt-title">
+                            <h3>Dr. M A Halim Khan</h3>
+                            <h2>
+                                World Daibetic's day awareness session
+                                Speaker Dr M A Halim Kan
+                                assistant professor
+                                Shaheed sharwardi medical college and hospital
+                            </h2>
+                            {{-- <a href="doctor-appointment.html" class="btn">See More</a> --}}
+                        </div>
+                    </div>
+                </div>
+
+
             </div>
+            {{-- =========================================== --}}
+            <div class="row">
+                <div class="col-12">
+                    <div class="sec-title text-center mb-50">
+                        <h3 class="d-flex align-items-center justify-content-center "><span class="tb d-flex"><span
+                                    data-aos="fade-left"></span><span data-aos="fade-right"></span></span> Dr. M A Halim Khan
+                        </h3>
+                        <h2>Publications & Journals</h2>
+                    </div>
+                </div>
+                <div class="col-12">
+                    <div class="row g-4">
+                        <div class="col-md-3">
+                            <div class="single-blog-inner" data-aos="fade-in" data-aos-delay="100">
+                                <div class="imgs">
+                                    <img src="{{ asset('img/publication/confirm.jpg') }}" alt="">
+                                    {{-- <a href="blog-details.html" class="hidden-link">go there</a> --}}
+                                </div>
+                                <div class="cont">
+                                    <ul class="meta">
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
+                                    </ul>
+                                    {{-- <h5>
+                                        Confirm A Unique Guideline For Quick Revision & Correct Answer of
+                                        MD/MS/MPhil/Diploma MCQs
+                                    </h5> --}}
+                                    {{-- <a href="blog-details.html" class="readM">Read More <i class="fa-solid fa-long-arrow-right"></i></a> --}}
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="single-blog-inner" data-aos="fade-in" data-aos-delay="300">
+                                <div class="imgs">
+                                    <img src="{{ asset('img/publication/pub4.jpeg') }}" alt="">
+                                    {{-- <a href="blog-details.html" class="hidden-link">go there</a> --}}
+                                </div>
+                                <div class="cont">
 
+                                    <h5>
+                                        রমজানে ডায়েবেটিস রোগীর করণীয়
+                                    </h5>
+                                    <ul class="meta">
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="single-blog-inner" data-aos="fade-in" data-aos-delay="500">
+                                <div class="imgs">
+                                    <img src="{{ asset('img/publication/diabetics.jpg') }}" alt="">
+                                </div>
+                                <div class="cont">
 
+                                    <h5>
+                                        ডায়বেটিস নিয়ন্ত্রণের চাবি কাঠি
+                                    </h5>
+                                    <ul class="meta">
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
+                                    </ul>
+                                    {{-- <a href="blog-details.html" class="readM">Read More <i class="fa-solid fa-long-arrow-right"></i></a> --}}
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="single-blog-inner" data-aos="fade-in" data-aos-delay="500">
+                                <div class="imgs">
+                                    <img src="{{ asset('img/publication/journal-1.png') }}" alt="">
+                                    <a href="{{ asset('img/publication/journal-1.pdf') }}" class="hidden-link">go
+                                        there</a>
+                                </div>
+                                <div class="cont">
 
+                                    <h5>
+                                        Sensitivity, Specificity, and Predictive values Measurement of Serum Thyroglobulin
+                                        Considering Urinary Idone Status as Gold Standard.
 
+                                    </h5>
+                                    <ul class="meta">
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="single-blog-inner" data-aos="fade-in" data-aos-delay="500">
+                                <div class="imgs">
+                                    <img src="{{ asset('img/publication/journal-2.png') }}" alt="">
+                                    <a href="{{ asset('img/publication/journal-2.pdf') }}" class="hidden-link">go
+                                        there</a>
+                                </div>
+                                <div class="cont">
 
+                                    <h5>
+                                        Determination of Serum Thyroglobulin Concentration insimple Diffuse Goiter
+                                        Patient with Know Iodine Stutus.
+                                    </h5>
+                                    <ul class="meta">
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="single-blog-inner" data-aos="fade-in" data-aos-delay="500">
+                                <div class="imgs">
+                                    <img src="{{ asset('img/publication/journal-3.png') }}" alt="">
+                                    <a href="{{ asset('img/publication/journal-3.pdf') }}" class="hidden-link">go
+                                        there</a>
+                                </div>
+                                <div class="cont">
 
+                                    <h5>
+                                        FREQUENCY OF THYROID DYSFUNCTION IN NEWLY DETECTED ADULT PATIENTS WITH TYPE W
+                                        DIABETES MELLITUS ATTENDING A TERTIARY CARE HOSPITAL OF BANGLADESH.
+                                    </h5>
+                                    <ul class="meta">
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="single-blog-inner" data-aos="fade-in" data-aos-delay="500">
+                                <div class="imgs">
+                                    <img src="{{ asset('img/publication/journal-4.png') }}" alt="">
+                                    <a href="{{ asset('img/publication/journal-4.pdf') }}" class="hidden-link">go
+                                        there</a>
+                                </div>
+                                <div class="cont">
 
+                                    <h5>
+                                        Comparison of Thyroglobulin Levels among Different Ages, Gender and Grade of Goiter
+                                        in Patients with Simple Diffuse Goiter.
+                                    </h5>
+                                    <ul class="meta">
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="single-blog-inner" data-aos="fade-in" data-aos-delay="500">
+                                <div class="imgs">
+                                    <img src="{{ asset('img/publication/journal-5.png') }}" alt="">
+                                    <a href="{{ asset('img/publication/journal-5.pdf') }}" class="hidden-link">go
+                                        there</a>
+                                </div>
+                                <div class="cont">
 
+                                    <h5>
+                                        Comparison of thyroid Functional Status among Different Level of Glycaemic Status
+                                    </h5>
+                                    <ul class="meta">
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
 
-
-
-
-
-
+                    </div>
+                </div>
+            </div>
             {{-- ============================================ --}}
 
-            <div class="row align-items-center mt-4 mb-4">
-                <div class="col-md-6 mt-4">
-                    <div class="video">
-                        <div class="video-box">
-                            <div class="fb-video">
-                                <iframe
-                                    src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2FCordcellBangladesh%2Fvideos%2F4524219157703377&width=600&show_text=false&height=338&appId"
-                                    width="600" height="338" style="border:none;overflow:hidden" scrolling="no"
-                                    frameborder="0" allowfullscreen="true"
-                                    allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-                                    allowFullScreen="true"></iframe>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6">
-                    <div class="sec-title appt-title">
-                        <h3>Dr. M A Halim Khan</h3>
-                        <h2>
-                            World Daibetic's day awareness session
-                            Speaker Dr M A Halim Kan
-                            assistant professor
-                            Shaheed sharwardi medical college and hospital
-                        </h2>
-                        {{-- <a href="doctor-appointment.html" class="btn">See More</a> --}}
-                    </div>
-                </div>
-            </div>
 
-            {{-- <div class="row align-items-center mt-4 mb-4">
-                <div class="col-md-6 mt-4">
-                    <div class="video">
-                        <div class="video-box">
-                            <div class="fb-video">
-                                <iframe
-                                    src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2FCordcellBangladesh%2Fvideos%2F4524219157703377&width=600&show_text=false&height=338&appId"
-                                    width="600" height="338" style="border:none;overflow:hidden" scrolling="no"
-                                    frameborder="0" allowfullscreen="true"
-                                    allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-                                    allowFullScreen="true"></iframe>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6">
-                    <div class="sec-title appt-title">
-                        <h3>Dr. M A Halim Khan</h3>
-                        <h2>
-                            world Daibetic day awareness session
-                            Speaker Dr M A Halim Kan
-                            assistant professor
-                            Shaheed sharwardi medical college and hospital
-                        </h2>
-                    </div>
-                </div>
-            </div> --}}
 
         </div>
     </section>
+
 
 
 @endsection

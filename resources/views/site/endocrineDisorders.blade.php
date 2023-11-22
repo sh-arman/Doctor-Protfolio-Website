@@ -1026,7 +1026,7 @@
                             <p><span style=" -aw-import:ignore">&#xa0;</span></p>
                             <ol start="17">
                                 <span class="ListParagraph_heading">Adrenal insufficiency</span>
-                                <img src="{{ asset('img/disorder/Adrenal insufficiency .avif') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
+                                <img src="{{ asset('img/disorder/Adrenal-insufficiency.avif') }}" alt="" style="width: 300px; height: 250px; display:flex; float:right;">
                                 <li class="ListParagraph" >
                                     <span >Adrenal insufficiency, also known as Addison's
                                         disease,

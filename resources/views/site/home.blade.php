@@ -442,15 +442,11 @@
                                 <div class="col-md-12">
                                     <div class="select-cstm">
                                         <select name="location" class="form-select" id="open-serv-id">
-                                            <option>Seelct Location</option>
-                                            <option value="Labaid Diagnostic - Malibagh, Dhaka">1. Labaid Diagnostic -
-                                                Malibagh, Dhaka</option>
-                                            <option value="Farazy Hospital - Banasree, Dhaka">2. Farazy Hospital -
-                                                Banasree, Dhaka</option>
-                                            <option value="D Akbar Healthcare ltd - Bashundhara RA, Dhaka">3. D Akbar
-                                                Healthcare ltd - Bashundhara RA, Dhaka</option>
-                                            <option value="Sunetro Diagnostic Centre - Chotobazar, Netrokona">4. Sunetro
-                                                Diagnostic Centre - Chotobazar, Netrokona</option>
+                                            <option>Select Location</option>
+                                            <option value="Labaid Diagnostic - Malibagh, Dhaka">1. Labaid Diagnostic - Malibagh, Dhaka</option>
+                                            <option value="Farazy Hospital - Banasree, Dhaka">2. Farazy Hospital - Banasree, Dhaka</option>
+                                            <option value="Afroza Begum Diagnostic & Consultation Centre">3. Afroza Begum Diagnostic & Consultation Centre, Bashundhara RA, Dhaka</option>
+                                            <option value="Sunetro Diagnostic Centre - Chotobazar, Netrokona">4. Sunetro Diagnostic Centre - Chotobazar, Netrokona</option>
                                         </select>
                                         <label for="open-serv-id"><i class="fa fa-chevron-down"></i></label>
                                     </div>
@@ -468,7 +464,7 @@
             </div>
         </div>
         <div class="left-img-appt-dm d-none d-lg-inline-block">
-            <img src="{{ asset('img/doc/pic31.jpeg') }}" data-aos="fade-up" data-aos-duration="300" alt="">
+            <img src="{{ asset('img/doc/pic31.jpeg') }}" >
         </div>
     </div>
 
@@ -658,7 +654,7 @@
                 <div class="col-12">
                     <div class="sec-title text-center mb-50">
                         <h3 class="d-flex align-items-center justify-content-center "><span class="tb d-flex"><span
-                                    data-aos="fade-left"></span><span data-aos="fade-right"></span></span> Dr. M A Halim
+                                    data-aos="fade-left"></span><span data-aos="fade-right"></span></span> Dr. M A Halim Khan
                         </h3>
                         <h2>Publications & Journals</h2>
                     </div>
@@ -673,7 +669,7 @@
                                 </div>
                                 <div class="cont">
                                     <ul class="meta">
-                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
                                     </ul>
                                     {{-- <h5>
                                         Confirm A Unique Guideline For Quick Revision & Correct Answer of
@@ -696,7 +692,7 @@
                                         ছন্দময় ডায়াবেটিস - ডা. এম. এ হালিম খান
                                     </h5>
                                     <ul class="meta">
-                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
                                     </ul>
                                 </div>
                             </div>
@@ -714,7 +710,7 @@
                                         ছন্দে ছন্দে পুষ্টি জ্ঞান
                                     </h5>
                                     <ul class="meta">
-                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
                                     </ul>
                                 </div>
                             </div>
@@ -733,7 +729,7 @@
                                         রমজানে ডায়েবেটিস রোগীর করণীয়
                                     </h5>
                                     <ul class="meta">
-                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
                                     </ul>
                                 </div>
                             </div>
@@ -749,7 +745,7 @@
                                         ডায়বেটিস নিয়ন্ত্রণের চাবি কাঠি
                                     </h5>
                                     <ul class="meta">
-                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
                                     </ul>
                                     {{-- <a href="blog-details.html" class="readM">Read More <i class="fa-solid fa-long-arrow-right"></i></a> --}}
                                 </div>
@@ -770,7 +766,7 @@
 
                                     </h5>
                                     <ul class="meta">
-                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
                                     </ul>
                                 </div>
                             </div>
@@ -789,7 +785,7 @@
                                         Patient with Know Iodine Stutus.
                                     </h5>
                                     <ul class="meta">
-                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
                                     </ul>
                                 </div>
                             </div>
@@ -807,7 +803,7 @@
                                         Frequency of Thyroid Dysfunction In Newly Detected Adult Patients With Type W Diabetes Mellitus Attending A Tertiary Care Hospital of Bangladesh.
                                     </h5>
                                     <ul class="meta">
-                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
                                     </ul>
                                 </div>
                             </div>
@@ -826,7 +822,7 @@
                                         in Patients with Simple Diffuse Goiter.
                                     </h5>
                                     <ul class="meta">
-                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
                                     </ul>
                                 </div>
                             </div>
@@ -844,7 +840,7 @@
                                         Comparison of thyroid Functional Status among Different Level of Glycaemic Status
                                     </h5>
                                     <ul class="meta">
-                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
                                     </ul>
                                 </div>
                             </div>

@@ -9,7 +9,7 @@
             <div class="row">
                 <div class="col-12">
                     <div class="sec-title text-center mb-50">
-                        <h3 class="d-flex align-items-center justify-content-center "><span class="tb d-flex"><span data-aos="fade-left"></span><span data-aos="fade-right"></span></span> Our Portfolio</h3>
+                        <h3 class="d-flex align-items-center justify-content-center "><span class="tb d-flex"><span data-aos="fade-left"></span><span data-aos="fade-right"></span></span> Gallary & Events</h3>
                         <h2>Great Moments With Dr. M A Halim Khan</h2>
                     </div>
                 </div>

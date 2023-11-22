@@ -129,7 +129,7 @@
                                 <div class="imgs">
                                     <img src="{{ asset('img/seminer/9.jpeg') }}" alt="">
                                 </div>
-                                <h3>ঢাকাস্থ অফিসার্স ক্লাব ডায়াবেটিস ও রমজান বিষয়ক একটি সেমিনারের</h3>
+                                <h3>ঢাকাস্থ অফিসার্স ক্লাব ডায়াবেটিস ও রমজান বিষয়ক একটি সেমিনারে</h3>
                             </div>
                         </div>
 
@@ -141,13 +141,13 @@
     </section>
 
 
-    <section class="blog-sec px-120">
+    {{-- <section class="blog-sec px-120">
         <div class="container">
             <div class="row">
                 <div class="col-12">
                     <div class="sec-title text-center mb-50">
                         <h3 class="d-flex align-items-center justify-content-center "><span class="tb d-flex"><span
-                                    data-aos="fade-left"></span><span data-aos="fade-right"></span></span> Dr. M A Halim
+                                    data-aos="fade-left"></span><span data-aos="fade-right"></span></span> Dr. M A Halim Khan
                         </h3>
                         <h2>Publications & Journals</h2>
                     </div>
@@ -158,17 +158,12 @@
                             <div class="single-blog-inner" data-aos="fade-in" data-aos-delay="100">
                                 <div class="imgs">
                                     <img src="img/publication/confirm.jpg" alt="">
-                                    {{-- <a href="blog-details.html" class="hidden-link">go there</a> --}}
+
                                 </div>
                                 <div class="cont">
                                     <ul class="meta">
-                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
                                     </ul>
-                                    {{-- <h5>
-                                        Confirm A Unique Guideline For Quick Revision & Correct Answer of
-                                        MD/MS/MPhil/Diploma MCQs
-                                    </h5> --}}
-                                    {{-- <a href="blog-details.html" class="readM">Read More <i class="fa-solid fa-long-arrow-right"></i></a> --}}
                                 </div>
                             </div>
                         </div>
@@ -176,7 +171,7 @@
                             <div class="single-blog-inner" data-aos="fade-in" data-aos-delay="300">
                                 <div class="imgs">
                                     <img src="{{ asset('img/publication/pub4.jpeg') }}" alt="">
-                                    {{-- <a href="blog-details.html" class="hidden-link">go there</a> --}}
+
                                 </div>
                                 <div class="cont">
 
@@ -184,7 +179,7 @@
                                         রমজানে ডায়েবেটিস রোগীর করণীয়
                                     </h5>
                                     <ul class="meta">
-                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
                                     </ul>
                                 </div>
                             </div>
@@ -200,9 +195,8 @@
                                         ডায়বেটিস নিয়ন্ত্রণের চাবি কাঠি
                                     </h5>
                                     <ul class="meta">
-                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
                                     </ul>
-                                    {{-- <a href="blog-details.html" class="readM">Read More <i class="fa-solid fa-long-arrow-right"></i></a> --}}
                                 </div>
                             </div>
                         </div>
@@ -221,7 +215,7 @@
 
                                     </h5>
                                     <ul class="meta">
-                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
                                     </ul>
                                 </div>
                             </div>
@@ -240,7 +234,7 @@
                                         Patient with Know Iodine Stutus.
                                     </h5>
                                     <ul class="meta">
-                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
                                     </ul>
                                 </div>
                             </div>
@@ -259,7 +253,7 @@
                                         DIABETES MELLITUS ATTENDING A TERTIARY CARE HOSPITAL OF BANGLADESH.
                                     </h5>
                                     <ul class="meta">
-                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
                                     </ul>
                                 </div>
                             </div>
@@ -278,7 +272,7 @@
                                         in Patients with Simple Diffuse Goiter.
                                     </h5>
                                     <ul class="meta">
-                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
                                     </ul>
                                 </div>
                             </div>
@@ -296,7 +290,7 @@
                                         Comparison of thyroid Functional Status among Different Level of Glycaemic Status
                                     </h5>
                                     <ul class="meta">
-                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim</li>
+                                        <li><i class="fa-regular fa-user"></i> By Dr. M A Halim Khan</li>
                                     </ul>
                                 </div>
                             </div>
@@ -306,6 +300,6 @@
                 </div>
             </div>
         </div>
-    </section>
+    </section> --}}
 
 @endsection
